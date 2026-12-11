@@ -1,0 +1,10 @@
+[Unit]
+Description=Hourly recovery of incomplete weekly Lyon collections
+
+[Timer]
+OnCalendar=*-*-* *:15:00 Europe/Paris
+Persistent=true
+Unit=welcome-to-lyon-collect-retry.service
+
+[Install]
+WantedBy=timers.target

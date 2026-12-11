@@ -1,0 +1,63 @@
+{
+  "snapshotDate": "2026-09-14",
+  "notice": "Instantané du catalogue local pour comparaison, sans nouvelle vérification éditoriale. Ne pas importer en production.",
+  "events": [
+    {
+      "id": "b55d2b31b99750198c7554e1",
+      "title": "CosmoCafé des langues - AlternatiBar",
+      "start": "2026-09-17T19:30:00+02:00",
+      "end": "2026-09-17T22:30:01+02:00",
+      "precision": "datetime",
+      "venue": "AlternatiBar 126 Mnt de la Grande-Côte 69001 LYON France",
+      "city": "Lyon",
+      "sourceId": "esn",
+      "sourceUrl": "https://www.esnlyon.org/collect/description/741013-x-cosmocafe-des-langues-alternatibar",
+      "categories": [
+        "student",
+        "social"
+      ],
+      "priceCents": null,
+      "currency": null,
+      "status": "scheduled",
+      "fetchedAt": "2026-09-10T22:24:00.524Z"
+    },
+    {
+      "id": "db460885f25f15dfb8c043fe",
+      "title": "FREESTIVAL 2026 – LE FESTIVAL DE LA RENTRÉE LYONNAISE",
+      "start": "2026-09-18",
+      "end": "2026-09-19",
+      "precision": "date",
+      "venue": "H7",
+      "city": "Lyon",
+      "sourceId": "crous",
+      "sourceUrl": "https://www.crous-lyon.fr/evenement/freestival-2026-le-festival-de-la-rentree-lyonnaise/",
+      "categories": [
+        "student",
+        "culture"
+      ],
+      "priceCents": null,
+      "currency": null,
+      "status": "scheduled",
+      "fetchedAt": "2026-09-10T22:23:51.890Z"
+    },
+    {
+      "id": "62e2fc02d6aabde5cafced07",
+      "title": "Kiss My Erasmus — Dia de la independencia",
+      "start": "2026-09-16T21:00:00.000Z",
+      "end": "2026-09-17T03:00:00.000Z",
+      "precision": "datetime",
+      "venue": "Café Oz Lyon",
+      "city": "Lyon",
+      "sourceId": "erasmus-place",
+      "sourceUrl": "https://erasmusplace.com/region/lyon/evenements/kiss-my-erasmus-dia-de-la-independencia/",
+      "categories": [
+        "student",
+        "nightlife"
+      ],
+      "priceCents": null,
+      "currency": null,
+      "status": "scheduled",
+      "fetchedAt": "2026-09-10T22:24:01.140Z"
+    }
+  ]
+}

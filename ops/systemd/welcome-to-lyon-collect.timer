@@ -1,0 +1,10 @@
+[Unit]
+Description=Monday evening Welcome to Lyon full refresh
+
+[Timer]
+OnCalendar=Mon *-*-* 20:00:00 Europe/Paris
+Persistent=true
+Unit=welcome-to-lyon-collect.service
+
+[Install]
+WantedBy=timers.target

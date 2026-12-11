@@ -1,0 +1,13 @@
+[Unit]
+Description=Weekly full Lyon event collection with durable source reports
+Wants=welcome-to-lyon-preview.service
+After=welcome-to-lyon-preview.service network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/yani/Projets/welcome-to-lyon
+Environment=PATH=/home/yani/.nvm/versions/node/v22.19.0/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/flock -w 10800 -E 75 /home/yani/Projets/welcome-to-lyon/work/weekly-collection.lock /home/yani/.nvm/versions/node/v22.19.0/bin/node scripts/collect-weekly.mjs
+ExecStartPre=/usr/bin/mkdir -p /home/yani/Projets/welcome-to-lyon/work
+TimeoutStartSec=21600
+SuccessExitStatus=75
