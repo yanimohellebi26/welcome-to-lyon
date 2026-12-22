@@ -1,5 +1,7 @@
 # Welcome to Lyon
 
+[![CI](https://github.com/yanimohellebi26/welcome-to-lyon/actions/workflows/ci.yml/badge.svg)](https://github.com/yanimohellebi26/welcome-to-lyon/actions/workflows/ci.yml)
+
 A bilingual (French/English) event agenda and arrival guide for international students in Lyon. It collects events from local venues, universities and student associations, stores them in one searchable catalogue, and keeps a link to the official source on every event page.
 
 Status: in active development, runs locally. There is no public demo yet.
