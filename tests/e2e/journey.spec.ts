@@ -4,22 +4,24 @@ for (const locale of ['fr', 'en']) {
     page,
     request,
   }) => {
-    const response = await request.get('/api/events?source=esn');
+    const response = await request.get('/api/events');
     expect(response.ok()).toBeTruthy();
     const { events } = await response.json();
     expect(
       events.length,
-      'Live ESN fixtures must be present for this journey',
+      'The catalogue must contain an upcoming event for this journey',
     ).toBeGreaterThan(0);
+    // Any source will do: a given organiser may have nothing scheduled.
     const event = events[0];
+    const sourceFilter = new RegExp(`source=${event.sourceId}(&|#|$)`);
     const errors: string[] = [];
     page.on('pageerror', (error) => errors.push(error.message));
     await page.goto(`/${locale}/events`);
     await page.locator('input[name=q]').fill(event.title);
     await page.locator('.extra-filters summary').click();
-    await page.locator('select[name=source]').selectOption('esn');
+    await page.locator('select[name=source]').selectOption(event.sourceId);
     await page.locator('.guided-search button[type=submit]').click();
-    await expect(page).toHaveURL(/source=esn/);
+    await expect(page).toHaveURL(sourceFilter);
     const card = page.locator(`a.event-card[href*="${event.id}"]`);
     await expect(card).toBeVisible();
     expect(
@@ -52,7 +54,7 @@ for (const locale of ['fr', 'en']) {
       'true',
     );
     await page.locator('.detail-back').click();
-    await expect(page).toHaveURL(/source=esn/);
+    await expect(page).toHaveURL(sourceFilter);
     await expect(page.locator('input[name=q]')).toHaveValue(event.title);
     await expect(card).toBeVisible();
     await page.goto(`/${locale}/saved`);

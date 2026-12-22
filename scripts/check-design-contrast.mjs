@@ -17,10 +17,7 @@ function luminance(hex) {
     .map((c) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
   return rgb[0] * 0.2126 + rgb[1] * 0.7152 + rgb[2] * 0.0722;
 }
-for (const [theme, values] of [
-  ['day', day],
-  ['night', night],
-]) {
+for (const [theme, values] of Object.entries({ day, night })) {
   for (const [fg, bg] of [
     ['ink', 'paper'],
     ['ink', 'surface'],

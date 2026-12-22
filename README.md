@@ -1,36 +1,115 @@
 # Welcome to Lyon
 
-Independent bilingual student guide for Lyon, under active development. Existing LyonByNight production remains unchanged.
+[![CI](https://github.com/yanimohellebi26/welcome-to-lyon/actions/workflows/ci.yml/badge.svg)](https://github.com/yanimohellebi26/welcome-to-lyon/actions/workflows/ci.yml)
 
-## Current local experience
+A bilingual (French/English) event agenda and arrival guide for international students in Lyon. It collects events from local venues, universities and student associations, stores them in one searchable catalogue, and keeps a link to the official source on every event page.
 
-The homepage is an internal event agenda with search, categories and pagination. Internal event details display dates, venues and source provenance before optional official booking links. The local catalogue imports Ninkasi, ESN CosmoLyon, Crous Lyon and Erasmus Place Lyon; counts change as sources refresh and dates expire. An arrival checklist is available under `/en/student-life` and `/fr/student-life`.
+Status: in active development, runs locally. There is no public demo yet.
 
-## Development
+![Home page in English: search form, quick filters and a panorama of Lyon](docs/screenshots/home.png)
 
-Requires Node.js >=22.13.0. Install with `npm ci`. Use `npm run dev` when the systemd preview service is stopped; otherwise open http://localhost:3000/en. Do not start two servers on the same port.
+![Nightlife page in its dark theme, with the nightlife filter applied](docs/screenshots/nightlife.png)
 
-- `npm run build`: Worker production build.
-- `npm run test`: collector/domain/cadence tests.
-- `npm run test:editorial`: browser editorial journeys against a disposable local database (build included; installed Chrome required).
-- `npm run collect`: collect due sources.
-- `npm run collect -- --force`: manual refresh with a one-minute minimum per source.
+Panorama photo: Gregd1957, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
-A local daily timer at 07:17 Europe/Paris has been enabled in this workspace's current user session. This is not cloud hosting; see operations documentation for its lifecycle and stop commands.
+## Features
 
-## Documents
+- **Agenda** in both languages, with text search and filters by date, category, source and price. Filters live in the URL and survive navigation.
+- **Event pages** with date, venue, source, collection date and a link to the organiser. Unknown prices and times stay marked as unknown.
+- **Saved events** without an account, `.ics` calendar export, and shareable shortlists.
+- **Arrival checklist** for the first week, stored on the device.
+- **Editorial desk**, restricted to an allowlist: create, correct, hide or restore events, compare an event with its source, review possible duplicates, with revision checks and an audit log.
+- **Collection** from ten enabled sources, with per-source cadence, bounded retries and a record of every run.
 
-- `Welcome-to-Lyon-Final-Plan.md`: unchanged authoritative specification requested by the owner.
-- `docs/PRODUCT.md`, `docs/FOUNDATION-AUDIT.md`, `docs/SETUP.md`: product scope, reuse audit and reproducible foundation.
-- `docs/PROGRESS.md`: verified work, limitations and next actions.
-- `docs/COLLECTION.md`: source controls, local timer, authentication and deployment requirements.
-- `docs/SOURCE-REGISTER.md`: source coverage and expansion queue.
-- `docs/ASSET-CREDITS.md`: image provenance.
+## Architecture
 
-This is not the complete release. Shotgun is blocked by a security checkpoint. Broader ingestion, detail enrichment, expanded editorial tools, browser QA and cloud scheduled publication remain outstanding.
+```mermaid
+flowchart LR
+  S[Sources: feeds, structured data, HTML] --> C[Collector<br/>lib/events]
+  B[Shotgun via local Chrome<br/>scripts/shotgun-browser.mjs] --> C
+  T[Weekly systemd timer<br/>scripts/collect-weekly.mjs] -->|authenticated POST| A[/api/collect/]
+  A --> C
+  C --> R[Reconcile and upsert]
+  R --> D[(Cloudflare D1)]
+  E[Editorial desk<br/>/editor] <--> D
+  D --> W[FR/EN pages and public API]
+```
 
-## Saves and sharing
-Open any event to save it locally or download its calendar entry. Saved events are at `/en/saved` or `/fr/saved`. Share shortlist creates a link containing up to 50 public event IDs; it does not share your account or other saves. Device storage and clipboard failures have visible fallbacks. These features have unit and HTTP checks; browser interaction QA is still pending.
+| Folder | Role |
+|---|---|
+| `app/` | Pages (`/fr`, `/en`), editorial desk and API routes |
+| `lib/events/` | Source adapters, normalisation, reconciliation, queries |
+| `lib/editor/` | Editor access, corrections, duplicate detection |
+| `db/`, `drizzle/` | Database schema and SQL migrations |
+| `scripts/` | Collection, weekly scheduler, test and asset tools |
+| `tests/` | Unit tests, and browser tests in `tests/e2e/` |
 
-## Editorial desk
-Open http://localhost:3000/editor and sign in using the local Sites preview. Inspect collection health, correct titles/venues, hide events and review source changes. Corrections are protected from collection refreshes. See [editorial setup and limitations](docs/EDITORIAL.md). Hosted access requires a real editor allowlist.
+Stack: React 19, TypeScript, [vinext](https://www.npmjs.com/package/vinext) (the Next.js API on Vite), Tailwind CSS 4, Drizzle ORM, Cloudflare Workers and D1.
+
+A few design choices:
+
+- Manual corrections are locked, so the next collection cannot overwrite them. The new source version is kept for review.
+- An event moved to a new date keeps its identifier when the source states the previous date, so saved links still work. Ambiguous cases are reported and left unmerged.
+- Duplicates across sources are only suggested. Nothing is merged automatically.
+
+## Installation
+
+Requires Node.js 22.13 or later.
+
+```sh
+npm ci
+cp .env.example .dev.vars   # then set COLLECTOR_SECRET to a random value
+
+# New local database only: apply the three migrations once, in order
+npx wrangler d1 execute DB --local --config wrangler.local.json --file drizzle/0000_normal_ender_wiggin.sql
+npx wrangler d1 execute DB --local --config wrangler.local.json --file drizzle/0001_deep_the_santerians.sql
+npx wrangler d1 execute DB --local --config wrangler.local.json --file drizzle/0002_odd_mother_askani.sql
+
+npm run dev                 # http://localhost:3000
+```
+
+The catalogue starts empty. With the server running, `npm run collect` fetches the sources that are due. Shotgun also needs Google Chrome installed. No third-party API key is required. See [docs/SETUP.md](docs/SETUP.md) for details.
+
+## Usage
+
+| Page | Address |
+|---|---|
+| Home and agenda | `/en`, `/en/events` (or `/fr`) |
+| Nightlife | `/en/nightlife` |
+| Arrival checklist | `/en/student-life` |
+| Saved events | `/en/saved` |
+| Editorial desk | `/editor` ([setup](docs/EDITORIAL.md)) |
+
+The public API follows the same filters: `GET /api/events?q=jazz&category=music&page=1`.
+
+| Command | Purpose |
+|---|---|
+| `npm run collect` | Collect the sources that are due |
+| `npm run collect -- --force` | Collect now, ignoring the usual cadence |
+| `npm run collect:status` | Show the state of the weekly campaign |
+
+## Tests
+
+```sh
+npm test                 # unit tests: parsers, dates, reconciliation, editor rules
+npm run lint
+npx tsc --noEmit
+npm run build
+npm run test:editorial   # builds, then runs browser tests on a disposable database
+npm run test:e2e         # browser tests against a running server with collected data
+```
+
+Browser tests need Google Chrome (`COLLECTOR_CHROME` overrides its path).
+
+## Limits
+
+- The map, neighbourhood guides, food, housing and FAQ sections of the [product plan](PLAN.md) are not built.
+- Coverage is partial: some sources are disabled pending permission or a reliable feed. See the [source register](docs/SOURCE-REGISTER.md).
+- Merging duplicates across sources is still manual work, with no saved decision yet.
+- Weekly collection runs on a local machine. Hosted scheduling and hosted editor sign-in are not set up.
+
+Progress and verification notes are in [docs/PROGRESS.md](docs/PROGRESS.md) (mostly in French).
+
+## License
+
+The code is under the [MIT License](LICENSE). It does not cover the images and fonts, which keep their own terms: see [docs/ASSET-CREDITS.md](docs/ASSET-CREDITS.md). Event data and posters belong to their publishers.
