@@ -107,3 +107,7 @@ Browser tests need Google Chrome (`COLLECTOR_CHROME` overrides its path).
 - Weekly collection runs on a local machine. Hosted scheduling and hosted editor sign-in are not set up.
 
 Progress and verification notes are in [docs/PROGRESS.md](docs/PROGRESS.md) (mostly in French).
+
+## License
+
+The code is under the [MIT License](LICENSE). It does not cover the images and fonts, which keep their own terms: see [docs/ASSET-CREDITS.md](docs/ASSET-CREDITS.md). Event data and posters belong to their publishers.
