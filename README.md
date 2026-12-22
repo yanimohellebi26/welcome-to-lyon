@@ -4,6 +4,12 @@ A bilingual (French/English) event agenda and arrival guide for international st
 
 Status: in active development, runs locally. There is no public demo yet.
 
+![Home page in English: search form, quick filters and a panorama of Lyon](docs/screenshots/home.png)
+
+![Nightlife page in its dark theme, with the nightlife filter applied](docs/screenshots/nightlife.png)
+
+Panorama photo: Gregd1957, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
 ## Features
 
 - **Agenda** in both languages, with text search and filters by date, category, source and price. Filters live in the URL and survive navigation.
