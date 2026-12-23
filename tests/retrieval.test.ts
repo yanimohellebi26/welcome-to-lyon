@@ -11,7 +11,8 @@ void test('cursor retrieval includes later events beyond 1,000 older rows, with 
   const db = new DatabaseSync(':memory:');
   try {
     db.exec(
-      `CREATE TABLE events (id TEXT PRIMARY KEY,start TEXT,payload TEXT,publication TEXT,source_id TEXT,source_url TEXT DEFAULT '',first_collected TEXT DEFAULT '',manual_locked INTEGER DEFAULT 0)`,
+      `CREATE TABLE events (id TEXT PRIMARY KEY,start TEXT,payload TEXT,publication TEXT,source_id TEXT,source_url TEXT DEFAULT '',first_collected TEXT DEFAULT '',manual_locked INTEGER DEFAULT 0);
+      CREATE TABLE event_merges (duplicate_id TEXT,canonical_id TEXT,undone_at TEXT)`,
     );
     const put = db.prepare(
       'INSERT INTO events (id,start,payload,publication,source_id) VALUES (?,?,?,?,?)',
@@ -85,7 +86,8 @@ void test('ESN address changes reuse the original occurrence, keep old links and
   const db = new DatabaseSync(':memory:');
   try {
     db.exec(
-      `CREATE TABLE events (id TEXT PRIMARY KEY,start TEXT,payload TEXT,publication TEXT,source_id TEXT,source_url TEXT,first_collected TEXT,manual_locked INTEGER DEFAULT 0)`,
+      `CREATE TABLE events (id TEXT PRIMARY KEY,start TEXT,payload TEXT,publication TEXT,source_id TEXT,source_url TEXT,first_collected TEXT,manual_locked INTEGER DEFAULT 0);
+      CREATE TABLE event_merges (duplicate_id TEXT,canonical_id TEXT,undone_at TEXT)`,
     );
     const put = db.prepare(
       'INSERT INTO events (id,start,payload,publication,source_id,source_url,first_collected) VALUES (?,?,?,?,?,?,?)',

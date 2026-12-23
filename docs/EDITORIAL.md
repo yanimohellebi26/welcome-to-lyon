@@ -21,7 +21,7 @@ Apply generated migrations in order. Existing local databases already have 0000;
 
 ## Remaining work
 
-The editorial desk is English only. Audit search, notifications and separate editorial roles remain planned. Changed-date event identity and cross-source duplicates are not yet reconciled; a source date change can produce a new occurrence rather than a review flag on the old one. Full editorial browser interaction/accessibility review is still pending.
+The editorial desk is English only. Audit search, notifications and separate editorial roles remain planned. Cross-source duplicates are merged by an editor (see below). Without an explicit previous date, a source date change can produce a new occurrence rather than a review flag on the old one. Full editorial browser interaction/accessibility review is still pending.
 
 ## Comparaison des sources — 20 septembre 2026
 
@@ -65,4 +65,18 @@ Creation validation and SQL persistence are tested against temporary SQLite. A f
 
 Depuis le bureau, **Possible duplicates across sources** ouvre `/editor/duplicates`, avec le même contrôle d’accès. Les suggestions partagent titre normalisé, jour parisien, lieu et ville entre sources différentes. Comparez références, heures, prix et statut avant d’ouvrir **Review this record**. Un prix inconnu n’est pas gratuit ; deux horaires distincts peuvent correspondre à des séances distinctes.
 
-La page compare les fiches publiées à venir/en cours, par groupes de dix. Jusqu’à 5 000 fiches sont examinées ; une limite atteinte est annoncée. Les différences de titre, d’adresse ou de date ne sont pas rapprochées approximativement. La page est en lecture seule : aucune décision de fusion ou de rejet n’est encore conservée, et aucun lien ancien n’est réaffecté. Ce workflow de résolution reste à implémenter avant de déclarer les doublons traités.
+La page compare les fiches publiées à venir/en cours, par groupes de dix. Jusqu’à 5 000 fiches sont examinées ; une limite atteinte est annoncée. Les différences de titre, d’adresse ou de date ne sont pas rapprochées approximativement.
+
+### Fusionner et annuler
+
+Appliquer d’abord `drizzle/0003_event_merges.sql`, après les migrations précédentes.
+
+1. Ouvrir **Merge two of these events** sous un groupe, choisir la fiche à garder et le doublon, puis noter la vérification faite (10 caractères au moins). Si les horaires diffèrent, confirmer qu’il s’agit d’une seule séance.
+2. Seule la fiche gardée reste dans l’agenda. L’ancienne page redirige vers elle (redirection temporaire). L’API, le calendrier, les favoris et les sélections partagées qui utilisent l’ancien identifiant reçoivent les faits de la fiche gardée. Le filtre par source la trouve aussi par la source du doublon.
+3. **Active merges**, en bas de page, liste les décisions en cours. **Undo merge** rétablit les deux fiches ; la décision annulée reste en base et une nouvelle fusion est possible.
+
+Aucune des deux fiches n’est modifiée et la collecte continue de les actualiser. Fusion et annulation figurent dans l’historique du bureau, sous l’identifiant du doublon. Une fusion est refusée si une fiche a changé depuis l’affichage, si l’une est déjà fusionnée, ou si d’autres fiches ont été fusionnées dans le doublon : annuler d’abord ces décisions.
+
+Si les fiches ne correspondent plus après une collecte ou une correction, la décision est signalée mais reste active jusqu’à son annulation. Masquer la fiche gardée masque aussi l’ancien lien.
+
+Limites : le rejet d’une suggestion n’est pas mémorisé, la page publique ne cite que la source de la fiche gardée, et un favori enregistré sous les deux identifiants apparaît deux fois.

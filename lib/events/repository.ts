@@ -47,11 +47,20 @@ export async function listEvents(
   }
   return matching;
 }
-export async function findEvent(id: string) {
+export async function resolveEvent(id: string) {
   const row = await env.DB.prepare(eventByIdQuery)
     .bind(id)
-    .first<{ payload: string }>();
-  return row ? { ...(JSON.parse(row.payload) as EventRecord), id } : null;
+    .first<{ payload: string; mergedInto: string | null }>();
+  return row
+    ? {
+        event: { ...(JSON.parse(row.payload) as EventRecord), id },
+        mergedInto: row.mergedInto,
+      }
+    : null;
+}
+// Keep the requested ID so saved lists and calendars stay consistent.
+export async function findEvent(id: string) {
+  return (await resolveEvent(id))?.event ?? null;
 }
 export async function runCollection(
   force = false,

@@ -202,23 +202,20 @@ test('compare and restore source facts while preserving private visibility', asy
   expect((await request.get(`/api/events/${id}`)).status()).toBe(404);
 });
 
+// Access is refused before the body is read. workerd then closes the connection,
+// and Wrangler's proxy can answer 503 to the next POST. Send no unread body.
+const refusedSenders = [{}, { ...headers, Origin: 'https://other.example' }];
+
 test('anonymous and cross-origin writes are rejected', async ({
   request,
   baseURL,
 }) => {
-  expect(
-    (
-      await request.post('/api/editor/events', { data: { action: 'create' } })
-    ).status(),
-  ).toBe(403);
-  expect(
-    (
-      await request.post('/api/editor/events', {
-        headers: { ...headers, Origin: 'https://other.example' },
-        data: { action: 'create' },
-      })
-    ).status(),
-  ).toBe(403);
+  for (const path of ['/api/editor/events', '/api/editor/merges'])
+    for (const sender of refusedSenders)
+      expect(
+        (await request.post(path, { headers: sender })).status(),
+        path,
+      ).toBe(403);
   const invalid = await request.post('/api/editor/events', {
     headers: { ...headers, Origin: baseURL! },
     data: { action: 'create' },
@@ -265,4 +262,98 @@ test('duplicate review protects access and compares source facts without changin
     expect((await request.get(`/api/events/${id.repeat(24)}`)).status()).toBe(
       200,
     );
+});
+
+test('duplicate merge is persistent, redirects the old link, is audited and can be undone', async ({
+  page,
+  request,
+  baseURL,
+}, info) => {
+  const kept = 'c'.repeat(24);
+  const duplicate = 'd'.repeat(24);
+  const listed = async (query = '') =>
+    (
+      await (await request.get(`/api/events?q=Duplicate+QA${query}`)).json()
+    ).events.map((event: { id: string }) => event.id);
+  const stale = await request.post('/api/editor/merges', {
+    headers: { ...headers, Origin: baseURL! },
+    data: {
+      action: 'merge',
+      canonicalId: kept,
+      canonicalRevision: 0,
+      duplicateId: duplicate,
+      duplicateRevision: 99,
+      note: 'Isolated fixture: same event.',
+    },
+  });
+  expect(stale.status(), await stale.text()).toBe(409);
+  expect(await listed()).toEqual([kept, duplicate]);
+
+  await page.setExtraHTTPHeaders(headers);
+  await page.goto('/editor/duplicates');
+  const group = page
+    .locator('.duplicate-group')
+    .filter({ hasText: 'Duplicate QA' });
+  await group.getByText('Merge two of these events').click();
+  await group.getByLabel('Event to keep').selectOption(kept);
+  await expect(group.getByLabel('Duplicate to merge into it')).toHaveValue(
+    duplicate,
+  );
+  await group
+    .getByLabel('How you checked it is the same event')
+    .fill('Isolated fixture: same event.');
+  await group.screenshot({ path: info.outputPath('merge-form.png') });
+  await group.getByRole('button', { name: 'Merge these two events' }).click();
+  await expect(group.locator('output')).toHaveText(
+    'Merged. Reload to see the decision.',
+  );
+
+  expect(await listed()).toEqual([kept]);
+  expect(await listed('&source=ninkasi')).toEqual([kept]);
+  const redirect = await request.get(`/fr/events/${duplicate}?q=qa`, {
+    maxRedirects: 0,
+  });
+  expect(redirect.status()).toBe(307);
+  expect(redirect.headers().location).toContain(`/fr/events/${kept}?q=qa`);
+  await page.goto(`/en/events/${duplicate}`);
+  await expect(page).toHaveURL(new RegExp(`/en/events/${kept}$`));
+  // Saved lists ask the API with the old ID and get the kept facts.
+  const saved = (await (await request.get(`/api/events/${duplicate}`)).json())
+    .event;
+  expect([saved.id, saved.sourceId]).toEqual([duplicate, 'rayonne']);
+  expect(
+    (await request.get(`/api/events/${duplicate}/calendar`)).status(),
+  ).toBe(200);
+
+  await page.goto('/editor/duplicates');
+  await expect(group).toHaveCount(0);
+  const decision = page
+    .locator('.merge-decision')
+    .filter({ hasText: 'Duplicate QA' });
+  await expect(decision).toContainText('Isolated fixture: same event.');
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth + 1,
+    ),
+  ).toBeTruthy();
+  await decision.screenshot({ path: info.outputPath('merge-decision.png') });
+  await decision.getByRole('button', { name: 'Undo merge' }).click();
+  await expect(decision.locator('output')).toHaveText(
+    'Merge undone. Reload to compare the events again.',
+  );
+
+  expect(await listed()).toEqual([kept, duplicate]);
+  const restored = await request.get(`/fr/events/${duplicate}`, {
+    maxRedirects: 0,
+  });
+  expect(restored.status()).toBe(200);
+  await page.reload();
+  await expect(group).toHaveCount(1);
+  await expect(decision).toHaveCount(0);
+  await page.goto('/editor');
+  const history = page
+    .locator('details')
+    .filter({ hasText: duplicate })
+    .filter({ hasText: 'mergedInto' });
+  expect(await history.count()).toBeGreaterThanOrEqual(2);
 });

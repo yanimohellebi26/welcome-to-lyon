@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import {
   duplicateGroups,
   duplicateScanQuery,
@@ -22,6 +22,7 @@ const event: DuplicateRecord = {
   currency: null,
   status: 'scheduled',
   fetchedAt: now.toISOString(),
+  revision: 0,
 };
 const other: DuplicateRecord = {
   ...event,
@@ -98,12 +99,10 @@ void test('multiple rows produce one stable group; cancelled facts remain visibl
 void test('database scan excludes private and expired records but retains ongoing ranges', () => {
   const db = new DatabaseSync(':memory:');
   try {
-    db.exec(
-      readFileSync(
-        new URL('../drizzle/0000_normal_ender_wiggin.sql', import.meta.url),
-        'utf8',
-      ),
-    );
+    for (const file of readdirSync('drizzle')
+      .filter((name) => name.endsWith('.sql'))
+      .sort())
+      db.exec(readFileSync(`drizzle/${file}`, 'utf8'));
     const put = (
       id: string,
       publication: string,

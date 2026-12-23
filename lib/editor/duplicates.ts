@@ -1,4 +1,5 @@
 import { normalizeText, upcoming, type EventRecord } from '../events/domain.ts';
+import { listedEvent } from '../events/retrieval.ts';
 
 export type DuplicateRecord = Pick<
   EventRecord,
@@ -15,7 +16,7 @@ export type DuplicateRecord = Pick<
   | 'currency'
   | 'status'
   | 'fetchedAt'
->;
+> & { revision: number };
 export type DuplicateGroup = {
   key: string;
   day: string;
@@ -33,6 +34,24 @@ const parisDay = new Intl.DateTimeFormat('en-CA', {
   day: '2-digit',
 });
 
+/** Same title, Paris day, venue and city; null when a fact is missing. */
+export function occurrenceKey(
+  event: Pick<
+    DuplicateRecord,
+    'title' | 'start' | 'precision' | 'venue' | 'city'
+  >,
+) {
+  const title = keyText(event.title),
+    venue = keyText(event.venue),
+    city = keyText(event.city);
+  if (!title || !venue || !city) return null;
+  const day =
+    event.precision === 'date'
+      ? event.start
+      : parisDay.format(new Date(event.start));
+  return { day, key: JSON.stringify([day, title, venue, city]) };
+}
+
 export function duplicateGroups(
   events: DuplicateRecord[],
   now = new Date(),
@@ -41,15 +60,9 @@ export function duplicateGroups(
   for (const event of events) {
     // Cancelled records can still be a conflicting account of the same event.
     if (!upcoming(event, now)) continue;
-    const title = keyText(event.title),
-      venue = keyText(event.venue),
-      city = keyText(event.city);
-    if (!title || !venue || !city) continue;
-    const day =
-      event.precision === 'date'
-        ? event.start
-        : parisDay.format(new Date(event.start));
-    const key = JSON.stringify([day, title, venue, city]);
+    const occurrence = occurrenceKey(event);
+    if (!occurrence) continue;
+    const { key, day } = occurrence;
     const group: DuplicateGroup = grouped.get(key) ?? {
       key,
       day,
@@ -82,12 +95,16 @@ export function duplicateGroups(
 
 // Read only fields needed for comparison; image and long editorial text stay out
 // of the bounded scan. Fetch one extra row so the UI can disclose truncation.
-export const duplicateScanQuery = `SELECT id,title,start,end,precision,venue,city,
+const comparedColumns = `id,title,start,end,precision,venue,city,revision,
 source_id AS sourceId,source_url AS sourceUrl,
 json_extract(payload,'$.priceCents') AS priceCents,
 json_extract(payload,'$.currency') AS currency,
 json_extract(payload,'$.status') AS status,
-json_extract(payload,'$.fetchedAt') AS fetchedAt
-FROM events WHERE publication='published' AND COALESCE(end,start)>=?
+json_extract(payload,'$.fetchedAt') AS fetchedAt`;
+export const duplicateScanQuery = `SELECT ${comparedColumns}
+FROM events WHERE publication='published' AND ${listedEvent}
+AND COALESCE(end,start)>=?
 ORDER BY start,id LIMIT 5001`;
+export const duplicatePairQuery = `SELECT ${comparedColumns}
+FROM events WHERE publication='published' AND ${listedEvent} AND id IN (?,?)`;
 export const duplicateScanLimit = 5000;

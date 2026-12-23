@@ -1,4 +1,11 @@
-import { sqliteTable, text, integer, index } from 'drizzle-orm/sqlite-core';
+import { sql } from 'drizzle-orm';
+import {
+  sqliteTable,
+  text,
+  integer,
+  index,
+  uniqueIndex,
+} from 'drizzle-orm/sqlite-core';
 export const events = sqliteTable(
   'events',
   {
@@ -67,5 +74,31 @@ export const correctionReports = sqliteTable(
   (t) => [
     index('idx_reports_status_created').on(t.status, t.createdAt),
     index('idx_reports_event_created').on(t.eventId, t.createdAt),
+  ],
+);
+
+// A merge never edits or deletes either event. Undoing keeps the row as history,
+// so only one decision per duplicate can be active at a time.
+export const eventMerges = sqliteTable(
+  'event_merges',
+  {
+    id: text('id').primaryKey(),
+    duplicateId: text('duplicate_id')
+      .notNull()
+      .references(() => events.id),
+    canonicalId: text('canonical_id')
+      .notNull()
+      .references(() => events.id),
+    note: text('note').notNull(),
+    createdAt: text('created_at').notNull(),
+    createdBy: text('created_by').notNull(),
+    undoneAt: text('undone_at'),
+    undoneBy: text('undone_by'),
+  },
+  (t) => [
+    uniqueIndex('idx_merges_active_duplicate')
+      .on(t.duplicateId)
+      .where(sql`undone_at IS NULL`),
+    index('idx_merges_canonical').on(t.canonicalId),
   ],
 );
