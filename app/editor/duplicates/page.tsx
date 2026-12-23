@@ -7,6 +7,13 @@ import {
   duplicateScanQuery,
   type DuplicateRecord,
 } from '@/lib/editor/duplicates';
+import {
+  activeMerge,
+  activeMergesQuery,
+  mergePageSize,
+  type ActiveMergeRow,
+} from '@/lib/editor/merges';
+import { MergeForm, UndoMerge } from '@/components/editor/merge-review';
 import { safeUrl } from '@/lib/events/domain';
 
 export const dynamic = 'force-dynamic';
@@ -18,6 +25,12 @@ const timingLabels = {
   'same-instant': 'Announced start times agree',
   'different-times': 'Start times differ — check for separate sessions',
   'time-unconfirmed': 'At least one source does not confirm a time',
+};
+const pageNumber = (value: string | string[] | undefined, pages: number) => {
+  const requested = typeof value === 'string' ? Number(value) : 1;
+  return Number.isSafeInteger(requested)
+    ? Math.max(1, Math.min(pages, requested))
+    : 1;
 };
 export default async function DuplicatePage({
   searchParams,
@@ -46,10 +59,16 @@ export default async function DuplicatePage({
   const groups = duplicateGroups(scanned, now);
   const params = await searchParams;
   const pages = Math.max(1, Math.ceil(groups.length / 10));
-  const requested = typeof params.page === 'string' ? Number(params.page) : 1;
-  const page = Number.isSafeInteger(requested)
-    ? Math.max(1, Math.min(pages, requested))
-    : 1;
+  const page = pageNumber(params.page, pages);
+  const mergeCount =
+    (await env.DB.prepare(
+      'SELECT COUNT(*) AS total FROM event_merges WHERE undone_at IS NULL',
+    ).first<number>('total')) ?? 0;
+  const mergePages = Math.max(1, Math.ceil(mergeCount / mergePageSize));
+  const mergesPage = pageNumber(params.merges, mergePages);
+  const merges = await env.DB.prepare(activeMergesQuery)
+    .bind((mergesPage - 1) * mergePageSize)
+    .all<ActiveMergeRow>();
   return (
     <main className="editor-desk duplicate-review">
       <EditorLink href="/editor">← Editorial desk</EditorLink>
@@ -57,7 +76,9 @@ export default async function DuplicatePage({
       <p>
         Same title, Paris calendar day, venue and city across different sources.
         Accents, punctuation and letter case are ignored. These are suggestions
-        to verify; no records are merged or hidden here.
+        to verify: nothing is merged until you decide. A merge lists only the
+        event you keep and sends links to the duplicate there. Both records stay
+        stored, and you can undo the merge below.
       </p>
       <p>
         {groups.length} possible groups from {scanned.length} published records
@@ -134,18 +155,94 @@ export default async function DuplicatePage({
               );
             })}
           </div>
+          <details>
+            <summary>Merge two of these events</summary>
+            <MergeForm events={group.events} />
+          </details>
         </section>
       ))}
       {pages > 1 && (
         <nav aria-label="Duplicate review pages">
           {page > 1 && (
-            <a href={`/editor/duplicates?page=${page - 1}`}>Previous</a>
+            <a
+              href={`/editor/duplicates?page=${page - 1}&merges=${mergesPage}`}
+            >
+              Previous
+            </a>
           )}{' '}
           <span>
             Page {page} of {pages}
           </span>{' '}
           {page < pages && (
-            <a href={`/editor/duplicates?page=${page + 1}`}>Next</a>
+            <a
+              href={`/editor/duplicates?page=${page + 1}&merges=${mergesPage}`}
+            >
+              Next
+            </a>
+          )}
+        </nav>
+      )}
+      <h2>Active merges ({mergeCount})</h2>
+      {!mergeCount && <p>No merged events.</p>}
+      {merges.results.map(activeMerge).map((merge) => (
+        <section key={merge.id} className="editor-event merge-decision">
+          <h3>{merge.kept.title}</h3>
+          <dl>
+            <dt>Kept</dt>
+            <dd>
+              {merge.kept.sourceId} · {merge.kept.start} ·{' '}
+              <EditorLink href={`/editor?event=${merge.canonicalId}`}>
+                Review the kept event
+              </EditorLink>
+            </dd>
+            <dt>Merged duplicate</dt>
+            <dd>
+              {merge.duplicate.sourceId} · {merge.duplicate.start} ·{' '}
+              <EditorLink href={`/editor?event=${merge.duplicateId}`}>
+                Review the duplicate
+              </EditorLink>
+            </dd>
+            <dt>Decision</dt>
+            <dd>
+              {merge.createdAt} · {merge.createdBy} · {merge.note}
+            </dd>
+          </dl>
+          {merge.drifted && (
+            <p>
+              <strong>
+                These events no longer match. Check them, and undo the merge if
+                they are different events.
+              </strong>
+            </p>
+          )}
+          {merge.kept.publication !== 'published' && (
+            <p>
+              <strong>
+                The kept event is not published, so neither event is public.
+              </strong>
+            </p>
+          )}
+          <UndoMerge id={merge.id} />
+        </section>
+      ))}
+      {mergePages > 1 && (
+        <nav aria-label="Active merge pages">
+          {mergesPage > 1 && (
+            <a
+              href={`/editor/duplicates?page=${page}&merges=${mergesPage - 1}`}
+            >
+              Previous
+            </a>
+          )}{' '}
+          <span>
+            Page {mergesPage} of {mergePages}
+          </span>{' '}
+          {mergesPage < mergePages && (
+            <a
+              href={`/editor/duplicates?page=${page}&merges=${mergesPage + 1}`}
+            >
+              Next
+            </a>
           )}
         </nav>
       )}

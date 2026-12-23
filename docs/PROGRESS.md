@@ -15,7 +15,7 @@ Le plan de référence reste inchangé ; SHA-256 : `f5070f7e6564a4bef2a6f1d1d961
 | 3 — Design system and assets | Tokens, images responsives et contrastes vérifiés ; première recette Chrome/mobile simulé et reflow à 200 % effectuée, accessibilité globale encore ouverte |
 | 4 — Vertical slice and motion | 10 scénarios Chrome FR/EN bureau/mobile simulé réussis ; limites et captures dans BROWSER-VALIDATION.md |
 | 5 — Database and editorial | Parcours création/publication/masquage/restauration validé sur Chrome bureau et mobile simulé, confidentialité et audit vérifiés ; rédaction et recette globale encore ouvertes |
-| 6 — Collection and scheduling | Reports explicites réconciliés sous conditions, conflits signalés ; dédoublonnage intersources et preuve du déclenchement naturel/hébergé encore ouverts |
+| 6 — Collection and scheduling | Reports explicites réconciliés sous conditions, conflits signalés ; fusion intersources réversible ; preuve du déclenchement naturel/hébergé encore ouverte |
 | 7 — Complete required areas | Non terminée |
 | 8 — Maps, saves and plans | Favoris/calendrier/sélections existants ; carte et continuité non terminées |
 | 9 — Content review and visual refinement | Non terminée |
@@ -337,3 +337,13 @@ Contrôle préalable DNS ajouté dans le planificateur : attente bornée, rappor
 Le réseau fonctionne au contrôle actuel. Rafraîchissement manuel ESN réussi, une occurrence/une image ; deux autres entrées exclues pour lieu non vérifié. Vérification indépendante de l’API publique : CosmoHike Mont Thou du 27 septembre, collecte du 25 septembre à 13:23:08 UTC. Il s’agit d’une preuve de récupération manuelle, pas de réussite du passage hebdomadaire.
 
 Validation : suite `npm test` réussie (17 fichiers rapportés par le runner de cette session), quatre tests ciblés exécutés directement réussis, dont panne DNS, temporisation, absence de consommation du budget, retour du réseau, limites de tentatives et récupération d’un reçu interrompu. TypeScript et lint ciblé réussis. Changement du planificateur local uniquement, aucune modification du Worker livré ni déploiement. La fusion réversible des doublons reste à réaliser après cette correction prioritaire de la collecte. Plan original inchangé.
+
+## Phase 6 — fusion réversible des doublons, 23 décembre 2026
+
+`/editor/duplicates` enregistre désormais une décision de fusion entre deux fiches de sources différentes et permet de l’annuler. Nouvelle table `event_merges` (migration `0003_event_merges.sql`, une seule décision active par doublon), écrite par `/api/editor/merges`. Les deux fiches restent intactes : l’agenda masque le doublon, son ancienne page redirige vers la fiche gardée, et l’API, le calendrier et les favoris résolvent l’ancien identifiant. Les alias ESN sont résolus avant et après la fusion. Audit de la fusion et de l’annulation par déclencheurs SQL, dans l’historique existant.
+
+Contrôles côté serveur : correspondance recalculée sur les faits actuels, révisions des deux fiches, note obligatoire, confirmation si les horaires diffèrent, refus des chaînes. Une fusion dont les fiches ont divergé est signalée, sans annulation automatique.
+
+Validation : 84 tests unitaires réussis dont six nouveaux, TypeScript, lint et build réussis. Onze scénarios isolés réussis, un scénario de collecte ignoré sur mobile ; fusion, ancien lien et annulation couverts sur bureau et mobile, captures inspectées. Dix scénarios visiteur réussis sur la prévisualisation locale. Les 503 intermittents de la suite avaient une cause précise : un POST refusé avant lecture de son corps ferme la connexion, que le proxy de Wrangler réutilise. Les requêtes refusées partent maintenant sans corps : trois passages sur trois en échec avant, cinq sur cinq réussis après, sans relance automatique.
+
+Migration appliquée à la base locale après sauvegarde ; aucune fusion enregistrée dans le catalogue réel, aucun déploiement, plan original inchangé. Restent ouverts en phase 6 : preuve d’un passage hebdomadaire naturel réussi, mémorisation des suggestions rejetées, affichage public des sources fusionnées. Les phases 7 à 10 suivent la feuille de route produit.

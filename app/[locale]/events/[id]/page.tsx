@@ -12,8 +12,8 @@ import {
   Info,
 } from 'lucide-react';
 import Link from 'next/link';
-import { notFound } from 'next/navigation';
-import { findEvent } from '@/lib/events/repository';
+import { notFound, redirect } from 'next/navigation';
+import { resolveEvent } from '@/lib/events/repository';
 import { sources } from '@/lib/events/sources';
 export default async function Detail({
   params,
@@ -24,8 +24,9 @@ export default async function Detail({
 }) {
   const { locale, id } = await params;
   if (!['en', 'fr'].includes(locale) || !/^[a-f0-9]{24}$/.test(id)) notFound();
-  const e = await findEvent(id);
-  if (!e) notFound();
+  const found = await resolveEvent(id);
+  if (!found) notFound();
+  const e = found.event;
   const p = await searchParams,
     fr = locale === 'fr',
     t = (a: string, b: string) => (fr ? b : a);
@@ -34,6 +35,11 @@ export default async function Detail({
       (x): x is [string, string] => typeof x[1] === 'string',
     ),
   ).toString();
+  // Temporary on purpose: an editor can undo the merge.
+  if (found.mergedInto)
+    redirect(
+      `/${locale}/events/${found.mergedInto}${query ? `?${query}` : ''}`,
+    );
   const source = sources.find((s) => s.id === e.sourceId),
     night = e.categories.includes('nightlife');
   const fmt = (date: string, options: Intl.DateTimeFormatOptions) =>

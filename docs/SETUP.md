@@ -10,9 +10,10 @@ Node.js >= 22.13.0 et npm. Les versions sont verrouillées dans package-lock.jso
 npx wrangler d1 execute DB --local --config wrangler.local.json --file drizzle/0000_normal_ender_wiggin.sql
 npx wrangler d1 execute DB --local --config wrangler.local.json --file drizzle/0001_deep_the_santerians.sql
 npx wrangler d1 execute DB --local --config wrangler.local.json --file drizzle/0002_odd_mother_askani.sql
+npx wrangler d1 execute DB --local --config wrangler.local.json --file drizzle/0003_event_merges.sql
 ```
 
-La base locale existante a déjà ces trois migrations : ne pas les rejouer. La configuration locale utilise `execute`, pas le suivi des migrations de Wrangler. Les migrations Drizzle et leurs métadonnées doivent accompagner le futur hébergement.
+La base locale existante a déjà ces quatre migrations : ne pas les rejouer. La configuration locale utilise `execute`, pas le suivi des migrations de Wrangler. Les migrations Drizzle et leurs métadonnées doivent accompagner le futur hébergement.
 
 4. Exécuter `npm run dev -- --host 127.0.0.1`, puis ouvrir l’URL indiquée. Si le service utilisateur welcome-to-lyon-preview est actif, le réutiliser sans démarrer un second serveur.
 5. Sans données, l’agenda doit montrer son état vide. `npm run collect` récupère les sources dues ; les accès externes peuvent échouer et les fixtures des tests ne doivent jamais servir de contenu public.

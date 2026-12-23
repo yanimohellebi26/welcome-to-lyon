@@ -18,7 +18,7 @@ Panorama photo: Gregd1957, [CC BY-SA 3.0](https://creativecommons.org/licenses/b
 - **Event pages** with date, venue, source, collection date and a link to the organiser. Unknown prices and times stay marked as unknown.
 - **Saved events** without an account, `.ics` calendar export, and shareable shortlists.
 - **Arrival checklist** for the first week, stored on the device.
-- **Editorial desk**, restricted to an allowlist: create, correct, hide or restore events, compare an event with its source, review possible duplicates, with revision checks and an audit log.
+- **Editorial desk**, restricted to an allowlist: create, correct, hide or restore events, compare an event with its source, merge duplicates across sources and undo it, with revision checks and an audit log.
 - **Collection** from ten enabled sources, with per-source cadence, bounded retries and a record of every run.
 
 ## Architecture
@@ -39,7 +39,7 @@ flowchart LR
 |---|---|
 | `app/` | Pages (`/fr`, `/en`), editorial desk and API routes |
 | `lib/events/` | Source adapters, normalisation, reconciliation, queries |
-| `lib/editor/` | Editor access, corrections, duplicate detection |
+| `lib/editor/` | Editor access, corrections, duplicate detection and merges |
 | `db/`, `drizzle/` | Database schema and SQL migrations |
 | `scripts/` | Collection, weekly scheduler, test and asset tools |
 | `tests/` | Unit tests, and browser tests in `tests/e2e/` |
@@ -50,7 +50,7 @@ A few design choices:
 
 - Manual corrections are locked, so the next collection cannot overwrite them. The new source version is kept for review.
 - An event moved to a new date keeps its identifier when the source states the previous date, so saved links still work. Ambiguous cases are reported and left unmerged.
-- Duplicates across sources are only suggested. Nothing is merged automatically.
+- Duplicates across sources are only suggested; an editor decides. A merge changes neither record: it lists the kept event, redirects links to the other one, and can be undone.
 
 ## Installation
 
@@ -60,10 +60,11 @@ Requires Node.js 22.13 or later.
 npm ci
 cp .env.example .dev.vars   # then set COLLECTOR_SECRET to a random value
 
-# New local database only: apply the three migrations once, in order
+# New local database only: apply the four migrations once, in order
 npx wrangler d1 execute DB --local --config wrangler.local.json --file drizzle/0000_normal_ender_wiggin.sql
 npx wrangler d1 execute DB --local --config wrangler.local.json --file drizzle/0001_deep_the_santerians.sql
 npx wrangler d1 execute DB --local --config wrangler.local.json --file drizzle/0002_odd_mother_askani.sql
+npx wrangler d1 execute DB --local --config wrangler.local.json --file drizzle/0003_event_merges.sql
 
 npm run dev                 # http://localhost:3000
 ```
@@ -105,7 +106,7 @@ Browser tests need Google Chrome (`COLLECTOR_CHROME` overrides its path).
 
 - The map, neighbourhood guides, food, housing and FAQ sections of the [product plan](PLAN.md) are not built.
 - Coverage is partial: some sources are disabled pending permission or a reliable feed. See the [source register](docs/SOURCE-REGISTER.md).
-- Merging duplicates across sources is still manual work, with no saved decision yet.
+- Duplicates are suggested only when title, day, venue and city match. Other spellings are missed, and a rejected suggestion is not remembered.
 - Weekly collection runs on a local machine. Hosted scheduling and hosted editor sign-in are not set up.
 
 Progress and verification notes are in [docs/PROGRESS.md](docs/PROGRESS.md) (mostly in French).
