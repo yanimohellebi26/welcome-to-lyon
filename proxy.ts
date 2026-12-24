@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from 'next/server';
 /** Tells the root layout which language the page is written in. */
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const headers = new Headers(request.headers);
   headers.set(
     'x-page-locale',
