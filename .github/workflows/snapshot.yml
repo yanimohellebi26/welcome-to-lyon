@@ -1,0 +1,33 @@
+name: Refresh the public listings
+on:
+  schedule:
+    # The Lyon guide collects on Mondays and Thursdays.
+    - cron: '30 9 * * 2,5'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: snapshot
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run snapshot
+      # A broken or unusually small import fails here and is not published.
+      - run: npm test
+      - name: Publish the new listings
+        run: |
+          git diff --quiet -- data && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh the public listings" -- data
+          git push

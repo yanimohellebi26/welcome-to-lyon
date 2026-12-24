@@ -1,142 +1,100 @@
 import Link from 'next/link';
-import { PageIntro } from '@/components/lyon/page-intro';
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import {
-  ArrowUpRight,
-  Music2,
-  Moon,
-  Users,
-  Palette,
-  Dumbbell,
-  GraduationCap,
-  Compass,
-} from 'lucide-react';
-import { SiteHeader, SiteFooter } from '@/components/navigation/site-header';
-export default async function Explore({
-  params,
-}: {
+import { SiteFooter, SiteHeader } from '@/components/navigation/site-header';
+import { GroupList } from '@/components/lyon/group-list';
+import { MeetupList } from '@/components/lyon/meetups';
+import { PageIntro } from '@/components/lyon/page-intro';
+import { Photo } from '@/components/lyon/photo';
+import { formatDate } from '@/lib/design/dates';
+import { pageMetadata } from '@/lib/design/metadata';
+import { addDays, parisDay } from '@/lib/events/period';
+import { allGroups, meetupsOn } from '@/lib/groups/groups';
+
+type Props = {
   params: Promise<{ locale: string }>;
-}) {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+};
+const text = (fr: boolean) =>
+  fr
+    ? {
+        title: 'Rencontrer du monde à Lyon',
+        lead: 'Cafés de langues, sport, jeux, bénévolat : les associations où l’on peut venir sans connaître personne.',
+      }
+    : {
+        title: 'Meet people in Lyon',
+        lead: 'Language cafés, sport, games, volunteering: associations you can join without knowing anyone.',
+      };
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const { title, lead } = text(locale === 'fr');
+  return pageMetadata(locale, '/explore', title, lead);
+}
+export default async function Meet({ params, searchParams }: Props) {
   const { locale } = await params;
   if (!['en', 'fr'].includes(locale)) notFound();
   const fr = locale === 'fr';
-  const entries = [
-    {
-      icon: Compass,
-      category: 'trips',
-      en: 'Trips & excursions',
-      fr: 'Voyages & excursions',
-      enText: 'Explore beyond Lyon, with departures from the city.',
-      frText: 'Partir découvrir ailleurs, au départ de Lyon.',
-    },
-    {
-      icon: Music2,
-      category: 'music',
-      en: 'Music & live shows',
-      fr: 'Musique & concerts',
-      enText: 'A place in front of the stage.',
-      frText: 'Une place devant la scène.',
-    },
-    {
-      icon: Users,
-      category: 'social',
-      en: 'Meet people',
-      fr: 'Faire des rencontres',
-      enText: 'Share an activity. Start a conversation.',
-      frText: 'Partager une activité. Engager la conversation.',
-    },
-    {
-      icon: Moon,
-      category: 'nightlife',
-      en: 'After dark',
-      fr: 'Lyon, la nuit',
-      enText: 'Parties and evenings out.',
-      frText: 'Les soirées et les nuits à prolonger.',
-    },
-    {
-      icon: Palette,
-      category: 'culture',
-      en: 'Culture & discovery',
-      fr: 'Culture & découvertes',
-      enText: 'Make room for something different.',
-      frText: 'Faire une place à la curiosité.',
-    },
-    {
-      icon: Dumbbell,
-      category: 'sport',
-      en: 'Sport & outdoors',
-      fr: 'Sport & plein air',
-      enText: 'Find the next dated sporting activities.',
-      frText: 'Retrouver les prochaines activités sportives datées.',
-    },
-    {
-      icon: GraduationCap,
-      category: 'student',
-      en: 'Student & Erasmus life',
-      fr: 'Vie étudiante & Erasmus',
-      enText: 'Campus, associations and new connections.',
-      frText: 'Campus, associations et nouvelles rencontres.',
-    },
-  ];
+  const { title, lead } = text(fr);
+  const today = parisDay(new Date());
+  const now = ((new Date(today).getUTCDay() + 6) % 7) + 1;
+  const asked = Number((await searchParams).day);
+  const day = asked >= 1 && asked <= 7 && asked % 1 === 0 ? asked : now;
+  const name = (d: number, style: 'long' | 'short') =>
+    formatDate(addDays(today, d - now), locale, { weekday: style });
+  const meetups = meetupsOn(day);
   return (
-    <div className="lyon-site" lang={locale}>
-      <SiteHeader locale={locale} active="explore" path="/explore" />
+    <div className="lyon-site">
+      <SiteHeader
+        locale={locale}
+        active="explore"
+        path="/explore"
+        query={day === now ? '' : `day=${day}`}
+      />
       <main id="main">
-        <PageIntro
-          eyebrow={
-            fr ? 'LYON / SUIVRE SA CURIOSITÉ' : 'LYON / FOLLOW YOUR CURIOSITY'
-          }
-          title={
-            fr ? (
-              <>
-                À chaque envie,
-                <br />
-                <em>une nouvelle découverte.</em>
-              </>
-            ) : (
-              <>
-                Every mood,
-                <br />
-                <em>a new discovery.</em>
-              </>
-            )
-          }
-          description={
-            fr
-              ? 'Un concert, une rencontre ou une escapade : choisissez votre point de départ.'
-              : 'A concert, a new connection or a trip: choose where to begin.'
-          }
-        />
-        <div className="explore-grid">
-          {entries.map((entry) => (
-            <Link
-              className={`explore-tile explore-${entry.category}`}
-              href={
-                entry.category === 'nightlife'
-                  ? `/${locale}/nightlife`
-                  : `/${locale}/events?category=${entry.category}`
-              }
-              key={entry.category}
-            >
-              <span className="explore-icon">
-                <entry.icon size={25} />
-              </span>
-              <div>
-                <h2>{fr ? entry.fr : entry.en}</h2>
-                <p>{fr ? entry.frText : entry.enText}</p>
-              </div>
-              <ArrowUpRight size={20} />
-            </Link>
-          ))}
-        </div>
-        <Link className="text-link" href={`/${locale}/student-life`}>
-          {fr
-            ? 'Besoin de repères pour votre arrivée ?'
-            : 'Looking for a little help settling in?'}
-          <ArrowUpRight size={18} />
-        </Link>
+        <PageIntro title={title} description={lead}>
+          <Photo
+            name="gradins"
+            locale={locale}
+            sizes="(max-width: 800px) 100vw, 40vw"
+            priority
+          />
+        </PageIntro>
+        <section aria-labelledby="regular">
+          <h2 id="regular">
+            {fr
+              ? 'Chaque semaine, ouvert à tous'
+              : 'Every week, open to everyone'}
+          </h2>
+          <nav
+            className="week-tabs"
+            aria-label={fr ? 'Choisir un jour' : 'Choose a day'}
+          >
+            {[1, 2, 3, 4, 5, 6, 7].map((d) => (
+              <Link
+                key={d}
+                href={`/${locale}/explore?day=${d}`}
+                scroll={false}
+                aria-current={d === day ? 'date' : undefined}
+                aria-label={name(d, 'long')}
+              >
+                {name(d, 'short')}
+                <span>{meetupsOn(d).length}</span>
+              </Link>
+            ))}
+          </nav>
+          <MeetupList items={meetups} locale={locale} />
+          <p className="small-note">
+            {fr
+              ? 'Certains rendez-vous s’arrêtent pendant les vacances. Vérifiez auprès de l’association avant de vous déplacer.'
+              : 'Some meet-ups stop during the holidays. Check with the association before you go.'}
+          </p>
+        </section>
+        <section aria-labelledby="groups">
+          <h2 id="groups">{fr ? 'Les associations' : 'Associations'}</h2>
+          <GroupList groups={allGroups} locale={locale} />
+        </section>
       </main>
-      <SiteFooter locale={locale} />
+      <SiteFooter locale={locale} photo={['gradins']} />
     </div>
   );
 }

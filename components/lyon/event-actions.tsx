@@ -1,62 +1,54 @@
 'use client';
 import { useState } from 'react';
 import { Bookmark } from 'lucide-react';
-import Link from 'next/link';
 import { useSaved, toggleSaved } from './saved-store';
-export function EventActions({ id, locale }: { id: string; locale: string }) {
+export function EventActions({
+  id,
+  locale,
+  day,
+}: {
+  id: string;
+  locale: string;
+  /** The session to put in the calendar. */
+  day: string;
+}) {
   const { ids, ready, unavailable } = useSaved();
-  const [message, setMessage] = useState('');
+  const [full, setFull] = useState(false);
   const fr = locale === 'fr';
   const saved = ids.includes(id);
   return (
     <div className="event-actions">
-      <div className="actions">
-        <button
-          className="button save-button"
-          disabled={!ready}
-          aria-pressed={saved}
-          onClick={() =>
-            setMessage(
-              toggleSaved(id)
-                ? saved
-                  ? fr
-                    ? 'Retiré des favoris'
-                    : 'Removed from saved'
-                  : fr
-                    ? 'Événement enregistré'
-                    : 'Event saved'
-                : fr
-                  ? 'La limite est de 100 événements.'
-                  : 'You can save up to 100 events.',
-            )
-          }
-        >
-          <Bookmark size={18} aria-hidden="true" />
-          {saved
+      <button
+        type="button"
+        className="button secondary save-button"
+        disabled={!ready}
+        aria-pressed={saved}
+        onClick={() => setFull(!toggleSaved(id))}
+      >
+        <Bookmark
+          size={18}
+          aria-hidden="true"
+          fill={saved ? 'currentColor' : 'none'}
+        />
+        {saved ? (fr ? 'Enregistré' : 'Saved') : fr ? 'Enregistrer' : 'Save'}
+      </button>
+      <a
+        className="button secondary"
+        href={`/api/events/${id}/calendar${day ? `?day=${day}` : ''}`}
+      >
+        {fr ? 'Ajouter à l’agenda' : 'Add to calendar'}
+      </a>
+      {(full || unavailable) && (
+        <p className="small-note" role="alert">
+          {full
             ? fr
-              ? 'Enregistré ✓'
-              : 'Saved ✓'
+              ? 'Vous avez déjà 100 sorties enregistrées.'
+              : 'You already have 100 saved events.'
             : fr
-              ? 'Enregistrer'
-              : 'Save event'}
-        </button>
-        <a className="text-link" href={`/api/events/${id}/calendar`}>
-          {fr ? 'Ajouter au calendrier' : 'Add to calendar'} ↓
-        </a>
-        <Link className="text-link" href={`/${locale}/saved`}>
-          {fr ? 'Mes favoris' : 'My saved events'} →
-        </Link>
-      </div>
-      <p className="small-note">
-        {unavailable
-          ? fr
-            ? 'Stockage indisponible : favoris conservés pour cette visite uniquement.'
-            : 'Storage unavailable: saves last only for this visit.'
-          : fr
-            ? 'Favoris enregistrés sur cet appareil uniquement, sans compte.'
-            : 'Saved on this device only, without an account.'}
-      </p>
-      <output aria-live="polite">{message}</output>
+              ? 'Votre navigateur bloque l’enregistrement : la liste dure le temps de la visite.'
+              : 'Your browser blocks storage: the list lasts for this visit only.'}
+        </p>
+      )}
     </div>
   );
 }

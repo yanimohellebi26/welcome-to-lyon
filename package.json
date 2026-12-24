@@ -18,7 +18,7 @@
     "collect:status": "node scripts/collect-weekly.mjs --status",
     "test:e2e": "playwright test",
     "test:editorial": "npm run build && node scripts/test-editorial.mjs",
-    "snapshot": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/export-snapshot.mjs",
+    "snapshot": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/import-guide.mjs",
     "build:public": "vite build --config vite.public.config.ts"
   },
   "dependencies": {

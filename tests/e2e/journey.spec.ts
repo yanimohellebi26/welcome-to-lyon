@@ -37,7 +37,7 @@ for (const locale of ['fr', 'en']) {
     await expect(save).toHaveAttribute('aria-pressed', 'true');
     await page.reload();
     await expect(save).toHaveAttribute('aria-pressed', 'true');
-    const official = page.locator('.detail-ticket a.button');
+    const official = page.locator('.detail-ticket > a.button');
     await expect(official).toHaveAttribute('href', event.sourceUrl);
     // Observe the outbound action without purchasing or depending on a third party.
     await page.route(event.sourceUrl, (route) =>
@@ -85,7 +85,7 @@ for (const locale of ['fr', 'en']) {
       'data-appearance',
       'light',
     );
-    for (const path of ['explore', 'student-life', 'design-system']) {
+    for (const path of ['', 'explore', 'student-life', 'plans']) {
       await page.goto(`/${locale}/${path}`);
       expect(
         await page.evaluate(
@@ -124,7 +124,7 @@ test('keyboard focus, pagination and 200% CSS zoom reflow', async ({
   await page.locator('.detail-back').click();
   await expect(page).toHaveURL(/page=2/);
   if (testInfo.project.name === 'desktop') {
-    await page.goto('/fr/design-system');
+    await page.goto('/fr/student-life');
     await page.evaluate(() => {
       document.body.style.zoom = '2';
     });
@@ -138,4 +138,29 @@ test('keyboard focus, pagination and 200% CSS zoom reflow', async ({
       fullPage: true,
     });
   }
+});
+
+test('arrival answers set the visa deadline and stay after a reload', async ({
+  page,
+}) => {
+  await page.goto('/fr/student-life');
+  const visa = page.locator('#vls-ts-validation');
+  await expect(visa).toBeVisible();
+  await expect(visa.locator('input')).toBeEnabled();
+  await page.locator('.segmented label').last().click();
+  await page.locator('.arrival-form input[type=date]').fill('2030-01-10');
+  await expect(visa.locator('.step-due')).toHaveText(/avant le 10 avril/);
+  await visa.locator('input').check();
+  await page.reload();
+  await expect(visa.locator('input')).toBeChecked();
+  await page.locator('.segmented label').first().click();
+  await expect(visa).toHaveCount(0);
+});
+
+test('a day of the week shows its own meet-ups', async ({ page }) => {
+  await page.goto('/fr/explore?day=1');
+  const monday = await page.locator('.meetup-list').innerText();
+  await page.locator('.week-tabs a').nth(1).click();
+  await expect(page).toHaveURL(/day=2/);
+  await expect(page.locator('.meetup-list')).not.toHaveText(monday);
 });

@@ -1,57 +1,70 @@
-import { EventImage } from '@/components/lyon/event-image';
+import Link from 'next/link';
+import type { Metadata } from 'next';
+import { notFound, redirect } from 'next/navigation';
+import { ArrowLeft, ArrowUpRight } from 'lucide-react';
+import { SiteFooter, SiteHeader } from '@/components/navigation/site-header';
 import { CorrectionReport } from '@/components/lyon/correction-report';
 import { EventActions } from '@/components/lyon/event-actions';
-import { SiteHeader, SiteFooter } from '@/components/navigation/site-header';
-import { eventTime, categoryLabel } from '@/lib/design/labels';
-import {
-  Clock3,
-  MapPin,
-  Ticket,
-  ArrowLeft,
-  ArrowUpRight,
-  Info,
-} from 'lucide-react';
-import Link from 'next/link';
-import { notFound, redirect } from 'next/navigation';
+import { isRun, priceLabel } from '@/components/lyon/event-card';
+import { EventImage } from '@/components/lyon/event-image';
+import { formatDate, longDay, shortDate } from '@/lib/design/dates';
+import { categoryLabel } from '@/lib/design/labels';
+import { pageMetadata } from '@/lib/design/metadata';
+import { nextSession, parisDay } from '@/lib/events/period';
 import { resolveEvent } from '@/lib/events/repository';
 import { sources } from '@/lib/events/sources';
-export default async function Detail({
-  params,
-  searchParams,
-}: {
+
+type Props = {
   params: Promise<{ locale: string; id: string }>;
   searchParams: Promise<Record<string, string | string[] | undefined>>;
-}) {
+};
+const validId = (id: string) => /^[a-f0-9]{24}$/.test(id);
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, id } = await params;
-  if (!['en', 'fr'].includes(locale) || !/^[a-f0-9]{24}$/.test(id)) notFound();
+  const event = validId(id) ? (await resolveEvent(id))?.event : null;
+  if (!event) return {};
+  return pageMetadata(
+    locale,
+    `/events/${id}`,
+    event.title,
+    `${longDay(parisDay(event.start), locale)}, ${event.venue || event.city}`,
+  );
+}
+
+export default async function Detail({ params, searchParams }: Props) {
+  const { locale, id } = await params;
+  if (!['en', 'fr'].includes(locale) || !validId(id)) notFound();
   const found = await resolveEvent(id);
   if (!found) notFound();
-  const e = found.event;
-  const p = await searchParams,
-    fr = locale === 'fr',
-    t = (a: string, b: string) => (fr ? b : a);
-  const query = new URLSearchParams(
-    Object.entries(p).filter(
+  const fr = locale === 'fr',
+    t = (en: string, french: string) => (fr ? french : en);
+  const p = Object.fromEntries(
+    Object.entries(await searchParams).filter(
       (x): x is [string, string] => typeof x[1] === 'string',
     ),
-  ).toString();
+  );
+  const query = new URLSearchParams(p).toString();
   // Temporary on purpose: an editor can undo the merge.
   if (found.mergedInto)
     redirect(
       `/${locale}/events/${found.mergedInto}${query ? `?${query}` : ''}`,
     );
-  const source = sources.find((s) => s.id === e.sourceId),
-    night = e.categories.includes('nightlife');
-  const fmt = (date: string, options: Intl.DateTimeFormatOptions) =>
-    new Intl.DateTimeFormat(fr ? 'fr-FR' : 'en-GB', {
-      ...options,
-      timeZone: 'Europe/Paris',
-    }).format(new Date(date));
+  // Someone who came from a given day sees the session of that day.
+  const day = /^\d{4}-\d{2}-\d{2}$/.test(p.period ?? '') ? p.period : '';
+  const e = (day && nextSession(found.event, day)) || found.event;
+  const source = sources.find((s) => s.id === e.sourceId);
+  const run = isRun(e);
+  const time = (value: string) =>
+    formatDate(value, locale, { hour: '2-digit', minute: '2-digit' });
+  const others = (e.sessions ?? []).filter((s) => s.start !== e.start);
+  const place = [e.venue, e.address ?? e.city].filter(Boolean).join(', ');
+  const price = priceLabel(e, locale);
   return (
-    <div lang={locale} className={`lyon-site ${night ? 'night-mode' : ''}`}>
+    <div className="lyon-site">
       <SiteHeader
         locale={locale}
-        active={night ? 'nightlife' : 'events'}
+        active="events"
         path={`/events/${id}`}
         query={query}
       />
@@ -60,172 +73,166 @@ export default async function Detail({
           className="text-link detail-back"
           href={`/${locale}/events${query ? `?${query}` : ''}`}
         >
-          <ArrowLeft size={17} />
-          {t('Back to my results', 'Retour à mes résultats')}
+          <ArrowLeft size={17} aria-hidden="true" />
+          {t('Back to the events', 'Retour aux sorties')}
         </Link>
+        <h1>{e.title}</h1>
+        {e.status !== 'scheduled' && (
+          <p className="event-status">
+            {e.status === 'cancelled'
+              ? t('Cancelled', 'Annulé')
+              : t(
+                  'Postponed: check the new date with the organiser',
+                  'Reporté : vérifiez la nouvelle date auprès de l’organisateur',
+                )}
+          </p>
+        )}
         <div className="detail-layout">
-          <div>
-            <section className="detail-heading motion-enter">
-              <p className="eyebrow">
-                {e.categories.map((c) => categoryLabel(c, locale)).join(' / ')}
-              </p>
-              <h1>{e.title}</h1>
-              <p className="detail-subtitle">
-                <MapPin size={19} />
-                {e.categories.includes('trips')
-                  ? `${t('Destination', 'Destination')} : ${e.venue}`
-                  : `${e.venue} · ${e.city}`}
-              </p>
-              {e.status !== 'scheduled' && (
-                <p className="event-status">
-                  {e.status === 'cancelled'
-                    ? t('Cancelled', 'Annulé')
-                    : t(
-                        'Postponed — check the revised date',
-                        'Reporté — vérifiez la nouvelle date',
+          <div className="detail-ticket">
+            <dl>
+              <div>
+                <dt>{t('When', 'Quand')}</dt>
+                <dd>
+                  <strong>
+                    {run
+                      ? t(
+                          `Until ${shortDate(parisDay(e.end!), locale)}`,
+                          `Jusqu’au ${shortDate(parisDay(e.end!), locale)}`,
+                        )
+                      : longDay(parisDay(e.start), locale)}
+                  </strong>
+                  <span>
+                    {run
+                      ? t(
+                          'Check opening days and hours with the organiser',
+                          'Jours et horaires à vérifier auprès de l’organisateur',
+                        )
+                      : e.precision === 'date'
+                        ? t(
+                            'Time not given: check with the organiser',
+                            'Horaire non indiqué : vérifiez auprès de l’organisateur',
+                          )
+                        : `${time(e.start)}${e.end ? ` – ${time(e.end)}` : ''}`}
+                  </span>
+                </dd>
+              </div>
+              <div>
+                <dt>
+                  {e.categories.includes('trips')
+                    ? t('Destination', 'Destination')
+                    : t('Where', 'Où')}
+                </dt>
+                <dd>
+                  <strong>{e.venue || e.city}</strong>
+                  <span>{e.address ?? e.city}</span>
+                  {e.departureLocation && (
+                    <span>
+                      {t('Leaves from', 'Départ')} {e.departureLocation}
+                    </span>
+                  )}
+                  {!e.categories.includes('trips') &&
+                    (e.address || e.venue) && (
+                      <a
+                        className="text-link"
+                        href={`https://www.openstreetmap.org/search?query=${encodeURIComponent(e.address ?? place)}`}
+                      >
+                        {t('Show on a map', 'Voir sur une carte')}
+                      </a>
+                    )}
+                </dd>
+              </div>
+              <div>
+                <dt>{t('Price', 'Prix')}</dt>
+                <dd>
+                  <strong>
+                    {price ||
+                      t(
+                        'Not given by the organiser',
+                        'Non indiqué par l’organisateur',
                       )}
-                </p>
-              )}
-              <EventActions id={id} locale={locale} />
-            </section>
+                  </strong>
+                  {e.freeForStudents && e.priceText && (
+                    <span>
+                      {t('Otherwise', 'Sinon')} {e.priceText}
+                    </span>
+                  )}
+                </dd>
+              </div>
+              <div>
+                <dt>{t('Type', 'Type')}</dt>
+                <dd>
+                  {e.categories.map((c) => categoryLabel(c, locale)).join(', ')}
+                </dd>
+              </div>
+            </dl>
+            <a className="button" href={e.sourceUrl}>
+              {t('Official page', 'Page officielle')}
+              <ArrowUpRight size={18} aria-hidden="true" />
+            </a>
+            <EventActions
+              id={id}
+              locale={locale}
+              day={run ? '' : parisDay(e.start)}
+            />
+          </div>
+          <div>
             <EventImage
               image={e.image}
               title={e.title}
               locale={locale}
               detail
             />
-            <section className="detail-editorial">
-              <h2>{t('Before you go', 'Avant d’y aller')}</h2>
-              {e.editorialText?.[fr ? 'fr' : 'en'] && (
-                <p>{e.editorialText[fr ? 'fr' : 'en']}</p>
-              )}
+            {e.editorialText?.[fr ? 'fr' : 'en'] && (
+              <p>{e.editorialText[fr ? 'fr' : 'en']}</p>
+            )}
+            {others.length > 0 && (
+              <section className="other-dates">
+                <h2>{t('Other dates', 'Autres dates')}</h2>
+                <ul>
+                  {others.slice(0, 12).map((s) => (
+                    <li key={s.start}>
+                      <Link
+                        href={`/${locale}/events/${id}?period=${parisDay(s.start)}`}
+                      >
+                        {longDay(parisDay(s.start), locale)}
+                        {s.start.length > 10 && <span>{time(s.start)}</span>}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+                {others.length > 12 && (
+                  <p className="small-note">
+                    {t(
+                      `And ${others.length - 12} more on the official page.`,
+                      `Et ${others.length - 12} autres sur la page officielle.`,
+                    )}
+                  </p>
+                )}
+              </section>
+            )}
+            <section className="detail-source">
+              <h2>
+                {t('Where this comes from', 'D’où vient cette information')}
+              </h2>
               <p>
                 {t(
-                  'Find the published date and venue here. The organiser’s page has the latest booking and admission conditions.',
-                  'Retrouvez ici la date et le lieu annoncés. La page de l’organisateur précise les dernières conditions d’inscription et d’entrée.',
+                  `${source?.name ?? e.sourceId}, read on ${shortDate(parisDay(e.fetchedAt), locale)}. The organiser may have changed the details since.`,
+                  `${source?.name ?? e.sourceId}, lu le ${shortDate(parisDay(e.fetchedAt), locale)}. L’organisateur a pu changer les détails depuis.`,
                 )}
               </p>
-              {night && (
+              {e.editorialEvidence && (
                 <p>
-                  {t(
-                    'Dress code and age restrictions: not specified in the collected information. Check with the organiser before booking.',
-                    'Tenue et limite d’âge : non précisées dans les informations collectées. À vérifier auprès de l’organisateur avant de réserver.',
-                  )}
+                  {t('Corrected on', 'Corrigé le')}{' '}
+                  {shortDate(parisDay(e.editorialEvidence.checkedAt), locale)}.{' '}
+                  <a href={e.editorialEvidence.url}>
+                    {t('Reference', 'Référence')}
+                  </a>
                 </p>
               )}
-              <p className="small-note">
-                <Info size={16} className="inline-icon" />
-                {t(
-                  'Times are shown in Lyon local time (Europe/Paris).',
-                  'Les horaires sont affichés à l’heure de Lyon (Europe/Paris).',
-                )}
-              </p>
+              <CorrectionReport eventId={id} locale={locale} />
             </section>
           </div>
-          <aside
-            className="detail-ticket"
-            aria-label={t(
-              'Event details and booking',
-              'Détails et réservation',
-            )}
-          >
-            <div className="ticket-date">
-              <strong>{fmt(e.start, { day: '2-digit' })}</strong>
-              <div>
-                <span>{fmt(e.start, { weekday: 'long' })}</span>
-                <span>{fmt(e.start, { month: 'long', year: 'numeric' })}</span>
-              </div>
-            </div>
-            <dl className="detail-facts">
-              <div>
-                <Clock3 size={19} />
-                <div>
-                  <dt>{t('When', 'Quand')}</dt>
-                  <dd>
-                    {eventTime(e.start, e.precision, locale)}
-                    {e.end && e.precision === 'datetime'
-                      ? ` → ${eventTime(e.end, e.precision, locale)}`
-                      : ''}
-                  </dd>
-                  {e.end &&
-                    fmt(e.end, { dateStyle: 'short' }) !==
-                      fmt(e.start, { dateStyle: 'short' }) && (
-                      <dd className="small-note">
-                        {t('Ends', 'Fin le')}{' '}
-                        {fmt(e.end, { dateStyle: 'long' })}
-                      </dd>
-                    )}
-                </div>
-              </div>
-              <div>
-                <MapPin size={19} />
-                <div>
-                  <dt>
-                    {e.categories.includes('trips')
-                      ? t('Destination', 'Destination')
-                      : t('Where', 'Où')}
-                  </dt>
-                  <dd>{e.venue}</dd>
-                  <dd className="small-note">{e.city}</dd>
-                  {e.departureLocation && (
-                    <dd>
-                      {t('Departure / return', 'Départ / retour')} :{' '}
-                      {e.departureLocation}
-                    </dd>
-                  )}
-                </div>
-              </div>
-              <div>
-                <Ticket size={19} />
-                <div>
-                  <dt>{t('Admission', 'Entrée')}</dt>
-                  <dd>
-                    {e.priceCents === null
-                      ? t('Price not announced', 'Tarif non annoncé')
-                      : e.priceCents === 0
-                        ? t('Free', 'Gratuit')
-                        : `${e.priceCents / 100} €`}
-                  </dd>
-                  <dd className="small-note">
-                    {t(
-                      'Conditions to confirm with the organiser.',
-                      'Conditions à confirmer auprès de l’organisateur.',
-                    )}
-                  </dd>
-                </div>
-              </div>
-            </dl>
-            <a className="button" href={e.sourceUrl}>
-              {t(
-                'Official details & booking',
-                'Infos et réservation officielles',
-              )}
-              <ArrowUpRight size={18} />
-            </a>
-            {e.editorialEvidence && (
-              <p className="source-note">
-                {t(
-                  'Documented editorial correction',
-                  'Correction éditoriale documentée',
-                )}{' '}
-                · {fmt(e.editorialEvidence.checkedAt, { dateStyle: 'medium' })}.{' '}
-                <a className="text-link" href={e.editorialEvidence.url}>
-                  {t('Correction reference', 'Référence de correction')}
-                </a>
-              </p>
-            )}
-            <p className="source-note">
-              {t('Source', 'Source')} : {source?.name ?? e.sourceId}.{' '}
-              {t('Collected', 'Collecté le')}{' '}
-              {fmt(e.fetchedAt, { dateStyle: 'medium', timeStyle: 'short' })}.{' '}
-              {t(
-                'Collection is not an editorial verification of every detail.',
-                'La collecte ne constitue pas une vérification éditoriale de chaque information.',
-              )}
-            </p>
-          </aside>
         </div>
-        <CorrectionReport eventId={id} locale={locale} />
       </main>
       <SiteFooter locale={locale} />
     </div>

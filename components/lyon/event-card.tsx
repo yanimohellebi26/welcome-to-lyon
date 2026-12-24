@@ -1,10 +1,34 @@
-import { EventImage } from './event-image';
 import Link from 'next/link';
-import { ArrowUpRight, Clock3, MapPin } from 'lucide-react';
 import type { EventRecord } from '@/lib/events/domain';
-import { categoryLabel, eventTime } from '@/lib/design/labels';
-import { underWay } from '@/lib/events/period';
-import { sources } from '@/lib/events/sources';
+import { categoryLabel } from '@/lib/design/labels';
+import { formatDate, shortDate } from '@/lib/design/dates';
+import { parisDay } from '@/lib/events/period';
+
+export function priceLabel(e: EventRecord, locale: string) {
+  const fr = locale === 'fr';
+  if (e.priceCents === 0) return fr ? 'Gratuit' : 'Free';
+  if (e.freeForStudents)
+    return fr ? 'Gratuit pour les étudiants' : 'Free for students';
+  if (e.priceText) return e.priceText;
+  if (e.priceCents === null) return '';
+  return new Intl.NumberFormat(fr ? 'fr-FR' : 'en-GB', {
+    style: 'currency',
+    currency: e.currency ?? 'EUR',
+    minimumFractionDigits: e.priceCents % 100 ? 2 : 0,
+  }).format(e.priceCents / 100);
+}
+/** The one category worth showing first. */
+export const mainCategory = (e: EventRecord) =>
+  ['trips', 'student', 'social', 'nightlife'].find((c) =>
+    e.categories.includes(c),
+  ) ??
+  e.categories[0] ??
+  'activities';
+/** Runs over several days, such as an exhibition or a market. */
+export const isRun = (e: EventRecord) =>
+  !!e.end && Date.parse(e.end) - Date.parse(e.start) > 86400000;
+
+/** One line of the agenda: time, title and place, price. */
 export function EventCard({
   event: e,
   locale,
@@ -18,85 +42,45 @@ export function EventCard({
 }) {
   const fr = locale === 'fr';
   const Heading = headingLevel === 4 ? 'h4' : 'h3';
-  const category = e.categories.includes('trips')
-    ? 'trips'
-    : e.categories.includes('nightlife')
-      ? 'nightlife'
-      : e.categories.includes('social')
-        ? 'social'
-        : (e.categories[0] ?? 'activities');
-  const started = underWay(e);
-  // The start of a run under way has passed: its last day is the useful one.
-  const date = new Date(started ? e.end! : e.start);
+  const price = priceLabel(e, locale);
+  const free = e.priceCents === 0 || e.freeForStudents;
+  const more = (e.sessions ?? []).filter((s) => s.start > e.start).length;
   return (
     <Link
-      className={`event-card tone-${category}`}
+      className="event-card"
       href={`/${locale}/events/${e.id}${query ? `?${query}` : ''}`}
     >
-      <div className="event-card-visual">
-        <EventImage image={e.image} title={e.title} locale={locale} />
-        <div className="event-date">
-          <span>
-            {started
-              ? fr
-                ? 'jusqu’au'
-                : 'until'
-              : new Intl.DateTimeFormat(fr ? 'fr-FR' : 'en-GB', {
-                  weekday: 'short',
-                  timeZone: 'Europe/Paris',
-                }).format(date)}
-          </span>
-          <strong>
-            {new Intl.DateTimeFormat(fr ? 'fr-FR' : 'en-GB', {
-              day: '2-digit',
-              timeZone: 'Europe/Paris',
-            }).format(date)}
-          </strong>
-          <span>
-            {new Intl.DateTimeFormat(fr ? 'fr-FR' : 'en-GB', {
-              month: 'short',
-              timeZone: 'Europe/Paris',
-            }).format(date)}
-          </span>
-        </div>
-      </div>
-      <div className="event-card-body">
-        <div className="event-card-top">
-          <span className="category-label">
-            {categoryLabel(category, locale)}
-          </span>
-          <ArrowUpRight className="card-arrow" size={20} />
-        </div>
+      <span className="event-time">
+        {isRun(e) ? (
+          `${fr ? 'jusqu’au' : 'until'} ${shortDate(parisDay(e.end!), locale)}`
+        ) : e.precision === 'datetime' ? (
+          formatDate(e.start, locale, {
+            hour: '2-digit',
+            minute: '2-digit',
+          })
+        ) : (
+          <small>{fr ? 'heure à vérifier' : 'check the time'}</small>
+        )}
+      </span>
+      <span className="event-what">
         <Heading>{e.title}</Heading>
-        <p className="event-venue">
-          <MapPin size={15} />
-          {e.categories.includes('trips')
-            ? `${fr ? 'Destination' : 'Destination'} : ${e.venue}`
-            : `${e.venue} · ${e.city}`}
-          {e.departureLocation &&
-            ` · ${fr ? 'Départ' : 'From'} : ${e.departureLocation}`}
-        </p>
-        <div className="event-meta">
-          <span>
-            <Clock3 size={15} />
-            {eventTime(e.start, e.precision, locale)}
-          </span>
-          <span>
-            {e.priceCents === null
-              ? fr
-                ? 'Tarif non annoncé'
-                : 'Price not announced'
-              : e.priceCents === 0
-                ? fr
-                  ? 'Gratuit'
-                  : 'Free'
-                : `${e.priceCents / 100} €`}
-          </span>
-        </div>
-        <p className="event-source">
-          {sources.find((s) => s.id === e.sourceId)?.name ?? e.sourceId}
-        </p>
-      </div>
+        <span className="event-where">
+          {[e.venue, e.city !== 'Lyon' && e.city !== e.venue && e.city]
+            .filter(Boolean)
+            .join(', ')}
+          {more > 0 && (
+            <span className="event-more">
+              {fr
+                ? `${more} autre${more > 1 ? 's' : ''} date${more > 1 ? 's' : ''}`
+                : `${more} more date${more > 1 ? 's' : ''}`}
+            </span>
+          )}
+        </span>
+      </span>
+      <span className="event-side">
+        <span>{categoryLabel(mainCategory(e), locale)}</span>
+        {price && <strong data-free={free || undefined}>{price}</strong>}
+      </span>
     </Link>
   );
 }

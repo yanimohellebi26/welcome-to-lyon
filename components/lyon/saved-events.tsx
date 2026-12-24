@@ -2,7 +2,8 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useSaved, toggleSaved } from './saved-store';
-import { upcoming, type EventRecord } from '@/lib/events/domain';
+import type { EventRecord } from '@/lib/events/domain';
+import { SavedRow } from './saved-row';
 export function SavedEvents({ locale }: { locale: string }) {
   const { ids, ready, unavailable } = useSaved();
   const [events, setEvents] = useState<Record<string, EventRecord | null>>({});
@@ -51,147 +52,77 @@ export function SavedEvents({ locale }: { locale: string }) {
       await navigator.clipboard.writeText(url.href);
       setMessage(
         fr
-          ? 'Lien copié. Toute personne qui le reçoit peut consulter cette sélection.'
-          : 'Link copied. Anyone receiving it can view this selection.',
+          ? 'Lien copié. Toute personne qui le reçoit voit cette liste.'
+          : 'Link copied. Anyone who has it can see this list.',
       );
     } catch {
       setMessage(fr ? 'Copiez le lien ci-dessous.' : 'Copy the link below.');
     }
   }
+  if (!ready) return <p>{fr ? 'Chargement…' : 'Loading…'}</p>;
+  if (!ids.length)
+    return (
+      <div className="empty-agenda">
+        <h2>{fr ? 'Rien d’enregistré pour l’instant' : 'Nothing saved yet'}</h2>
+        <p>
+          {fr
+            ? 'Ouvrez une sortie et appuyez sur « Enregistrer ».'
+            : 'Open an event and press “Save”.'}
+        </p>
+        <Link className="button" href={`/${locale}/events`}>
+          {fr ? 'Voir les sorties' : 'See the events'}
+        </Link>
+      </div>
+    );
   return (
     <>
-      <p>
-        {fr
-          ? 'Retrouvez vos sorties et préparez une sélection à partager.'
-          : 'Keep your plans together and prepare a shortlist to share.'}
-      </p>
-      <p className="small-note">
-        {unavailable
-          ? fr
-            ? 'Le stockage est indisponible.'
-            : 'Device storage is unavailable.'
-          : fr
-            ? 'Favoris stockés sur cet appareil. Aucun compte nécessaire.'
-            : 'Saves stay on this device. No account needed.'}
-      </p>
-      {!ready ? (
-        <p>{fr ? 'Chargement…' : 'Loading…'}</p>
-      ) : ids.length === 0 ? (
-        <div className="empty-agenda">
-          <h2>
-            {fr
-              ? 'Vos prochains souvenirs commencent ici.'
-              : 'Your next memories start here.'}
-          </h2>
-          <p>
-            {fr
-              ? 'Ouvrez une sortie et sélectionnez Enregistrer.'
-              : 'Open an event and choose Save event.'}
-          </p>
-          <Link className="button" href={`/${locale}/events`}>
-            {fr ? 'Explorer les sorties' : 'Explore events'} →
-          </Link>
-        </div>
-      ) : (
-        <>
-          <div className="actions">
-            <button
-              className="button"
-              onClick={() => {
-                void share();
-              }}
-            >
-              {fr ? 'Partager la sélection' : 'Share shortlist'} ↗
-            </button>
-            <span className="small-note">
-              {fr
-                ? 'Le lien partage jusqu’à 50 événements publics, sans données personnelles.'
-                : 'The link shares up to 50 public events, without personal data.'}
-            </span>
-          </div>
-          <output aria-live="polite">{message}</output>
-          {shareUrl && (
-            <label className="share-link">
-              {fr ? 'Lien de partage' : 'Share link'}
-              <input
-                readOnly
-                value={shareUrl}
-                onFocus={(e) => e.target.select()}
-              />
-            </label>
-          )}
-          {failed && (
-            <p role="alert">
-              {fr
-                ? 'Certaines sorties ne peuvent pas être actualisées. Rechargez la page pour réessayer.'
-                : 'Some events could not be refreshed. Reload to retry.'}
-            </p>
-          )}
-          <div className="saved-list">
-            {ids.map((id) => {
-              const event = events[id];
-              return (
-                <article key={id} className="saved-row">
-                  <div>
-                    {event ? (
-                      <>
-                        <Link href={`/${locale}/events/${id}`}>
-                          <h2>{event.title}</h2>
-                        </Link>
-                        <p>
-                          {event.venue} ·{' '}
-                          {new Intl.DateTimeFormat(fr ? 'fr-FR' : 'en-GB', {
-                            dateStyle: 'medium',
-                            timeZone: 'Europe/Paris',
-                          }).format(new Date(event.start))}
-                        </p>
-                        <span>
-                          {event.status === 'cancelled'
-                            ? fr
-                              ? 'Annulé'
-                              : 'Cancelled'
-                            : event.status === 'postponed'
-                              ? fr
-                                ? 'Reporté'
-                                : 'Postponed'
-                              : !upcoming(event)
-                                ? fr
-                                  ? 'Événement passé'
-                                  : 'Past event'
-                                : ''}
-                        </span>
-                      </>
-                    ) : (
-                      <p>
-                        {event === null
-                          ? fr
-                            ? 'Cet événement n’est plus disponible.'
-                            : 'This event is no longer available.'
-                          : fr
-                            ? failed
-                              ? 'Événement temporairement indisponible.'
-                              : 'Actualisation de l’événement…'
-                            : failed
-                              ? 'Event temporarily unavailable.'
-                              : 'Refreshing event…'}
-                      </p>
-                    )}
-                  </div>
-                  <button
-                    className="text-link"
-                    onClick={() => toggleSaved(id)}
-                    aria-label={
-                      (fr ? 'Retirer ' : 'Remove ') + (event?.title || id)
-                    }
-                  >
-                    {fr ? 'Retirer' : 'Remove'}
-                  </button>
-                </article>
-              );
-            })}
-          </div>
-        </>
+      {unavailable && (
+        <p role="alert">
+          {fr
+            ? 'Votre navigateur bloque l’enregistrement : la liste dure le temps de la visite.'
+            : 'Your browser blocks storage: the list lasts for this visit only.'}
+        </p>
       )}
+      <div className="actions">
+        <button
+          type="button"
+          className="button"
+          onClick={() => {
+            void share();
+          }}
+        >
+          {fr ? 'Copier le lien à partager' : 'Copy a link to share'}
+        </button>
+        <output aria-live="polite">{message}</output>
+      </div>
+      {shareUrl && (
+        <label className="field share-link">
+          <span>{fr ? 'Lien de partage' : 'Share link'}</span>
+          <input readOnly value={shareUrl} onFocus={(e) => e.target.select()} />
+        </label>
+      )}
+      {failed && (
+        <p role="alert">
+          {fr
+            ? 'Certaines sorties ne se chargent pas. Rechargez la page.'
+            : 'Some events are not loading. Reload the page.'}
+        </p>
+      )}
+      <ul className="saved-list">
+        {ids.map((id) => (
+          <li key={id}>
+            <SavedRow event={events[id]} locale={locale} />
+            <button
+              type="button"
+              className="quiet-button"
+              onClick={() => toggleSaved(id)}
+              aria-label={`${fr ? 'Retirer' : 'Remove'} ${events[id]?.title ?? id}`}
+            >
+              {fr ? 'Retirer' : 'Remove'}
+            </button>
+          </li>
+        ))}
+      </ul>
     </>
   );
 }

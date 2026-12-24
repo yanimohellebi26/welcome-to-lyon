@@ -1,14 +1,22 @@
-import type { EventRecord } from './domain.ts';
+import { upcoming, type EventRecord } from './domain.ts';
 import { parisInstant } from './erasmus-place.ts';
 export const periods = ['', 'tonight', 'week', 'weekend'] as const;
 export type Period = (typeof periods)[number];
+/** A named period, or one day written YYYY-MM-DD. */
+export const validPeriod = (value: string) =>
+  periods.includes(value as Period) || validDay(value);
+const validDay = (value: string) =>
+  /^\d{4}-\d{2}-\d{2}$/.test(value) &&
+  Number.isFinite(Date.parse(value)) &&
+  new Date(value).toISOString().startsWith(value);
+const dayFormat = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'Europe/Paris',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+});
 export function parisDay(value: string | Date) {
-  return new Intl.DateTimeFormat('en-CA', {
-    timeZone: 'Europe/Paris',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-  }).format(new Date(value));
+  return dayFormat.format(new Date(value));
 }
 /** A run of several days that began before today, such as an exhibition. */
 export function underWay(
@@ -28,7 +36,7 @@ export function startingFirst(events: EventRecord[], now = new Date()) {
     ...events.filter((e) => underWay(e, now)),
   ];
 }
-function addDays(day: string, n: number) {
+export function addDays(day: string, n: number) {
   return new Date(Date.parse(day) + n * 86400000).toISOString().slice(0, 10);
 }
 export function matchesPeriod(
@@ -38,6 +46,11 @@ export function matchesPeriod(
 ) {
   if (!period) return true;
   const today = parisDay(now);
+  if (validDay(period))
+    return (
+      parisDay(event.start) <= period &&
+      parisDay(event.end ?? event.start) >= period
+    );
   if (period === 'tonight') {
     if (event.precision === 'date') return false;
     const hour = Number(
@@ -66,4 +79,23 @@ export function matchesPeriod(
   return (
     parisDay(event.start) <= until && parisDay(event.end ?? event.start) >= from
   );
+}
+
+/** The first coming session that fits the period, as the event to show. */
+export function nextSession(
+  event: EventRecord,
+  period: string,
+  now = new Date(),
+): EventRecord | null {
+  const sessions = event.sessions ?? [{ start: event.start, end: event.end }];
+  for (const { start, end } of sessions) {
+    const one: EventRecord = {
+      ...event,
+      start,
+      end,
+      precision: start.length === 10 ? 'date' : 'datetime',
+    };
+    if (upcoming(one, now) && matchesPeriod(one, period, now)) return one;
+  }
+  return null;
 }

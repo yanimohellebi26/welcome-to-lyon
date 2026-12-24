@@ -1,0 +1,1019 @@
+[
+ {
+  "id": "cvec",
+  "when": "before",
+  "who": "all",
+  "title": {
+   "fr": "Payer la CVEC ou obtenir l’exonération",
+   "en": "Pay the CVEC or get the exemption"
+  },
+  "summary": {
+   "fr": "Vous devez obtenir une attestation CVEC avant de vous inscrire. Les étudiants en échange sous convention entre établissements ne sont pas concernés.",
+   "en": "You need a CVEC certificate before you can enrol. Exchange students under an agreement between institutions are not concerned."
+  },
+  "deadline": {
+   "fr": "Avant votre inscription administrative.",
+   "en": "Before your administrative enrolment."
+  },
+  "cost": {
+   "fr": "105 € pour 2026-2027. Exonérés : boursiers sur critères sociaux, réfugiés, bénéficiaires de la protection subsidiaire, demandeurs d’asile.",
+   "en": "€105 for 2026-2027. Exempt: holders of need-based grants, refugees, people with subsidiary protection, asylum seekers."
+  },
+  "needs": {
+   "fr": [],
+   "en": []
+  },
+  "steps": {
+   "fr": [
+    "Créez votre compte sur messervices.etudiant.gouv.fr.",
+    "Connectez-vous à cvec.etudiant.gouv.fr, puis payez ou faites valider votre exonération.",
+    "Téléchargez l’attestation et remettez-la à votre établissement."
+   ],
+   "en": [
+    "Create your account on messervices.etudiant.gouv.fr.",
+    "Log in to cvec.etudiant.gouv.fr, then pay or have your exemption confirmed.",
+    "Download the certificate and give it to your institution."
+   ]
+  },
+  "link": {
+   "label": "cvec.etudiant.gouv.fr",
+   "url": "https://cvec.etudiant.gouv.fr/"
+  },
+  "source": {
+   "label": "Étudiant.gouv : CVEC, une démarche de rentrée",
+   "url": "https://www.etudiant.gouv.fr/fr/cvec-une-demarche-de-rentree-incontournable-955"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "crous-housing",
+  "when": "before",
+  "who": "all",
+  "title": {
+   "fr": "Chercher un logement Crous ou Lokaviz",
+   "en": "Look for Crous or Lokaviz housing"
+  },
+  "summary": {
+   "fr": "La phase principale du Crous n’est pas ouverte aux étudiants internationaux. Ils peuvent réserver pendant la phase complémentaire. Lokaviz publie des offres de particuliers.",
+   "en": "The main Crous phase is not open to international students. They can book during the complementary phase. Lokaviz lists private landlords’ offers."
+  },
+  "deadline": {
+   "fr": "Pour 2026-2027, la phase complémentaire est annoncée du 7 juillet au 29 octobre 2026.",
+   "en": "For 2026-2027, the complementary phase was announced for 7 July to 29 October 2026."
+  },
+  "cost": {
+   "fr": "70 € de frais de réservation au Crous, déduits du premier loyer.",
+   "en": "€70 Crous booking fee, deducted from the first rent."
+  },
+  "needs": {
+   "fr": [
+    "Pour contacter un bailleur sur Lokaviz : numéro INE ou preuve d’inscription"
+   ],
+   "en": [
+    "To contact a landlord on Lokaviz: INE student number or proof of enrolment"
+   ]
+  },
+  "steps": {
+   "fr": [
+    "Demandez à votre établissement s’il propose des logements.",
+    "Consultez régulièrement trouverunlogement.lescrous.fr : il n’y a pas de liste d’attente.",
+    "Consultez aussi les offres de Lokaviz."
+   ],
+   "en": [
+    "Ask your institution whether it offers housing.",
+    "Check trouverunlogement.lescrous.fr regularly: there is no waiting list.",
+    "Also check the offers on Lokaviz."
+   ]
+  },
+  "link": {
+   "label": "trouverunlogement.lescrous.fr",
+   "url": "https://trouverunlogement.lescrous.fr/"
+  },
+  "source": {
+   "label": "Étudiant.gouv : attribution des logements en résidence",
+   "url": "https://www.etudiant.gouv.fr/fr/comment-se-passe-l-attribution-des-logements-en-residence-73"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "visale",
+  "when": "before",
+  "who": "all",
+  "title": {
+   "fr": "Obtenir la garantie Visale",
+   "en": "Get the Visale rent guarantee"
+  },
+  "summary": {
+   "fr": "Si vous avez de 18 à 30 ans, Action Logement peut se porter garant de votre loyer. Le bailleur doit accepter cette garantie.",
+   "en": "If you are 18 to 30, Action Logement can act as guarantor for your rent. The landlord has to accept the guarantee."
+  },
+  "deadline": {
+   "fr": "Avant de signer le bail.",
+   "en": "Before you sign the lease."
+  },
+  "cost": {
+   "fr": "Gratuit.",
+   "en": "Free."
+  },
+  "needs": {
+   "fr": [],
+   "en": []
+  },
+  "steps": {
+   "fr": [
+    "Vérifiez le loyer maximum de votre commune avec le simulateur.",
+    "Créez votre espace sur visale.fr et demandez votre visa.",
+    "Donnez le visa au bailleur, qui crée l’acte de cautionnement.",
+    "Signez le bail ensuite."
+   ],
+   "en": [
+    "Check the maximum rent for your town with the simulator.",
+    "Create your account on visale.fr and request your Visale certificate.",
+    "Give it to the landlord, who sets up the guarantee deed.",
+    "Sign the lease afterwards."
+   ]
+  },
+  "link": {
+   "label": "visale.fr",
+   "url": "https://www.visale.fr/"
+  },
+  "source": {
+   "label": "Service Public : garantie Visale",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33453"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "eu-no-visa",
+  "when": "before",
+  "who": "eu",
+  "title": {
+   "fr": "Étudiants UE, EEE et Suisse : ni visa ni titre de séjour",
+   "en": "EU, EEA and Swiss students: no visa or residence permit"
+  },
+  "summary": {
+   "fr": "Vous n’avez besoin ni de visa ni de titre de séjour. Au-delà de 3 mois, vous devez être inscrit, avoir une assurance maladie et des ressources suffisantes.",
+   "en": "You need neither a visa nor a residence permit. Beyond 3 months, you must be enrolled, have health insurance and have sufficient resources."
+  },
+  "deadline": null,
+  "cost": null,
+  "needs": {
+   "fr": [
+    "Carte d’identité ou passeport en cours de validité",
+    "Preuve d’inscription",
+    "Assurance maladie",
+    "Ressources suffisantes"
+   ],
+   "en": [
+    "Valid identity card or passport",
+    "Proof of enrolment",
+    "Health insurance",
+    "Sufficient resources"
+   ]
+  },
+  "steps": {
+   "fr": [
+    "Voyagez avec une pièce d’identité valide.",
+    "Gardez votre preuve d’inscription et d’assurance.",
+    "Si vous le souhaitez, demandez une carte de séjour d’étudiant européen, qui est facultative."
+   ],
+   "en": [
+    "Travel with a valid identity document.",
+    "Keep your proof of enrolment and insurance.",
+    "If you wish, apply for a European student residence card, which is optional."
+   ]
+  },
+  "link": {
+   "label": "Service Public",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2651"
+  },
+  "source": {
+   "label": "Service Public : séjour d’un Européen en France",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2651"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "ehic",
+  "when": "before",
+  "who": "eu",
+  "title": {
+   "fr": "Demander la carte européenne d’assurance maladie (CEAM)",
+   "en": "Get a European Health Insurance Card (EHIC)"
+  },
+  "summary": {
+   "fr": "Avec une CEAM valable jusqu’à la fin de l’année universitaire, vous n’avez pas à vous inscrire sur etudiant-etranger.ameli.fr. Sans CEAM, vous devez vous y inscrire.",
+   "en": "With an EHIC valid until the end of the academic year, you do not register on etudiant-etranger.ameli.fr. Without an EHIC, you must register there."
+  },
+  "deadline": {
+   "fr": "Avant votre départ.",
+   "en": "Before you leave."
+  },
+  "cost": null,
+  "needs": {
+   "fr": [],
+   "en": []
+  },
+  "steps": {
+   "fr": [
+    "Demandez la carte à l’organisme d’assurance maladie de votre pays.",
+    "Vérifiez qu’elle est valable jusqu’à la fin de l’année universitaire.",
+    "Présentez-la aux professionnels de santé en France."
+   ],
+   "en": [
+    "Ask the health insurance body in your country for the card.",
+    "Check that it is valid until the end of the academic year.",
+    "Show it to health professionals in France."
+   ]
+  },
+  "link": {
+   "label": "ameli.fr",
+   "url": "https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-france/vous-venez-etudier-en-france"
+  },
+  "source": {
+   "label": "ameli.fr : vous venez étudier en France",
+   "url": "https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-france/vous-venez-etudier-en-france"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "vls-ts-validation",
+  "when": "month1",
+  "who": "non-eu",
+  "title": {
+   "fr": "Valider votre visa étudiant VLS-TS",
+   "en": "Validate your VLS-TS student visa"
+  },
+  "summary": {
+   "fr": "Votre visa long séjour valant titre de séjour doit être validé en ligne après votre arrivée. Les étudiants algériens suivent une autre procédure.",
+   "en": "Your long-stay visa serving as a residence permit must be validated online after you arrive. Algerian students follow another procedure."
+  },
+  "deadline": {
+   "fr": "Dans les 3 mois suivant votre arrivée en France.",
+   "en": "Within 3 months of arriving in France."
+  },
+  "cost": {
+   "fr": "100 €",
+   "en": "€100"
+  },
+  "needs": {
+   "fr": [
+    "Visa (numéro, dates, motif)",
+    "Date d’arrivée en France",
+    "Adresse en France",
+    "Adresse e-mail",
+    "Carte bancaire ou timbre électronique"
+   ],
+   "en": [
+    "Visa (number, dates, reason for stay)",
+    "Date of arrival in France",
+    "Address in France",
+    "Email address",
+    "Bank card or electronic stamp"
+   ]
+  },
+  "steps": {
+   "fr": [
+    "Connectez-vous au site de l’ANEF.",
+    "Saisissez les informations du visa, votre date d’arrivée et votre adresse.",
+    "Payez la taxe.",
+    "Téléchargez la confirmation de validation."
+   ],
+   "en": [
+    "Go to the ANEF website.",
+    "Enter your visa details, arrival date and address.",
+    "Pay the tax.",
+    "Download the validation confirmation."
+   ]
+  },
+  "link": {
+   "label": "ANEF",
+   "url": "https://administration-etrangers-en-france.interieur.gouv.fr/"
+  },
+  "source": {
+   "label": "Campus France : valider son visa long séjour",
+   "url": "https://www.campusfrance.org/en/how-to-validate-your-long-stay-visa-visa-long-sejour-upon-your-arrival-in-france"
+  },
+  "checked": "2026-12-24",
+  "dueMonths": 3
+ },
+ {
+  "id": "algerian-residence-certificate",
+  "when": "month1",
+  "who": "non-eu",
+  "title": {
+   "fr": "Étudiants algériens : demander le certificat de résidence",
+   "en": "Algerian students: apply for the residence certificate"
+  },
+  "summary": {
+   "fr": "Si vous êtes algérien et venez avec un visa de long séjour étudiant, vous devez demander en ligne un certificat de résidence d’un an, renouvelable.",
+   "en": "If you are Algerian and come on a long-stay student visa, you must apply online for a one-year residence certificate, which is renewable."
+  },
+  "deadline": null,
+  "cost": {
+   "fr": "150 € pour la première délivrance.",
+   "en": "€150 for the first certificate."
+  },
+  "needs": {
+   "fr": [
+    "Visa de long séjour et passeport",
+    "Extrait d’acte de naissance avec filiation",
+    "Justificatif de domicile de moins de 3 mois",
+    "Ressources d’au moins 891,80 € par mois",
+    "Attestation d’inscription et e-photo"
+   ],
+   "en": [
+    "Long-stay visa and passport",
+    "Birth certificate showing parents’ names",
+    "Proof of address less than 3 months old",
+    "Resources of at least €891.80 a month",
+    "Proof of enrolment and digital ID photo"
+   ]
+  },
+  "steps": {
+   "fr": [
+    "Faites traduire vos actes d’état civil par un traducteur agréé.",
+    "Déposez la demande en ligne.",
+    "Retirez le certificat à la préfecture avec la preuve de paiement."
+   ],
+   "en": [
+    "Have your civil status documents translated by an approved translator.",
+    "Submit the application online.",
+    "Collect the certificate at the prefecture with proof of payment."
+   ]
+  },
+  "link": {
+   "label": "ANEF",
+   "url": "https://administration-etrangers-en-france.interieur.gouv.fr/"
+  },
+  "source": {
+   "label": "Service Public : certificat de résidence d’un an pour Algérien",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2215"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "health-insurance",
+  "when": "month1",
+  "who": "non-eu",
+  "title": {
+   "fr": "S’inscrire à la Sécurité sociale",
+   "en": "Register for French health insurance"
+  },
+  "summary": {
+   "fr": "Inscrivez-vous en ligne pour que vos frais de santé soient pris en charge. Vous recevez d’abord un numéro provisoire et une attestation provisoire.",
+   "en": "Register online so that your health costs are covered. You first receive a temporary number and a temporary certificate."
+  },
+  "deadline": null,
+  "cost": {
+   "fr": "Gratuit.",
+   "en": "Free."
+  },
+  "needs": {
+   "fr": [
+    "Passeport ou carte d’identité",
+    "Titre de séjour valide",
+    "Attestation de scolarité de l’année en cours",
+    "RIB ou IBAN",
+    "Acte de naissance (copie intégrale ou extrait avec filiation)"
+   ],
+   "en": [
+    "Passport or identity card",
+    "Valid residence permit",
+    "Proof of enrolment for the current year",
+    "Bank details (RIB or IBAN)",
+    "Birth certificate (full copy or extract showing parents)"
+   ]
+  },
+  "steps": {
+   "fr": [
+    "Créez votre dossier sur etudiant-etranger.ameli.fr et déposez vos documents.",
+    "Téléchargez l’attestation provisoire et déclarez un médecin traitant.",
+    "Une fois le numéro définitif reçu, demandez la carte Vitale et ouvrez un compte ameli."
+   ],
+   "en": [
+    "Create your file on etudiant-etranger.ameli.fr and upload your documents.",
+    "Download the temporary certificate and declare a primary care doctor.",
+    "Once you have the final number, request the Vitale card and open an ameli account."
+   ]
+  },
+  "link": {
+   "label": "etudiant-etranger.ameli.fr",
+   "url": "https://etudiant-etranger.ameli.fr/"
+  },
+  "source": {
+   "label": "ameli.fr : vous venez étudier en France",
+   "url": "https://www.ameli.fr/assure/droits-demarches/europe-international/protection-sociale-france/vous-venez-etudier-en-france"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "caf-housing-aid",
+  "when": "week1",
+  "who": "all",
+  "title": {
+   "fr": "Demander une aide au logement à la Caf (APL ou ALS)",
+   "en": "Apply for Caf housing aid (APL or ALS)"
+  },
+  "summary": {
+   "fr": "Depuis le 1er juillet 2026, un étudiant hors UE, EEE et Suisse n’y a droit que s’il a une bourse sur critères sociaux, un emploi ou un contrat en alternance. Les étudiants réfugiés ou apatrides gardent ce droit.",
+   "en": "Since 1 July 2026, students from outside the EU, EEA and Switzerland qualify only with a need-based grant, a job or a work-study contract. Refugee and stateless students keep this right."
+  },
+  "deadline": {
+   "fr": "Dès le mois d’entrée dans le logement : l’APL est due à partir du mois qui suit la demande.",
+   "en": "In the month you move in: APL is due from the month after your application."
+  },
+  "cost": null,
+  "needs": {
+   "fr": [
+    "Bail",
+    "Coordonnées du bailleur (SIRET si société)",
+    "RIB à votre nom",
+    "Titre de séjour valide si vous n’êtes pas européen"
+   ],
+   "en": [
+    "Lease",
+    "Landlord’s details (SIRET number if a company)",
+    "Bank details (RIB) in your name",
+    "Valid residence permit if you are not European"
+   ]
+  },
+  "steps": {
+   "fr": [
+    "Vérifiez que vous remplissez les conditions et estimez le montant avec le simulateur.",
+    "Faites la demande sur caf.fr ou dans l’application Caf.",
+    "Envoyez les justificatifs demandés."
+   ],
+   "en": [
+    "Check that you meet the conditions and estimate the amount with the simulator.",
+    "Apply on caf.fr or in the Caf app.",
+    "Send the supporting documents requested."
+   ]
+  },
+  "link": {
+   "label": "Caf du Rhône : aide au logement étudiant",
+   "url": "https://caf.fr/allocataires/caf-du-rhone/offre-de-service/logement/vous-etes-etudiant-et-vous-souhaitez-beneficier-des-aides-au-logement"
+  },
+  "source": {
+   "label": "Service Public : APL",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12006"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "tcl-pass",
+  "when": "week1",
+  "who": "all",
+  "title": {
+   "fr": "Prendre un abonnement TCL",
+   "en": "Get a TCL transport pass"
+  },
+  "summary": {
+   "fr": "Le tarif réduit concerne tous les 18-25 ans et les étudiants de 26 et 27 ans. L’abonnement 1 mois va du premier au dernier jour du mois.",
+   "en": "The reduced fare is for everyone aged 18 to 25 and students aged 26 or 27. The 1-month pass runs from the first to the last day of the month."
+  },
+  "deadline": null,
+  "cost": {
+   "fr": "26 € par mois pour les zones 1 et 2, 35 € pour toutes les zones, 260 € pour 12 mois en zones 1 et 2. Carte TCL : 5 €.",
+   "en": "€26 a month for zones 1 and 2, €35 for all zones, €260 for 12 months in zones 1 and 2. TCL card: €5."
+  },
+  "needs": {
+   "fr": [
+    "Pièce d’identité",
+    "Photo récente",
+    "Justificatif étudiant (26 et 27 ans)"
+   ],
+   "en": [
+    "Identity document",
+    "Recent photo",
+    "Proof of student status (ages 26 and 27)"
+   ]
+  },
+  "steps": {
+   "fr": [
+    "Créez votre carte TCL en ligne ou en agence.",
+    "Choisissez les zones et la formule : 1 mois, 12 mois ou prélèvement mensuel.",
+    "Validez à chaque montée et à chaque correspondance."
+   ],
+   "en": [
+    "Get your TCL card online or at a TCL office.",
+    "Choose the zones and the plan: 1 month, 12 months or monthly direct debit.",
+    "Tap your card each time you board or change."
+   ]
+  },
+  "link": {
+   "label": "tcl.fr",
+   "url": "https://www.tcl.fr/titres-et-tarifs/tous-les-titres-et-abonnements"
+  },
+  "source": {
+   "label": "TCL : guide du réseau à partir du 1er septembre 2026 (PDF)",
+   "url": "https://www.tcl.fr/sites/default/files/2026-05/TCL_Campagne_Unification_Guide_Tarifaire_Mai2026_W.pdf"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "velov",
+  "when": "week1",
+  "who": "all",
+  "title": {
+   "fr": "Se déplacer à vélo : Vélo’v et FreeVélo’v",
+   "en": "Get around by bike: Vélo’v and FreeVélo’v"
+  },
+  "summary": {
+   "fr": "De 14 à 25 ans, vous avez un tarif annuel jeune pour les vélos en libre-service Vélo’v. FreeVélo’v prête aussi un vélo gratuitement, de 3 à 12 mois.",
+   "en": "From 14 to 25, you get a youth annual rate for Vélo’v shared bikes. FreeVélo’v also lends you a bike free of charge for 3 to 12 months."
+  },
+  "deadline": null,
+  "cost": {
+   "fr": "Vélo’v 14-25 ans : 19,50 € par an, 30 premières minutes de chaque trajet incluses. FreeVélo’v : gratuit.",
+   "en": "Vélo’v ages 14 to 25: €19.50 a year, first 30 minutes of each ride included. FreeVélo’v: free."
+  },
+  "needs": {
+   "fr": [],
+   "en": []
+  },
+  "steps": {
+   "fr": [
+    "Pour les trajets courts, abonnez-vous sur le site Vélo’v.",
+    "Pour un vélo à garder plusieurs mois, inscrivez-vous sur freevelov.grandlyon.com et réservez."
+   ],
+   "en": [
+    "For short rides, subscribe on the Vélo’v website.",
+    "For a bike to keep for several months, sign up on freevelov.grandlyon.com and book."
+   ]
+  },
+  "link": {
+   "label": "velov.grandlyon.com",
+   "url": "https://velov.grandlyon.com/"
+  },
+  "source": {
+   "label": "Lyon Campus : offres étudiantes pour se déplacer",
+   "url": "https://www.lyoncampus.com/vivre/les-offres-etudiantes-pour-se-deplacer"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "crous-meals",
+  "when": "week1",
+  "who": "all",
+  "title": {
+   "fr": "Manger au Crous et activer Izly",
+   "en": "Eat at the Crous and activate Izly"
+  },
+  "summary": {
+   "fr": "Depuis le 4 mai 2026, tous les étudiants ont droit au repas à 1 € dans les restaurants Crous, une fois par service, avec un compte Izly actif.",
+   "en": "Since 4 May 2026, all students can get the €1 meal in Crous restaurants, once per service, with an active Izly account."
+  },
+  "deadline": null,
+  "cost": {
+   "fr": "1 € le repas : un plat et deux accompagnements au plus. Les suppléments sont payants.",
+   "en": "€1 per meal: one main dish and up to two sides. Extras are charged."
+  },
+  "needs": {
+   "fr": [],
+   "en": []
+  },
+  "steps": {
+   "fr": [
+    "Inscrivez-vous sur messervices.etudiant.gouv.fr : vous recevrez l’e-mail d’activation d’Izly.",
+    "Activez le compte et rechargez-le sur izly.fr ou dans l’application.",
+    "Payez en caisse avec votre carte d’étudiant ou le QR code."
+   ],
+   "en": [
+    "Sign up on messervices.etudiant.gouv.fr: you will receive the Izly activation email.",
+    "Activate the account and top it up on izly.fr or in the app.",
+    "Pay at the till with your student card or the QR code."
+   ]
+  },
+  "link": {
+   "label": "izly.fr",
+   "url": "https://www.izly.fr/"
+  },
+  "source": {
+   "label": "Étudiant.gouv : le repas Crous à 1 €",
+   "url": "https://www.etudiant.gouv.fr/fr/comment-beneficier-du-repas-crous-1-eu-3123"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "bank-account",
+  "when": "month1",
+  "who": "all",
+  "title": {
+   "fr": "Ouvrir un compte bancaire, même après un refus",
+   "en": "Open a bank account, even after a refusal"
+  },
+  "summary": {
+   "fr": "Si une banque refuse et que vous n’avez pas de compte en France, la Banque de France peut en désigner une qui devra vous ouvrir un compte.",
+   "en": "If a bank refuses and you have no account in France, the Banque de France can name a bank that must open one for you."
+  },
+  "deadline": {
+   "fr": "Sans réponse de la banque après 15 jours, c’est un refus.",
+   "en": "If the bank has not replied after 15 days, it counts as a refusal."
+  },
+  "cost": {
+   "fr": "Gratuit pour l’ouverture et les services bancaires de base.",
+   "en": "Free for the opening and basic banking services."
+  },
+  "needs": {
+   "fr": [
+    "Pièce d’identité valide",
+    "Justificatif de domicile",
+    "Lettre de refus ou preuve d’une demande de plus de 15 jours",
+    "Déclaration sur l’honneur d’absence de compte",
+    "Formulaire de droit au compte"
+   ],
+   "en": [
+    "Valid identity document",
+    "Proof of address",
+    "Refusal letter or proof of a request over 15 days old",
+    "Signed statement that you have no account",
+    "Right to an account form"
+   ]
+  },
+  "steps": {
+   "fr": [
+    "Demandez l’ouverture d’un compte à une banque.",
+    "En cas de refus, demandez l’attestation de refus.",
+    "Déposez le dossier à la Banque de France en ligne, au guichet ou par courrier.",
+    "Prenez contact avec la banque désignée."
+   ],
+   "en": [
+    "Ask a bank to open an account.",
+    "If it refuses, ask for the refusal letter.",
+    "Submit your file to the Banque de France online, at a branch or by post.",
+    "Contact the bank it names."
+   ]
+  },
+  "link": {
+   "label": "Banque de France : droit au compte",
+   "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers/droit-au-compte-bancaire"
+  },
+  "source": {
+   "label": "Service Public : droit au compte",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2417"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "emergency-numbers",
+  "when": "week1",
+  "who": "all",
+  "title": {
+   "fr": "Connaître les numéros d’urgence",
+   "en": "Know the emergency numbers"
+  },
+  "summary": {
+   "fr": "15 : urgence médicale. 17 : police. 18 : pompiers. 112 : toutes urgences, dans toute l’Union européenne. 114 : personnes sourdes ou malentendantes.",
+   "en": "15: medical emergency. 17: police. 18: fire service. 112: any emergency, across the European Union. 114: deaf or hard of hearing people."
+  },
+  "deadline": null,
+  "cost": null,
+  "needs": {
+   "fr": [],
+   "en": []
+  },
+  "steps": {
+   "fr": [
+    "Enregistrez ces numéros dans votre téléphone.",
+    "Si vous hésitez, appelez le 112 : vous serez orienté vers le bon service.",
+    "Le 114 se contacte par application, SMS ou internet."
+   ],
+   "en": [
+    "Save these numbers in your phone.",
+    "If in doubt, call 112: you will be directed to the right service.",
+    "Reach 114 by app, text message or online."
+   ]
+  },
+  "link": {
+   "label": "Service Public : numéros d’urgence",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  "source": {
+   "label": "Service Public : numéros d’urgence",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "student-health-service",
+  "when": "later",
+  "who": "all",
+  "title": {
+   "fr": "Consulter le service de santé étudiante (SSE)",
+   "en": "Use the student health service (SSE)"
+  },
+  "summary": {
+   "fr": "Lyon 1, Lyon 2 et Lyon 3 ont chacune un service de santé pour leurs étudiants. À Lyon 1, il propose médecine générale, gynécologie, psychologie et vaccins.",
+   "en": "Lyon 1, Lyon 2 and Lyon 3 each have a health service for their students. At Lyon 1 it offers GP care, gynaecology, psychology and vaccines."
+  },
+  "deadline": null,
+  "cost": {
+   "fr": "Gratuit à Lyon 3, même sans carte Vitale. À Lyon 1, sans avance de frais en médecine avec carte Vitale et mutuelle.",
+   "en": "Free at Lyon 3, even without a Vitale card. At Lyon 1, nothing to pay upfront for GP visits with a Vitale card and top-up insurance."
+  },
+  "needs": {
+   "fr": [],
+   "en": []
+  },
+  "steps": {
+   "fr": [
+    "Lyon 1 : 04 27 46 57 57.",
+    "Lyon 2 : 04 78 77 43 10.",
+    "Lyon 3 : 04 78 78 79 83.",
+    "Autre établissement : consultez l’annuaire du portail santé."
+   ],
+   "en": [
+    "Lyon 1: 04 27 46 57 57.",
+    "Lyon 2: 04 78 77 43 10.",
+    "Lyon 3: 04 78 78 79 83.",
+    "Other institution: see the directory on the health portal."
+   ]
+  },
+  "link": {
+   "label": "Portail santé de l’Université de Lyon",
+   "url": "https://masante.universite-lyon.fr/annuaire-sante/dans-vos-etablissements/"
+  },
+  "source": {
+   "label": "Lyon 1 : service de santé étudiante",
+   "url": "https://etu.univ-lyon1.fr/guide-pratique/sante/sse-service-de-sante-etudiante"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "mental-health",
+  "when": "later",
+  "who": "all",
+  "title": {
+   "fr": "Parler à un psychologue",
+   "en": "Talk to a psychologist"
+  },
+  "summary": {
+   "fr": "Santé Psy Étudiant donne droit à 12 séances par an. Le 3040 répond en journée et Nightline de 21 h à 2 h 30. Le 102 reçoit à Lyon 7e.",
+   "en": "Santé Psy Étudiant gives you 12 sessions a year. The 3040 helpline answers by day and Nightline from 9 pm to 2.30 am. Le 102 is a centre in Lyon 7."
+  },
+  "deadline": null,
+  "cost": {
+   "fr": "Gratuit pour Santé Psy Étudiant et le 3040. Sans reste à charge au 102.",
+   "en": "Free for Santé Psy Étudiant and 3040. Nothing left to pay at Le 102."
+  },
+  "needs": {
+   "fr": [],
+   "en": []
+  },
+  "steps": {
+   "fr": [
+    "Choisissez un psychologue sur santepsy.etudiant.gouv.fr et prenez rendez-vous.",
+    "Ou prenez rendez-vous au 102, 102 rue de Marseille, Lyon 7e, en ligne ou par téléphone.",
+    "Pour parler ou être orienté, appelez le 3040."
+   ],
+   "en": [
+    "Choose a psychologist on santepsy.etudiant.gouv.fr and book.",
+    "Or book at Le 102, 102 rue de Marseille, Lyon 7, online or by phone.",
+    "To talk or be directed to help, call 3040."
+   ]
+  },
+  "link": {
+   "label": "santepsy.etudiant.gouv.fr",
+   "url": "https://santepsy.etudiant.gouv.fr/"
+  },
+  "source": {
+   "label": "Service Public : le 3040 et Santé Psy Étudiant",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18990"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "work-hours",
+  "when": "later",
+  "who": "non-eu",
+  "title": {
+   "fr": "Travailler pendant vos études",
+   "en": "Work while you study"
+  },
+  "summary": {
+   "fr": "Vous pouvez travailler 964 heures par an sans autorisation. Les étudiants algériens sont limités à 50 % de la durée annuelle et doivent avoir une autorisation.",
+   "en": "You can work 964 hours a year without a work permit. Algerian students are limited to 50% of annual working time and need a permit."
+  },
+  "deadline": {
+   "fr": "L’employeur vous déclare à la préfecture au moins 2 jours ouvrables avant l’embauche.",
+   "en": "The employer declares you to the prefecture at least 2 working days before you start."
+  },
+  "cost": null,
+  "needs": {
+   "fr": [
+    "VLS-TS validé ou carte de séjour étudiant",
+    "Étudiants algériens : autorisation provisoire de travail"
+   ],
+   "en": [
+    "Validated VLS-TS or student residence card",
+    "Algerian students: provisional work permit"
+   ]
+  },
+  "steps": {
+   "fr": [
+    "Vérifiez que l’employeur a fait la déclaration à la préfecture.",
+    "Comptez vos heures à partir de la validation du visa ou de la délivrance de la carte.",
+    "N’acceptez pas de travail d’auto-entrepreneur : la carte étudiant ne le permet pas."
+   ],
+   "en": [
+    "Check that your employer has made the declaration to the prefecture.",
+    "Count your hours from the visa validation or the issue of the card.",
+    "Do not take self-employed work: the student card does not allow it."
+   ]
+  },
+  "link": {
+   "label": "Service Public : travail des étudiants non européens",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2713"
+  },
+  "source": {
+   "label": "Service Public : travail des étudiants non européens",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2713"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "permit-renewal",
+  "when": "later",
+  "who": "non-eu",
+  "title": {
+   "fr": "Demander votre titre de séjour avant la fin du visa",
+   "en": "Apply for your residence permit before your visa ends"
+  },
+  "summary": {
+   "fr": "Si vous poursuivez vos études après votre VLS-TS, demandez un titre de séjour étudiant en ligne. L’attestation de dépôt ne prouve pas un séjour régulier.",
+   "en": "If you carry on studying after your VLS-TS, apply online for a student residence permit. The filing receipt does not prove legal residence."
+  },
+  "deadline": {
+   "fr": "Entre 4 et 2 mois avant la fin de votre visa ou titre.",
+   "en": "Between 4 and 2 months before your visa or permit expires."
+  },
+  "cost": {
+   "fr": "100 €. Hors délai, 180 € de plus, sauf exceptions.",
+   "en": "€100. If late, €180 more, with some exceptions."
+  },
+  "needs": {
+   "fr": [
+    "Visa ou titre de séjour en cours",
+    "Justificatif de domicile de moins de 6 mois",
+    "Inscription et relevés de notes",
+    "Ressources d’au moins 891,80 € par mois",
+    "E-photo"
+   ],
+   "en": [
+    "Current visa or residence permit",
+    "Proof of address less than 6 months old",
+    "Enrolment and transcripts",
+    "Resources of at least €891.80 a month",
+    "Digital ID photo"
+   ]
+  },
+  "steps": {
+   "fr": [
+    "Notez la date de fin de votre visa.",
+    "Déposez la demande sur le site de l’ANEF.",
+    "Suivez le dossier et répondez aux demandes de compléments.",
+    "Retirez la carte à la préfecture."
+   ],
+   "en": [
+    "Note the date your visa ends.",
+    "Submit the application on the ANEF website.",
+    "Follow your file and answer any request for more documents.",
+    "Collect the card at the prefecture."
+   ]
+  },
+  "link": {
+   "label": "ANEF",
+   "url": "https://administration-etrangers-en-france.interieur.gouv.fr/"
+  },
+  "source": {
+   "label": "Service Public : étudiant étranger en France",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "students-welcome-desk",
+  "when": "week1",
+  "who": "all",
+  "title": {
+   "fr": "Se faire aider : Students Welcome Desk et relations internationales",
+   "en": "Get help: Students Welcome Desk and international offices"
+  },
+  "summary": {
+   "fr": "Le Students Welcome Desk de l’Université de Lyon a fermé le 18 décembre 2026. Il doit rouvrir à la rentrée 2027. D’ici là, contactez votre établissement.",
+   "en": "The Université de Lyon Students Welcome Desk closed on 18 December 2026. It is due to reopen in autumn 2027. Until then, contact your institution."
+  },
+  "deadline": {
+   "fr": "Édition 2026 : du 24 août au 18 décembre.",
+   "en": "2026 edition: 24 August to 18 December."
+  },
+  "cost": null,
+  "needs": {
+   "fr": [],
+   "en": []
+  },
+  "steps": {
+   "fr": [
+    "Consultez la FAQ du Students Welcome Desk.",
+    "Contactez le service des relations internationales de votre établissement."
+   ],
+   "en": [
+    "Read the Students Welcome Desk FAQ.",
+    "Contact the international office of your institution."
+   ]
+  },
+  "link": {
+   "label": "Students Welcome Desk",
+   "url": "https://www.universite-lyon.fr/students-welcome-desk"
+  },
+  "source": {
+   "label": "Université de Lyon : fermeture du Students Welcome Desk",
+   "url": "https://www.universite-lyon.fr/fermeture-du-students-welcome-desk-et-de-la-hotline-432258.kjsp"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "esn-cosmolyon",
+  "when": "week1",
+  "who": "all",
+  "title": {
+   "fr": "Rencontrer du monde avec ESN CosmoLyon",
+   "en": "Meet people with ESN CosmoLyon"
+  },
+  "summary": {
+   "fr": "Cette association accueille les jeunes en mobilité internationale de tous les campus : visites, sport, ateliers et soirées. Elle est basée à la Maison des Étudiants.",
+   "en": "This association welcomes international students and trainees from every campus: visits, sport, workshops and evenings. It is based at the Maison des Étudiants."
+  },
+  "deadline": null,
+  "cost": null,
+  "needs": {
+   "fr": [],
+   "en": []
+  },
+  "steps": {
+   "fr": [
+    "Consultez le calendrier des activités sur esnlyon.org.",
+    "Regardez la Bourse aux Objets pour équiper gratuitement votre logement.",
+    "La Maison des Étudiants se trouve 90 rue de Marseille, Lyon 7e."
+   ],
+   "en": [
+    "See the activities calendar on esnlyon.org.",
+    "Look at the Bourse aux Objets to equip your home for free.",
+    "The Maison des Étudiants is at 90 rue de Marseille, Lyon 7."
+   ]
+  },
+  "link": {
+   "label": "esnlyon.org",
+   "url": "https://www.esnlyon.org/"
+  },
+  "source": {
+   "label": "Lyon Campus : ESN CosmoLyon",
+   "url": "https://www.lyoncampus.com/s-impliquer/annuaire-des-associations-etudiantes/detail/esn-cosmolyon"
+  },
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "french-classes",
+  "when": "month1",
+  "who": "all",
+  "title": {
+   "fr": "Apprendre le français gratuitement ou à petit prix",
+   "en": "Learn French for free or at low cost"
+  },
+  "summary": {
+   "fr": "Lyon Campus recense des cours et ateliers gratuits ou peu chers, dont le café de conversation de la Bibliothèque municipale et les cours de Solidarités Cusset.",
+   "en": "Lyon Campus lists free or cheap classes and workshops, including the Bibliothèque municipale conversation café and the Solidarités Cusset classes."
+  },
+  "deadline": null,
+  "cost": {
+   "fr": "Gratuit ou à petit prix selon l’organisme.",
+   "en": "Free or low cost, depending on the organisation."
+  },
+  "needs": {
+   "fr": [],
+   "en": []
+  },
+  "steps": {
+   "fr": [
+    "Demandez d’abord à votre université : Lyon 2 offre des cours gratuits aux étudiants en échange.",
+    "Consultez la liste de Lyon Campus.",
+    "Vérifiez les horaires auprès de l’organisme avant de vous déplacer."
+   ],
+   "en": [
+    "Ask your university first: Lyon 2 offers free courses to its exchange students.",
+    "See the Lyon Campus list.",
+    "Check the times with the organisation before you go."
+   ]
+  },
+  "link": {
+   "label": "Lyon Campus : étudiants internationaux",
+   "url": "https://www.lyoncampus.com/etudier/etudiants-internationaux"
+  },
+  "source": {
+   "label": "Lyon Campus : étudiants internationaux",
+   "url": "https://www.lyoncampus.com/etudier/etudiants-internationaux"
+  },
+  "checked": "2026-12-24"
+ }
+]

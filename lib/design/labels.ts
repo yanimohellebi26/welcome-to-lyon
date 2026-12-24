@@ -3,6 +3,7 @@ export const categoryLabels: Record<string, [string, string]> = {
   nightlife: ['Nightlife', 'Soirées'],
   music: ['Music', 'Musique'],
   social: ['Meet people', 'Rencontres'],
+  languages: ['Languages', 'Langues'],
   student: ['Student life', 'Vie étudiante'],
   sport: ['Sport', 'Sport'],
   culture: ['Culture', 'Culture'],

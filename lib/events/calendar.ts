@@ -35,7 +35,7 @@ export function eventCalendar(e: EventRecord, now = new Date()) {
     `UID:${e.id}@welcome-to-lyon`,
     `DTSTAMP:${utc(now.toISOString())}`,
     `SUMMARY:${escapeText(e.title)}`,
-    `LOCATION:${escapeText(`${e.venue}, ${e.city}`)}`,
+    `LOCATION:${escapeText([e.venue, e.address ?? e.city].filter(Boolean).join(', '))}`,
     `URL:${e.sourceUrl}`,
     `DESCRIPTION:${escapeText('Source: ' + e.sourceUrl + (e.precision === 'date' ? '\nDate only; event hours are not confirmed.' : ''))}`,
   ];

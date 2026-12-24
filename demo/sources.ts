@@ -1,6 +1,4 @@
-// Only the sources present in the snapshot are offered as filters.
+// The public site names the sources present in its snapshot, and no other.
 import snapshot from '../data/snapshot.json';
-import { sources as all } from '../lib/events/sources.ts';
 
-const present = new Set(snapshot.events.map((e) => e.sourceId));
-export const sources = all.filter((s) => present.has(s.id));
+export const sources = snapshot.sources.map((s) => ({ ...s, enabled: true }));

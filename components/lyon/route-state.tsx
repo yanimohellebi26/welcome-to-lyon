@@ -18,10 +18,9 @@ export function RouteState({
       <main id="main" aria-busy={loading}>
         <Link className="text-link" href={`/${locale}/events`}>
           <ArrowLeft size={18} />
-          {fr ? 'Revenir à l’agenda' : 'Back to events'}
+          {fr ? 'Voir les sorties' : 'See the events'}
         </Link>
         <section className="route-state-panel" aria-labelledby="state-title">
-          <p className="eyebrow">WELCOME TO LYON</p>
           <h1 id="state-title">
             {loading
               ? fr
@@ -38,15 +37,15 @@ export function RouteState({
           <p role={kind === 'error' ? 'alert' : loading ? 'status' : undefined}>
             {loading
               ? fr
-                ? 'Nous préparons les informations demandées.'
-                : 'We’re preparing the information you requested.'
+                ? 'La page se charge.'
+                : 'The page is loading.'
               : kind === 'missing'
                 ? fr
-                  ? 'Le lien a peut-être changé ou cette sortie n’est plus disponible. Retrouvez les autres sorties dans l’agenda.'
-                  : 'The link may have changed or this event is no longer available. Find other plans in the agenda.'
+                  ? 'Le lien a changé, ou cette sortie n’est plus au programme.'
+                  : 'The link has changed, or this event is no longer listed.'
                 : fr
-                  ? 'Réessayez sur cette page : votre recherche reste dans l’adresse. Vous pouvez aussi revenir à l’agenda.'
-                  : 'Try this page again: your search stays in the address. You can also return to the agenda.'}
+                  ? 'Réessayez : votre recherche est gardée.'
+                  : 'Try again: your search is kept.'}
           </p>
           {retry && (
             <button className="button" onClick={retry}>

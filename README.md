@@ -2,35 +2,38 @@
 
 [![CI](https://github.com/yanimohellebi26/welcome-to-lyon/actions/workflows/ci.yml/badge.svg)](https://github.com/yanimohellebi26/welcome-to-lyon/actions/workflows/ci.yml)
 
-A bilingual (French/English) event agenda and arrival guide for international students in Lyon. It collects events from local venues, universities and student associations, stores them in one searchable catalogue, and keeps a link to the official source on every event page.
+A bilingual (French/English) guide for international students arriving in Lyon: which steps to take and by when, where to meet people, and what is on this week.
 
 Live site: https://welcome-to-lyon.vercel.app (read-only, see [Public site](#public-site)).
 
-![Home page in English: search form, quick filters and a panorama of Lyon](docs/screenshots/home.png)
+![Home page in English: a photograph of the Rhône banks with the arrival form, then the next steps](docs/screenshots/home.png)
 
-![Nightlife page in its dark theme, with the nightlife filter applied](docs/screenshots/nightlife.png)
+![Settle in page in dark theme: arrival steps by period, with the visa deadline computed from the arrival date](docs/screenshots/steps.png)
 
-Panorama photo: Gregd1957, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+Photographs: Andrzej Otrębski ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) and Chabe01 (CC BY-SA 4.0).
 
 ## Features
 
-- **Agenda** in both languages, with text search and filters by date, category, source and price. Filters live in the URL and survive navigation.
-- **Event pages** with date, venue, source, collection date and a link to the organiser. Unknown prices and times stay marked as unknown.
-- **Saved events** without an account, `.ics` calendar export, and shareable shortlists.
-- **Arrival checklist** for the first week, stored on the device.
+- **Arrival steps**: 21 steps from the visa to health insurance, housing aid and transport, each with its cost, papers and official page. Nationality and arrival date select the steps and compute the visa deadline. Answers stay on the device.
+- **Meet people**: weekly meet-ups by day of the week, and 107 associations by theme, with those reserved for one school hidden by default.
+- **Events** in both languages, day by day, with text search and filters by date, theme, organiser and price. Filters live in the URL and survive navigation.
+- **Event pages** with every date, address, price, source, collection date and a link to the organiser. Unknown prices and times stay marked as unknown.
+- **Saved events** without an account, `.ics` calendar export, and lists to share by link.
+- **Light and dark themes**, following the system unless the reader chooses.
 - **Editorial desk**, restricted to an allowlist: create, correct, hide or restore events, compare an event with its source, merge duplicates across sources and undo it, with revision checks and an audit log.
 - **Collection** from ten enabled sources, with per-source cadence, bounded retries and a record of every run.
 
 ## Public site
 
-The public version runs on Vercel from `data/snapshot.json`, a dated copy of the upcoming events. The editor, collection and report routes answer 404, nothing is stored on a server, and saved events stay on the device. The snapshot keeps the facts and the organiser's link. It leaves out publisher artwork and Shotgun listings, whose reuse is not authorised.
+The public version runs on Vercel from `data/snapshot.json` (events) and `data/groups.json` (associations). Both come from the public data of [LyonByNight](https://github.com/yanimohellebi26/LyonByNight), the city guide by the same author, limited to the sources whose terms allow reuse. Publisher artwork is left out. The editor, collection and report routes answer 404, nothing is stored on a server, and saved events stay on the device.
 
 ```bash
-npm run snapshot        # rebuild data/snapshot.json from the local database
-npm run build:public    # build the read-only site
+npm run snapshot                   # rebuild both files from the published guide
+npm run snapshot -- ../guide/data  # or from a local copy
+npm run build:public               # build the read-only site
 ```
 
-Commit the new snapshot and push `main` to update the site.
+A [scheduled workflow](.github/workflows/snapshot.yml) runs the import every Tuesday and Friday, tests it and commits the result.
 
 ## Architecture
 
@@ -50,6 +53,8 @@ flowchart LR
 |---|---|
 | `app/` | Pages (`/fr`, `/en`), editorial desk and API routes |
 | `lib/events/` | Source adapters, normalisation, reconciliation, queries |
+| `lib/arrival/`, `lib/groups/` | Arrival steps and deadlines, meet-ups and associations |
+| `demo/` | What the read-only site uses in place of the database |
 | `lib/editor/` | Editor access, corrections, duplicate detection and merges |
 | `db/`, `drizzle/` | Database schema and SQL migrations |
 | `scripts/` | Collection, weekly scheduler, test and asset tools |
@@ -86,9 +91,10 @@ The catalogue starts empty. With the server running, `npm run collect` fetches t
 
 | Page | Address |
 |---|---|
-| Home and agenda | `/en`, `/en/events` (or `/fr`) |
-| Nightlife | `/en/nightlife` |
-| Arrival checklist | `/en/student-life` |
+| Home | `/en` (or `/fr`) |
+| Arrival steps | `/en/student-life` |
+| Meet-ups and associations | `/en/explore` |
+| Events | `/en/events`, `/en/nightlife` |
 | Saved events | `/en/saved` |
 | Editorial desk | `/editor` ([setup](docs/EDITORIAL.md)) |
 
@@ -115,10 +121,12 @@ Browser tests need Google Chrome (`COLLECTOR_CHROME` overrides its path).
 
 ## Limits
 
-- The map, neighbourhood guides, food, housing and FAQ sections of the [product plan](PLAN.md) are not built.
+- Rules and prices were read on official pages on the date shown under each step. They change every year: the official link prevails.
+- Associations announce their meet-ups for the academic year; some stop during the holidays.
+- The map, neighbourhood guides and FAQ of the [product plan](PLAN.md) are not built.
 - Coverage is partial: some sources are disabled pending permission or a reliable feed. See the [source register](docs/SOURCE-REGISTER.md).
 - Duplicates are suggested only when title, day, venue and city match. Other spellings are missed, and a rejected suggestion is not remembered.
-- Weekly collection runs on a local machine. Hosted scheduling and hosted editor sign-in are not set up.
+- The private version's weekly collection runs on a local machine. Hosted scheduling and hosted editor sign-in are not set up.
 
 Progress and verification notes are in [docs/PROGRESS.md](docs/PROGRESS.md) (mostly in French).
 

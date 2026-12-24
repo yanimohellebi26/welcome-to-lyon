@@ -14,6 +14,12 @@ export type EventRecord = {
   categories: string[];
   priceCents: number | null;
   currency: string | null;
+  /** Price as the organiser writes it, when it is not a single amount. */
+  priceText?: string;
+  freeForStudents?: boolean;
+  address?: string;
+  /** Every coming session, in order, when there are several. */
+  sessions?: { start: string; end: string | null }[];
   status: 'scheduled' | 'cancelled' | 'postponed';
   fetchedAt: string;
   previousStarts?: string[];
@@ -75,10 +81,10 @@ export function matches(
   return (
     (!q ||
       normalizeText(
-        [e.title, e.venue, e.city, ...e.categories].join(' '),
+        [e.title, e.venue, e.address, e.city, ...e.categories].join(' '),
       ).includes(normalizeText(q))) &&
     (!category || e.categories.includes(category)) &&
-    (!free || e.priceCents === 0) &&
+    (!free || e.priceCents === 0 || !!e.freeForStudents) &&
     e.status !== 'cancelled'
   );
 }

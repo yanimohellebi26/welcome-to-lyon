@@ -1,7 +1,12 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import type { EventRecord } from '../lib/events/domain.ts';
-import { startingFirst, underWay } from '../lib/events/period.ts';
+import {
+  nextSession,
+  startingFirst,
+  underWay,
+  validPeriod,
+} from '../lib/events/period.ts';
 
 const now = new Date('2026-12-24T12:00:00Z');
 const event = (id: string, start: string, end: string | null) =>
@@ -29,4 +34,26 @@ void test('a night that runs past midnight keeps its own date', () => {
 void test('a run starting today or later is not under way', () => {
   assert.equal(underWay(event('x', '2026-12-24', '2027-01-10'), now), false);
   assert.equal(underWay(contest, now), true);
+});
+
+void test('a repeated event shows the session of the chosen day', () => {
+  const quiz = {
+    ...event('quiz', '2026-12-26T19:00:00.000Z', null),
+    sessions: [
+      { start: '2026-12-26T19:00:00.000Z', end: null },
+      { start: '2027-01-02T19:00:00.000Z', end: null },
+    ],
+  } as EventRecord;
+  assert.equal(nextSession(quiz, '', now)?.start, '2026-12-26T19:00:00.000Z');
+  assert.equal(
+    nextSession(quiz, '2027-01-02', now)?.start,
+    '2027-01-02T19:00:00.000Z',
+  );
+  assert.equal(nextSession(quiz, '2027-01-03', now), null);
+});
+
+void test('a period is a known name or a real day', () => {
+  assert.ok(validPeriod('') && validPeriod('weekend'));
+  assert.ok(validPeriod('2027-01-02'));
+  assert.ok(!validPeriod('2027-02-30') && !validPeriod('demain'));
 });

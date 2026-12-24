@@ -1,35 +1,50 @@
 import Link from 'next/link';
-import { EditorialImage } from '@/components/lyon/editorial-image';
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import {
-  ArrowRight,
-  ArrowUpRight,
-  Moon,
-  Sun,
-  Users,
-  X,
-  Sparkles,
-  Compass,
-} from 'lucide-react';
-import { sources } from '@/lib/events/sources';
-import { listEvents } from '@/lib/events/repository';
-import { parisDay, periods, underWay, type Period } from '@/lib/events/period';
-import { categoryLabel, categoryLabels } from '@/lib/design/labels';
-import { SiteHeader, SiteFooter } from '@/components/navigation/site-header';
-import { EventCard } from '@/components/lyon/event-card';
+import { X } from 'lucide-react';
+import { SiteFooter, SiteHeader } from '@/components/navigation/site-header';
 import { AgendaFilters } from '@/components/lyon/agenda-filters';
-import { ArrivalChecklist } from '@/components/lyon/arrival-checklist';
-import {
-  Pagination,
-  PaginationContent,
-  PaginationItem,
-  PaginationLink,
-} from '@/components/ui/pagination';
+import { DayStrip } from '@/components/lyon/day-strip';
+import { EventCard, isRun } from '@/components/lyon/event-card';
+import { PageIntro } from '@/components/lyon/page-intro';
+import { formatDate, longDay } from '@/lib/design/dates';
+import { categoryLabel, categoryLabels } from '@/lib/design/labels';
+import { pageMetadata } from '@/lib/design/metadata';
+import type { EventRecord } from '@/lib/events/domain';
+import { parisDay, validPeriod } from '@/lib/events/period';
+import { listEvents } from '@/lib/events/repository';
+import { sources } from '@/lib/events/sources';
+
 export type AgendaProps = {
   params: Promise<{ locale: string }>;
   searchParams: Promise<Record<string, string | string[] | undefined>>;
-  mode?: 'home' | 'events' | 'nightlife';
+  mode?: 'events' | 'nightlife';
 };
+const perPage = 30;
+const periodNames: Record<string, [string, string]> = {
+  '': ['Any date', 'Toutes les dates'],
+  tonight: ['Tonight', 'Ce soir'],
+  week: ['This week', 'Cette semaine'],
+  weekend: ['This weekend', 'Ce week-end'],
+};
+const text = (fr: boolean) =>
+  fr
+    ? {
+        title: 'Que faire à Lyon',
+        lead: 'Concerts, sport, expositions et soirées, relevés chez les organisateurs. Chaque ligne renvoie à la page officielle.',
+      }
+    : {
+        title: 'What’s on in Lyon',
+        lead: 'Concerts, sport, exhibitions and nights out, taken from the organisers. Every line links to the official page.',
+      };
+export async function generateMetadata({
+  params,
+}: AgendaProps): Promise<Metadata> {
+  const { locale } = await params;
+  const { title, lead } = text(locale === 'fr');
+  return pageMetadata(locale, '/events', title, lead);
+}
+
 export default async function Agenda({
   params,
   searchParams,
@@ -38,495 +53,251 @@ export default async function Agenda({
   const { locale } = await params;
   if (!['fr', 'en'].includes(locale)) notFound();
   const fr = locale === 'fr',
-    t = (en: string, frText: string) => (fr ? frText : en);
-  const raw = await searchParams;
+    l = fr ? 1 : 0;
   const p = Object.fromEntries(
-    Object.entries(raw).filter(
+    Object.entries(await searchParams).filter(
       (x): x is [string, string] => typeof x[1] === 'string',
     ),
   );
-  const q = (p.q ?? '').slice(0, 100);
+  const q = (p.q ?? '').slice(0, 100).trim();
   const category = p.category ?? (mode === 'nightlife' ? 'nightlife' : '');
   const source = p.source ?? '',
     period = p.period ?? '';
   if (
     (category && !categoryLabels[category]) ||
     (source && !sources.some((s) => s.id === source)) ||
-    !periods.includes(period as Period) ||
+    !validPeriod(period) ||
     !['', '0', '1'].includes(p.free ?? '')
   )
     notFound();
-  let events: Awaited<ReturnType<typeof listEvents>> = [],
+  const free = p.free === '1';
+  let events: EventRecord[] = [],
     failed = false;
   try {
-    events = await listEvents(q, category, p.free === '1', source, period);
+    events = await listEvents(q, category, free, source, period);
   } catch {
     failed = true;
   }
-  const page = Math.min(
-    Math.max(1, Math.floor(Number(p.page) || 1)),
-    Math.max(1, Math.ceil(events.length / 12)),
-  );
-  const night = category === 'nightlife';
-  const home = mode === 'home';
-  const active = {
+  // Dated events first; exhibitions and other long runs follow, on their own.
+  events = [...events.filter((e) => !isRun(e)), ...events.filter(isRun)];
+  const pages = Math.max(1, Math.ceil(events.length / perPage));
+  const page = Math.min(Math.max(1, Math.floor(Number(p.page) || 1)), pages);
+  const active: Record<string, string> = {
     ...(q ? { q } : {}),
     ...(category ? { category } : {}),
     ...(source ? { source } : {}),
     ...(period ? { period } : {}),
-    ...(p.free === '1' ? { free: '1' } : {}),
+    ...(free ? { free: '1' } : {}),
   };
   const query = new URLSearchParams({
     ...active,
     ...(page > 1 ? { page: String(page) } : {}),
   }).toString();
-  const href = (changes: Record<string, string>) =>
-    `/${locale}/events?${new URLSearchParams({ ...active, ...changes })}#results`;
-  const visible = home
-    ? events.slice(0, 6)
-    : events.slice((page - 1) * 12, page * 12);
-  const groups = new Map<string, typeof visible>();
-  for (const event of visible) {
-    const day = underWay(event) ? 'under-way' : parisDay(event.start);
-    groups.set(day, [...(groups.get(day) ?? []), event]);
+  const base = `/${locale}/events`;
+  const href = (changes: Record<string, string>) => {
+    const next = Object.entries({ ...active, ...changes }).filter((x) => x[1]);
+    return next.length ? `${base}?${new URLSearchParams(next)}` : base;
+  };
+  const days = new Map<string, EventRecord[]>();
+  for (const e of events.slice((page - 1) * perPage, page * perPage)) {
+    const day = isRun(e) ? 'run' : parisDay(e.start);
+    days.set(day, [...(days.get(day) ?? []), e]);
   }
-  const periodLabel =
-    period === 'tonight'
-      ? t('Tonight', 'Ce soir')
-      : period === 'weekend'
-        ? t('This weekend', 'Ce week-end')
-        : period === 'week'
-          ? t('This week', 'Cette semaine')
-          : '';
-  const periodName =
-    category === 'trips'
-      ? t('Trips & excursions', 'Voyages et excursions')
-      : period === 'tonight'
-        ? t('Tonight', 'Ce soir')
-        : period === 'weekend'
-          ? t('This weekend', 'Ce week-end')
-          : period === 'week'
-            ? t('This week', 'Cette semaine')
-            : t('Coming up in Lyon', 'À l’affiche à Lyon');
+  const isDay = /^\d{4}-/.test(period);
+  const label: Record<string, string> = {
+    q: `« ${q} »`,
+    category: categoryLabel(category, locale),
+    source: sources.find((s) => s.id === source)?.name ?? '',
+    period: isDay
+      ? formatDate(period, locale, { day: 'numeric', month: 'long' })
+      : (periodNames[period]?.[l] ?? ''),
+    free: fr ? 'Gratuit' : 'Free',
+  };
+  const { title, lead } = text(fr);
+  const { q: _q, source: _source, free: _free, ...keep } = active;
   return (
-    <div className={`lyon-site ${night ? 'night-mode' : ''}`} lang={locale}>
+    <div className="lyon-site">
       <SiteHeader
         locale={locale}
-        active={home ? 'home' : night ? 'nightlife' : 'events'}
-        path={home ? '' : mode === 'nightlife' ? '/nightlife' : '/events'}
+        active="events"
+        path={mode === 'nightlife' ? '/nightlife' : '/events'}
         query={query}
       />
       <main id="main">
-        <section
-          className={`agenda-intro ${home ? 'home-intro' : 'compact-agenda-intro'}`}
-        >
-          <div className="intro-heading">
-            <p className="eyebrow">
-              <span className="tiny-rule" />
-              LYON, FRANCE ·{' '}
-              {t('YOUR SEMESTER, YOUR CITY', 'VOTRE SEMESTRE, VOTRE VILLE')}
-            </p>
-            <h1>
-              {!home ? (
-                <>
-                  {night
-                    ? t('Your next night out', 'Votre prochaine soirée')
-                    : t(
-                        'Find your next plan',
-                        'Trouvez votre prochaine sortie',
-                      )}
-                </>
-              ) : night ? (
-                <>
-                  {t('A little later.', 'Un peu plus tard.')}
-                  <br />
-                  <em>{t('A little louder.', 'Un peu plus fort.')}</em>
-                </>
-              ) : (
-                <>
-                  {t('A new city.', 'Une nouvelle ville.')}
-                  <br />
-                  <em>{t('Make it yours.', 'À vous de la vivre.')}</em>
-                </>
-              )}
-            </h1>
-            <p className="intro-copy">
-              {night
-                ? t(
-                    'Concerts, parties and nights worth staying out for.',
-                    'Concerts, soirées et nuits à prolonger.',
-                  )
-                : t(
-                    'A concert, a new friend, an unexpected afternoon. What’s your next plan?',
-                    'Un concert, une rencontre, un après-midi improvisé. On fait quoi à Lyon ?',
-                  )}
-            </p>
-          </div>
-          {home && (
-            <figure className="welcome-photo">
-              <EditorialImage
-                kind="panorama"
-                priority
-                alt={t('Lyon seen from Fourvière', 'Lyon vue depuis Fourvière')}
-              />
-              <div className="photo-caption">
-                <span>
-                  {night
-                    ? t('LYON, AFTER DARK', 'LYON, APRÈS LES COURS')
-                    : t('A CITY TO CALL YOURS', 'UNE VILLE À S’APPROPRIER')}
-                </span>
-                <ArrowUpRight size={20} />
-              </div>
-              <figcaption>
-                <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_Lyon.jpg">
-                  Gregd1957
-                </a>{' '}
-                ·{' '}
-                <a href="https://creativecommons.org/licenses/by-sa/3.0/">
-                  CC BY-SA 3.0
-                </a>
-              </figcaption>
-            </figure>
-          )}
+        <PageIntro title={title} description={lead} />
+        <section className="agenda-tools">
+          <AgendaFilters
+            key={query}
+            locale={locale}
+            q={q}
+            source={source}
+            free={free}
+            keep={keep}
+            sources={sources
+              .filter((s) => s.enabled)
+              .map(({ id, name }) => ({ id, name }))}
+            action={base}
+          />
+          <nav className="chips" aria-label={fr ? 'Période' : 'Period'}>
+            {Object.entries(periodNames).map(([id, names]) => (
+              <Link
+                key={id}
+                href={href({ period: id })}
+                scroll={false}
+                aria-current={period === id ? 'true' : undefined}
+              >
+                {names[l]}
+              </Link>
+            ))}
+          </nav>
+          <DayStrip
+            locale={locale}
+            today={parisDay(new Date())}
+            days={14}
+            selected={period}
+            href={(day) => href({ period: day })}
+          />
+          <nav className="chips" aria-label={fr ? 'Thème' : 'Theme'}>
+            {[
+              '',
+              'student',
+              'social',
+              'music',
+              'nightlife',
+              'culture',
+              'sport',
+              'activities',
+              ...(sources.some((s) => s.id === 'erasmus-place' && s.enabled)
+                ? ['trips']
+                : []),
+            ].map((id) => (
+              <Link
+                key={id}
+                href={href({ category: id })}
+                scroll={false}
+                aria-current={category === id ? 'true' : undefined}
+              >
+                {id ? categoryLabel(id, locale) : fr ? 'Tout' : 'Everything'}
+              </Link>
+            ))}
+          </nav>
         </section>
-        <nav
-          className="quick-links"
-          aria-label={t('Find a plan', 'Trouver une sortie')}
-        >
-          <Link
-            href={href({ period: 'tonight' })}
-            aria-current={period === 'tonight' ? 'page' : undefined}
-          >
-            <Moon size={17} />
-            {t('Tonight', 'Ce soir')}
-          </Link>
-          <Link
-            href={href({ period: 'weekend' })}
-            aria-current={period === 'weekend' ? 'page' : undefined}
-          >
-            <Sun size={18} />
-            {t('This weekend', 'Ce week-end')}
-          </Link>
-          <Link
-            href={href({ free: p.free === '1' ? '' : '1' })}
-            aria-current={p.free === '1' ? 'page' : undefined}
-          >
-            <Sparkles size={17} />
-            {t('Free', 'Gratuit')}
-          </Link>
-          <Link
-            href={href({ category: category === 'social' ? '' : 'social' })}
-            aria-current={category === 'social' ? 'page' : undefined}
-          >
-            <Users size={18} />
-            {t('Meet people', 'Rencontres')}
-          </Link>
-          <Link
-            href={href({ category: category === 'trips' ? '' : 'trips' })}
-            aria-current={category === 'trips' ? 'page' : undefined}
-          >
-            <Compass size={18} />
-            {t('Trips', 'Voyages')}
-          </Link>
-          <Link
-            href={href({ category: category === 'student' ? '' : 'student' })}
-            aria-current={category === 'student' ? 'page' : undefined}
-          >
-            <Users size={18} />
-            {t('Students', 'Étudiants')}
-          </Link>
-          <Link
-            href={`/${locale}/student-life#arrival`}
-            className="arrival-shortcut"
-          >
-            {t('Just arrived?', 'Vous venez d’arriver ?')}
-            <ArrowUpRight size={17} />
-          </Link>
-        </nav>
-        <AgendaFilters
-          key={query}
-          locale={locale}
-          q={q}
-          category={category}
-          source={source}
-          free={p.free === '1'}
-          period={period}
-          sources={sources
-            .filter((s) => s.enabled)
-            .map(({ id, name }) => ({ id, name }))}
-          action={`/${locale}/events`}
-        />
-        <div className="active-filters">
-          {Object.entries(active).map(([key, value]) => (
-            <Link
-              key={key}
-              href={href({ [key]: '' })}
-              aria-label={`${t('Remove filter', 'Retirer le filtre')} ${key === 'category' ? categoryLabel(value, locale) : value}`}
-            >
-              {key === 'q'
-                ? `“${value}”`
-                : key === 'category'
-                  ? categoryLabel(value, locale)
-                  : key === 'source'
-                    ? sources.find((s) => s.id === value)?.name
-                    : key === 'free'
-                      ? t('Confirmed free', 'Gratuité confirmée')
-                      : periodLabel}
-              <X size={14} />
-            </Link>
-          ))}
-          {Object.keys(active).length > 0 && (
-            <Link className="clear-filters" href={`/${locale}/events`}>
-              {t('Clear all', 'Tout effacer')}
-            </Link>
-          )}
-        </div>
         <section
-          className="agenda-results"
           id="results"
+          aria-label={fr ? 'Résultats' : 'Results'}
           tabIndex={-1}
-          key={`results-${query}`}
-          aria-label={t('Event results', 'Résultats des événements')}
         >
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow">
-                01 / {t('GO OUT. GET TOGETHER.', 'SORTIR. SE RETROUVER.')}
+          {!failed && (
+            <div className="results-line">
+              <p>
+                <strong>{events.length}</strong>{' '}
+                {fr
+                  ? `sortie${events.length > 1 ? 's' : ''}`
+                  : `event${events.length === 1 ? '' : 's'}`}
               </p>
-              <h2>{periodName}</h2>
-            </div>
-            <span className="small-note">
-              {period === 'week'
-                ? t(
-                    'Monday–Sunday · Paris time',
-                    'Lundi–dimanche · Heure de Paris',
-                  )
-                : period === 'weekend'
-                  ? t(
-                      'Saturday–Sunday · Paris time',
-                      'Samedi–dimanche · Heure de Paris',
-                    )
-                  : period === 'tonight'
-                    ? t(
-                        '18:00–06:00 · announced times only',
-                        '18 h–6 h · horaires annoncés uniquement',
-                      )
-                    : t(
-                        'In date order · Paris time',
-                        'Par date · Heure de Paris',
-                      )}
-            </span>
-          </div>
-          {!failed && events.length > 0 && (
-            <p className="results-summary">
-              {home
-                ? t(
-                    `${visible.length} upcoming ideas to get started.`,
-                    `${visible.length} prochaines idées pour commencer.`,
-                  )
-                : t(
-                    `Events ${(page - 1) * 12 + 1}–${Math.min(page * 12, events.length)} of ${events.length} · Browse at your own pace.`,
-                    `Sorties ${(page - 1) * 12 + 1}–${Math.min(page * 12, events.length)} sur ${events.length} · À découvrir à votre rythme.`,
-                  )}
-              {!period && (
-                <span>
-                  {t(
-                    ' Choose a date to narrow things down.',
-                    ' Choisissez une période pour affiner.',
-                  )}
-                </span>
+              {Object.keys(active).map((key) => (
+                <Link
+                  key={key}
+                  className="active-filter"
+                  href={href({ [key]: '' })}
+                  scroll={false}
+                  aria-label={`${fr ? 'Retirer' : 'Remove'} ${label[key]}`}
+                >
+                  {label[key]}
+                  <X size={15} aria-hidden="true" />
+                </Link>
+              ))}
+              {Object.keys(active).length > 0 && (
+                <Link className="clear-filters text-link" href={base}>
+                  {fr ? 'Tout effacer' : 'Clear all'}
+                </Link>
               )}
-            </p>
+            </div>
           )}
           {failed ? (
             <div className="empty-agenda" role="alert">
-              <h3>{t('A brief intermission.', 'Une petite pause.')}</h3>
+              <h2>
+                {fr
+                  ? 'Les sorties ne se chargent pas'
+                  : 'Events are not loading'}
+              </h2>
               <p>
-                {t(
-                  'The agenda could not load. Please try again shortly.',
-                  'L’agenda n’a pas pu se charger. Réessayez dans un instant.',
-                )}
+                {fr ? 'Réessayez dans un instant.' : 'Try again in a moment.'}
               </p>
-              <Link className="button" href={`/${locale}/events`}>
-                {t('Try again', 'Réessayer')}
+              <Link className="button" href={base}>
+                {fr ? 'Réessayer' : 'Try again'}
               </Link>
             </div>
           ) : events.length === 0 ? (
             <div className="empty-agenda">
-              <span className="empty-symbol" aria-hidden="true">
-                <SearchMark />
-              </span>
-              <h3>
-                {t(
-                  'Nothing for this combination. Yet.',
-                  'Rien pour cette combinaison. Pour le moment.',
-                )}
-              </h3>
+              <h2>{fr ? 'Aucune sortie ne correspond' : 'No events match'}</h2>
               <p>
-                {t(
-                  'Try another date or remove a filter. Unknown prices are not counted as free.',
-                  'Essayez une autre date ou retirez un filtre. Les tarifs inconnus ne comptent pas comme gratuits.',
-                )}
+                {free
+                  ? fr
+                    ? 'Beaucoup d’organisateurs n’indiquent pas le prix : retirez « Gratuit » pour les voir.'
+                    : 'Many organisers do not give a price: remove “Free” to see them.'
+                  : fr
+                    ? 'Essayez un autre jour ou retirez un filtre.'
+                    : 'Try another day or remove a filter.'}
               </p>
-              {(period || source) && (
-                <div className="empty-recovery">
-                  {period && (
-                    <Link className="text-link" href={href({ period: '' })}>
-                      {t('Try all dates', 'Élargir à toutes les dates')}
-                    </Link>
-                  )}
-                  {source && (
-                    <Link className="text-link" href={href({ source: '' })}>
-                      {t(
-                        'Try all organisations',
-                        'Élargir à tous les organismes',
-                      )}
-                    </Link>
-                  )}
-                </div>
+              {period && (
+                <Link className="button" href={href({ period: '' })}>
+                  {fr ? 'Chercher à toutes les dates' : 'Search all dates'}
+                </Link>
               )}
-              <Link className="button" href={`/${locale}/events`}>
-                {t('See all events', 'Voir toutes les sorties')}
-                <ArrowRight size={18} />
-              </Link>
             </div>
           ) : (
-            <div className="event-days">
-              {[...groups].map(([day, dayEvents]) => (
-                <section
-                  className="event-day"
-                  key={day}
-                  aria-label={
-                    day === 'under-way'
-                      ? t('Already under way', 'Déjà commencé')
-                      : day
-                  }
-                >
-                  <h3 className="event-day-heading">
-                    {day === 'under-way' ? (
-                      t('Already under way', 'Déjà commencé')
-                    ) : (
-                      <time dateTime={day}>
-                        {new Intl.DateTimeFormat(fr ? 'fr-FR' : 'en-GB', {
-                          weekday: 'long',
-                          day: 'numeric',
-                          month: 'long',
-                          year: 'numeric',
-                          timeZone: 'Europe/Paris',
-                        }).format(new Date(`${day}T12:00:00Z`))}
-                      </time>
-                    )}
-                  </h3>
-                  <div className="event-grid">
-                    {dayEvents.map((e) => (
-                      <EventCard
-                        key={e.id}
-                        event={e}
-                        locale={locale}
-                        query={query}
-                        headingLevel={4}
-                      />
-                    ))}
-                  </div>
-                </section>
-              ))}
-            </div>
+            [...days].map(([day, list]) => (
+              <section className="event-day" key={day}>
+                <h2>
+                  {day === 'run'
+                    ? fr
+                      ? 'Sur plusieurs jours'
+                      : 'Over several days'
+                    : longDay(day, locale)}
+                </h2>
+                <div>
+                  {list.map((e) => (
+                    <EventCard
+                      key={e.id}
+                      event={e}
+                      locale={locale}
+                      query={query}
+                    />
+                  ))}
+                </div>
+              </section>
+            ))
           )}
-          {home && events.length > 6 ? (
-            <Link
-              className="all-events-link"
-              href={`/${locale}/events?${query}`}
+          {pages > 1 && (
+            <nav
+              className="pager"
+              aria-label={fr ? 'Pages de résultats' : 'Results pages'}
             >
-              {t('Keep exploring the agenda', 'Continuer dans l’agenda')}
-              <ArrowRight size={19} />
-            </Link>
-          ) : !home && events.length > 12 ? (
-            <Pagination
-              className="agenda-pagination"
-              aria-label={t('Results pages', 'Pages de résultats')}
-            >
-              <PaginationContent>
-                {page > 1 && (
-                  <PaginationItem>
-                    <PaginationLink
-                      href={href({ page: String(page - 1) })}
-                      size="default"
-                    >
-                      ← {t('Previous', 'Précédent')}
-                    </PaginationLink>
-                  </PaginationItem>
-                )}
-                <PaginationItem>
-                  <span>
-                    {page} / {Math.ceil(events.length / 12)}
-                  </span>
-                </PaginationItem>
-                {page * 12 < events.length && (
-                  <PaginationItem>
-                    <PaginationLink
-                      href={href({ page: String(page + 1) })}
-                      size="default"
-                    >
-                      {t('See more events', 'Voir les sorties suivantes')} →
-                    </PaginationLink>
-                  </PaginationItem>
-                )}
-              </PaginationContent>
-            </Pagination>
-          ) : null}
-          <div className="source-strip">
-            <span>{t('ON THE AGENDA', 'AU PROGRAMME')}</span>
-            {[
-              ['esn', 'ESN CosmoLyon'],
-              ['erasmus-place', 'Erasmus Place'],
-              ['crous', 'Crous Lyon'],
-              ['lyon2-culture', fr ? 'Culture Lyon 2' : 'Lyon 2 culture'],
-            ].map(([id, name]) => (
-              <Link key={id} href={href({ source: id })}>
-                {name}
-                <ArrowUpRight size={14} />
-              </Link>
-            ))}
-          </div>
-          <p className="source-note">
-            {t(
-              'Original event titles. Source and collection date on every detail page.',
-              'Titres originaux des événements. Source et date de collecte sur chaque fiche.',
-            )}
-          </p>
+              {page > 1 && (
+                <Link
+                  className="button secondary"
+                  href={href({ page: page > 2 ? String(page - 1) : '' })}
+                >
+                  {fr ? 'Précédent' : 'Previous'}
+                </Link>
+              )}
+              <span>
+                {fr ? 'Page' : 'Page'} {page} / {pages}
+              </span>
+              {page < pages && (
+                <Link
+                  className="button secondary"
+                  href={href({ page: String(page + 1) })}
+                >
+                  {fr ? 'Suivant' : 'Next'}
+                </Link>
+              )}
+            </nav>
+          )}
         </section>
-        {home && (
-          <section className="arrival home-arrival" id="arrival">
-            <div>
-              <p className="eyebrow">
-                02 / {t('YOUR FIRST CHAPTER', 'VOTRE PREMIER CHAPITRE')}
-              </p>
-              <h2>
-                {t('New here?', 'Tout juste arrivé ?')}
-                <br />
-                <em>
-                  {t('You’re in the right place.', 'Vous êtes au bon endroit.')}
-                </em>
-              </h2>
-              <p>
-                {t(
-                  'Take your first week one step at a time. A few starting points, at your pace.',
-                  'Votre première semaine, une étape à la fois. Quelques repères, à votre rythme.',
-                )}
-              </p>
-              <Link className="text-link" href={`/${locale}/student-life`}>
-                {t('My first week in Lyon', 'Ma première semaine à Lyon')}
-                <ArrowRight size={18} />
-              </Link>
-            </div>
-            <ArrivalChecklist locale={locale} />
-          </section>
-        )}
       </main>
       <SiteFooter locale={locale} />
     </div>
   );
-}
-function SearchMark() {
-  return <span>↗</span>;
 }

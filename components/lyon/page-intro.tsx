@@ -1,24 +1,20 @@
 import type { ReactNode } from 'react';
-/** Shared editorial hierarchy for discovery and personal pages. */
+/** Title of an inner page, with an optional photo beside it. */
 export function PageIntro({
-  eyebrow,
   title,
   description,
   children,
 }: {
-  eyebrow: string;
-  title: ReactNode;
+  title: string;
   description?: string;
   children?: ReactNode;
 }) {
   return (
-    <section className="page-intro">
-      <p className="eyebrow">
-        <span className="tiny-rule" aria-hidden="true" />
-        {eyebrow}
-      </p>
-      <h1>{title}</h1>
-      {description && <p className="intro-copy">{description}</p>}
+    <section className={`page-intro ${children ? 'page-intro-photo' : ''}`}>
+      <div>
+        <h1>{title}</h1>
+        {description && <p className="lead">{description}</p>}
+      </div>
       {children}
     </section>
   );

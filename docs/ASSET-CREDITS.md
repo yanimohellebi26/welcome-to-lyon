@@ -1,34 +1,20 @@
 # Asset credits
 
-## Lyon panorama
+## Photographs
 
-- File: public/lyon-panorama.jpg (original downloaded unchanged).
-- Creator: Gregd1957.
-- Source: https://commons.wikimedia.org/wiki/File:Panorama_of_Lyon.jpg
-- Original: https://upload.wikimedia.org/wikipedia/commons/5/5a/Panorama_of_Lyon.jpg
-- License: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
-- Downloaded 2026-09-10. Original dimensions 5008 × 1200; CSS crops presentation only. Attribution displayed beside image.
-- Documentary photo, not generated. No date-sensitive factual claims inferred from it.
+Resized to WebP, no other change. Credits are shown in the footer of the pages that use them. Author, licence and page of each file are also in `lib/design/photos.ts`.
+
+| Files | Author | Licence | Source |
+|---|---|---|---|
+| `public/photos/berges-*` | Andrzej Otrębski | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Lyon Most Guillotiere 1](https://commons.wikimedia.org/wiki/File:Lyon_Most_Guillotiere_1.jpg) |
+| `public/photos/velov-*` | Chabe01 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Station Universités, quai Claude Bernard](https://commons.wikimedia.org/wiki/File:Station_Universit%C3%A9s_Lyon_III_Lyon_II_V%C3%A9lo%27v_Quai_Claude_Bernard_-_Lyon_VII_(FR69)_-_2026-03-07_-_1.jpg) |
+| `public/photos/gradins-*` | Frachet | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Quai Rhône Raspail](https://commons.wikimedia.org/wiki/File:Lyon_quai_Rh%C3%B4ne_Raspail.JPG) |
+| `public/photos/universite-*` | Romainbehar | CC0 | [Université Lyon 2, portail principal](https://commons.wikimedia.org/wiki/File:Lyon_7e_-_Quai_Claude_Bernard_-_Universit%C3%A9_Lyon_2_-_Portail_principal_et_cour_d%27Honneur.jpg) |
 
 ## Images des événements — 16 septembre 2026
 
 Les images proviennent des champs Event.image, des calendriers officiels ou des métadonnées Open Graph des pages d’événement. Chaque référence conserve URL de la page source, éditeur, date de récupération et statut `publisher-reference`. Seuls les domaines de l’éditeur et CDN explicitement configurés sont admis. Aucune copie locale ni licence libre supposée ; les droits restent ceux des titulaires. Affichage avec attribution et lien vers la fiche officielle ; une image absente ou inaccessible laisse la fiche lisible. Les URL hébergées par les sources peuvent expirer.
 
-## Illustration éditoriale de vie étudiante — 18 septembre 2026
+## Font
 
-- Fichier actif : `public/student-life-editorial-v2.png`, 1536 × 1024, PNG.
-- Création : outil OpenAI image_gen, à partir du brief original de cette session ; scène fictive, explicitement étiquetée comme générée par IA dans les pages FR/EN. Aucune licence Creative Commons ni auteur externe attribué.
-- Copie intégrale dans le projet, aucun recadrage enregistré.
-- Usage : rubrique Vie étudiante ; illustration éditoriale, pas une photographie de personnes, d’événement ou une carte exacte. Brief et contraintes : DESIGN-SYSTEM.md.
-- Revue de l’actif : image inspectée ; quatre adultes, vélo, carnet, paysage lyonnais stylisé, pas de texte incorporé. Adaptation dans la page non encore validée visuellement.
-- Ancien `student-life-illustration.png` retiré du dépôt : provenance inconnue.
-
-## Polices locales
-
-DM Sans et Fraunces, fichiers dans `public/fonts/`, accompagnés respectivement de `dm-sans-OFL.txt` et `fraunces-OFL.txt`. Utilisation conforme aux notices fournies, sans réattribuer les familles au projet.
-
-## Variantes de diffusion — 19 septembre 2026
-
-`public/images/lyon-panorama-{640,1280,1920}.webp` : redimensionnement proportionnel et compression WebP du panorama Gregd1957, sans recadrage ; même crédit et licence CC BY-SA 3.0 que la source. Modifications techniques effectuées par le projet le 19 septembre.
-
-`public/images/student-life-editorial-v2-{480,960,1536}.webp` : variantes proportionnelles de l’illustration générée ci-dessus. Pas de modification de scène. Les originaux sont conservés comme repli. Script reproductible : `scripts/build-responsive-images.py` (Python + Pillow). Dimensions et poids exacts : `docs/design/responsive-images.json`.
+Schibsted Grotesk (`public/fonts/schibsted-grotesk.woff2`), SIL Open Font License, text in the same folder.

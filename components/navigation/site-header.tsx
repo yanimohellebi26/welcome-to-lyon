@@ -1,14 +1,7 @@
 import Link from 'next/link';
+import { Bookmark, CalendarDays, ClipboardCheck, Users } from 'lucide-react';
 import { ThemeControl } from './theme-control';
-import {
-  ArrowUpRight,
-  Bookmark,
-  CalendarDays,
-  Compass,
-  GraduationCap,
-  House,
-  Moon,
-} from 'lucide-react';
+import { photos, type PhotoName } from '@/lib/design/photos';
 export function SiteHeader({
   locale,
   active = '',
@@ -23,28 +16,22 @@ export function SiteHeader({
   const fr = locale === 'fr';
   const links = [
     {
-      id: 'home',
-      href: `/${locale}`,
-      label: fr ? 'Accueil' : 'Home',
-      icon: House,
+      id: 'student-life',
+      href: `/${locale}/student-life`,
+      label: fr ? 'S’installer' : 'Settle in',
+      icon: ClipboardCheck,
     },
     {
       id: 'explore',
       href: `/${locale}/explore`,
-      label: fr ? 'Explorer' : 'Explore',
-      icon: Compass,
+      label: fr ? 'Rencontrer' : 'Meet people',
+      icon: Users,
     },
     {
       id: 'events',
       href: `/${locale}/events`,
-      label: fr ? 'Agenda' : 'Events',
+      label: fr ? 'Sorties' : 'Events',
       icon: CalendarDays,
-    },
-    {
-      id: 'student-life',
-      href: `/${locale}/student-life`,
-      label: fr ? 'Vie étudiante' : 'Student life',
-      icon: GraduationCap,
     },
     {
       id: 'saved',
@@ -63,24 +50,15 @@ export function SiteHeader({
           <Link
             href={`/${locale}`}
             className="site-brand"
-            aria-label={
-              fr ? 'Welcome to Lyon — accueil' : 'Welcome to Lyon — home'
-            }
+            aria-current={active === 'home' ? 'page' : undefined}
           >
-            <span className="brand-symbol" aria-hidden="true">
-              W<span>↗</span>
-            </span>
-            <span>
-              Welcome
-              <br />
-              to Lyon<span className="brand-period">.</span>
-            </span>
+            Welcome to Lyon
           </Link>
           <nav
             className="desktop-nav"
             aria-label={fr ? 'Navigation principale' : 'Main navigation'}
           >
-            {links.slice(1, 4).map((item) => (
+            {links.map((item) => (
               <Link
                 key={item.id}
                 href={item.href}
@@ -89,31 +67,16 @@ export function SiteHeader({
                 {item.label}
               </Link>
             ))}
-            <Link
-              href={`/${locale}/nightlife`}
-              aria-current={active === 'nightlife' ? 'page' : undefined}
-            >
-              <Moon size={16} />
-              {fr ? 'La nuit' : 'After dark'}
-            </Link>
           </nav>
           <div className="header-tools">
             <ThemeControl locale={locale} />
             <Link
-              className="saved-nav"
-              href={`/${locale}/saved`}
-              aria-label={fr ? 'Mes favoris' : 'My saved events'}
-            >
-              <Bookmark size={20} />
-            </Link>
-            <Link
               className="language"
               href={`/${fr ? 'en' : 'fr'}${path}${query ? `?${query}` : ''}`}
               hrefLang={fr ? 'en' : 'fr'}
-              aria-label={fr ? 'Switch to English' : 'Passer en français'}
+              lang={fr ? 'en' : 'fr'}
             >
-              {fr ? 'EN' : 'FR'}
-              <ArrowUpRight size={14} />
+              {fr ? 'English' : 'Français'}
             </Link>
           </div>
         </div>
@@ -128,7 +91,7 @@ export function SiteHeader({
             href={item.href}
             aria-current={active === item.id ? 'page' : undefined}
           >
-            <item.icon size={21} />
+            <item.icon size={22} aria-hidden="true" />
             <span>{item.label}</span>
           </Link>
         ))}
@@ -136,20 +99,32 @@ export function SiteHeader({
     </>
   );
 }
-export function SiteFooter({ locale }: { locale: string }) {
+export function SiteFooter({
+  locale,
+  photo = [],
+}: {
+  locale: string;
+  photo?: PhotoName[];
+}) {
+  const fr = locale === 'fr';
   return (
     <footer className="site-footer">
-      <span className="footer-brand">Welcome to Lyon.</span>
-      <span>
-        {locale === 'fr'
-          ? 'Votre ville, le temps d’un semestre. Et plus si affinités.'
-          : 'Your city for a semester. Maybe a little longer.'}
-      </span>
-      <span>
-        {locale === 'fr'
-          ? 'Guide indépendant · FR / EN'
-          : 'Independent guide · EN / FR'}
-      </span>
+      <p>
+        {fr
+          ? 'Guide indépendant, sans lien avec les organismes cités. Vérifiez toujours les conditions sur le site officiel.'
+          : 'Independent guide, not affiliated with the organisations it mentions. Always check the conditions on the official site.'}
+      </p>
+      <p>
+        <a href="https://github.com/yanimohellebi26/welcome-to-lyon">
+          {fr ? 'Code source' : 'Source code'}
+        </a>
+        {photo.map((name) => (
+          <span key={name}>
+            Photo: <a href={photos[name].page}>{photos[name].author}</a>,{' '}
+            {photos[name].licence}
+          </span>
+        ))}
+      </p>
     </footer>
   );
 }

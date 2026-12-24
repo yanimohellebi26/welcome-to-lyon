@@ -1,4 +1,5 @@
-import { periods, type Period } from '@/lib/events/period';
+import { categoryLabels } from '@/lib/design/labels';
+import { validPeriod } from '@/lib/events/period';
 import { sources } from '@/lib/events/sources';
 import { listEvents } from '@/lib/events/repository';
 export async function GET(request: Request) {
@@ -10,19 +11,9 @@ export async function GET(request: Request) {
   const page = Number(p.get('page') || 1);
   if (
     q.length > 100 ||
-    !periods.includes(period as Period) ||
+    !validPeriod(period) ||
     (source !== '' && !sources.some((s) => s.id === source)) ||
-    ![
-      '',
-      'trips',
-      'nightlife',
-      'music',
-      'culture',
-      'student',
-      'sport',
-      'social',
-      'activities',
-    ].includes(category) ||
+    (category !== '' && !categoryLabels[category]) ||
     !Number.isInteger(page) ||
     page < 1 ||
     page > 100 ||

@@ -1,0 +1,2109 @@
+[
+ {
+  "id": "esn-cosmolyon",
+  "name": "ESN CosmoLyon",
+  "theme": "international",
+  "text": {
+   "fr": "Section lyonnaise d'Erasmus Student Network : sorties, parrainage avec le Buddy System, bourse aux objets. La carte ESNcard coûte 10 € et demande d'être adhérent.",
+   "en": "Lyon section of the Erasmus Student Network: outings, a buddy system and a second-hand exchange. The ESNcard costs €10 and is for paid-up members."
+  },
+  "open": true,
+  "english": {
+   "fr": "Site en anglais",
+   "en": "Website in English"
+  },
+  "feeEur": 5,
+  "link": "https://www.esnlyon.org",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "CosmoCafé des langues, speed friending",
+     "en": "CosmoCafé language exchange, speed friending"
+    },
+    "dates": [
+     "2027-01-08"
+    ],
+    "from": "19:30",
+    "to": "22:00",
+    "place": "AlternatiBar",
+    "address": "126 montée de la Grande-Côte, 69001 Lyon"
+   },
+   {
+    "what": {
+     "fr": "CosmoApéro, retrait de la carte ESNcard",
+     "en": "CosmoApéro, where you collect your ESNcard"
+    },
+    "days": [
+     2
+    ],
+    "note": {
+     "fr": "le soir, lieu et fréquence à vérifier sur le site",
+     "en": "in the evening, check place and frequency on the website"
+    }
+   }
+  ]
+ },
+ {
+  "id": "lyon-international",
+  "name": "Lyon International",
+  "theme": "international",
+  "text": {
+   "fr": "Des habitants bénévoles invitent chez eux, autour d'un repas, des étrangers qui séjournent à Lyon ; l'association organise aussi quelques sorties dans l'année.",
+   "en": "Local volunteers invite foreigners staying in Lyon to share a meal at their home; the association also runs a few outings each year."
+  },
+  "open": true,
+  "link": "https://www.lyon-international.org/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "aegee",
+  "name": "AEGEE",
+  "theme": "international",
+  "text": {
+   "fr": "Association européenne de jeunes qui organise des événements pour favoriser la coopération en Europe.",
+   "en": "European youth association that runs events to encourage cooperation across Europe."
+  },
+  "open": null,
+  "link": "https://www.aegee.org",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "aiesec",
+  "name": "AIESEC",
+  "theme": "international",
+  "text": {
+   "fr": "Réseau étudiant international qui propose des stages et des missions de volontariat à l'étranger aux 18-30 ans.",
+   "en": "International student network offering internships and volunteering abroad to people aged 18 to 30."
+  },
+  "open": true,
+  "link": "https://www.instagram.com/aiesecglobal/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "best-lyon",
+  "name": "BEST Lyon",
+  "theme": "international",
+  "text": {
+   "fr": "Groupe lyonnais du réseau européen d'étudiants en technologie BEST, qui permet aux étudiants de l'INSA de suivre des séjours en Europe.",
+   "en": "Lyon group of BEST, the European network of technology students, through which INSA students can join courses across Europe."
+  },
+  "open": false,
+  "reserved": {
+   "fr": "étudiants de l'INSA Lyon",
+   "en": "INSA Lyon students"
+  },
+  "link": "https://www.instagram.com/best_insalyon/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "bureau-des-internationaux-de-sciences-po-lyon",
+  "name": "Bureau des internationaux de Sciences Po Lyon",
+  "theme": "international",
+  "text": {
+   "fr": "Association qui accueille les étudiants internationaux de Sciences Po Lyon, avec parrainage et visites.",
+   "en": "Association welcoming Sciences Po Lyon's international students, with a buddy scheme and visits."
+  },
+  "open": false,
+  "reserved": {
+   "fr": "étudiants internationaux de Sciences Po Lyon",
+   "en": "international students at Sciences Po Lyon"
+  },
+  "link": "https://www.instagram.com/bdinternationaux/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "international-students-club-esdes",
+  "name": "International Students Club (ESDES)",
+  "theme": "international",
+  "text": {
+   "fr": "Association qui aide les étudiants étrangers de l'ESDES dans leurs démarches à l'arrivée et leur intégration.",
+   "en": "Association helping ESDES's exchange students with paperwork on arrival and with settling in."
+  },
+  "open": false,
+  "reserved": {
+   "fr": "étudiants en échange à l'ESDES",
+   "en": "exchange students at ESDES"
+  },
+  "link": "https://www.instagram.com/isc_esdes/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "les-jeunes-europeens-lyon",
+  "name": "Les Jeunes Européens – Lyon",
+  "theme": "international",
+  "text": {
+   "fr": "Association de jeunes de 16 à 35 ans qui organise des débats et des actions d'information sur l'Europe.",
+   "en": "Association for people aged 16 to 35 that runs debates and information activities about Europe."
+  },
+  "open": true,
+  "link": "https://www.jeunes-europeens.org/Les-Jeunes-Europeens-Lyon",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "ppi-lyon",
+  "name": "PPI Lyon",
+  "theme": "international",
+  "text": {
+   "fr": "Association des étudiants indonésiens de Lyon, fondée en 2009, qui fait découvrir la culture et la cuisine indonésiennes.",
+   "en": "Association of Indonesian students in Lyon, founded in 2009, which shares Indonesian culture and food."
+  },
+  "open": null,
+  "link": "https://www.instagram.com/ppi_lyon/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "alfel",
+  "name": "ALFEL",
+  "theme": "international",
+  "text": {
+   "fr": "Association libano-française créée en 2003 qui accompagne les étudiants étrangers dans leurs démarches administratives à Lyon.",
+   "en": "Lebanese-French association created in 2003 that helps foreign students with administrative steps in Lyon."
+  },
+  "open": null,
+  "link": "https://www.instagram.com/alfel.lyon/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "enseguida",
+  "name": "ENSeguida",
+  "theme": "international",
+  "text": {
+   "fr": "Association de l'ENS de Lyon, fondée en 2013, consacrée aux échanges avec l'Amérique latine.",
+   "en": "ENS de Lyon association, founded in 2013, devoted to exchanges with Latin America."
+  },
+  "open": null,
+  "link": "https://www.lyoncampus.com/s-impliquer/annuaire-des-associations-etudiantes/detail/enseguida",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "talk-talk-ici",
+  "name": "Talk Talk Ici",
+  "theme": "languages",
+  "text": {
+   "fr": "Rencontres de conversation en français, anglais et autres langues dans des cafés lyonnais ; inscription sur Meetup, avec consommation à prendre sur place.",
+   "en": "Conversation meetups in French, English and other languages in Lyon cafés; booking on Meetup, and you order a drink on site."
+  },
+  "open": true,
+  "english": {
+   "fr": "Conversation en français, anglais et autres langues",
+   "en": "Conversation in French, English and other languages"
+  },
+  "link": "https://www.meetup.com/fr-fr/lyon-languages-and-cultures-meetup-group/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Tea Talk anglais-français",
+     "en": "English-French Tea Talk"
+    },
+    "from": "10:00",
+    "place": "Komé Café",
+    "address": "3 rue Lanterne, 69001 Lyon",
+    "note": {
+     "fr": "plusieurs fois par semaine, dates et inscription sur Meetup, consommation à prendre",
+     "en": "several times a week, dates and sign-up on Meetup, buy a drink"
+    }
+   }
+  ]
+ },
+ {
+  "id": "international-cafe-de-l-universite-lyon-2",
+  "name": "International Café de l'Université Lyon 2",
+  "theme": "languages",
+  "text": {
+   "fr": "Café de conversation gratuit, sur inscription, proposé par le Bureau des étudiants internationaux de Lyon 2 ; la prochaine édition est annoncée pour janvier.",
+   "en": "Free conversation café, registration required, run by Lyon 2's International Students' Office; the next one is announced for January."
+  },
+  "open": null,
+  "english": {
+   "fr": "Échanges en français, anglais, japonais et espagnol",
+   "en": "Conversation in French, English, Japanese and Spanish"
+  },
+  "free": true,
+  "link": "https://welcome.univ-lyon2.fr/campus-life/international-cafe",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "International Café",
+     "en": "International Café"
+    },
+    "place": "Salle BEL.435, campus Berges du Rhône",
+    "note": {
+     "fr": "prochaine édition annoncée en janvier, sur inscription",
+     "en": "next one announced for January, sign-up required"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pole-international-de-l-ucly",
+  "name": "Pôle International de l'UCLy",
+  "theme": "languages",
+  "text": {
+   "fr": "Équipe étudiante de l'UCLy qui organise des cafés-langues, des activités culturelles et un programme de parrainage.",
+   "en": "UCLy student group running language cafés, cultural activities and a buddy programme."
+  },
+  "open": false,
+  "reserved": {
+   "fr": "étudiants de l'UCLy",
+   "en": "UCLy students"
+  },
+  "english": {
+   "fr": "Page d'accueil des étudiants étrangers en anglais",
+   "en": "Page for international students in English"
+  },
+  "link": "https://www.ucly.fr/en/international/international-student-life/pole-international/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "cpu-lyon-coup-de-pouce-universite",
+  "name": "CPU Lyon – Coup de Pouce Université",
+  "theme": "languages",
+  "text": {
+   "fr": "Aide en français pour les étudiants internationaux (oral, écrit, relecture de mémoire, CV) et échanges culturels.",
+   "en": "French-language help for international students (speaking, writing, thesis proofreading, CVs) and cultural exchange."
+  },
+  "open": true,
+  "link": "https://www.cpu-lyon.org",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "suaps-de-l-universite-claude-bernard-lyon-1",
+  "name": "SUAPS de l'Université Claude Bernard Lyon 1",
+  "theme": "sport",
+  "text": {
+   "fr": "Service des sports de Lyon 1, installé à la Doua, qui propose plus de 30 sports en initiation, perfectionnement et pratique autonome.",
+   "en": "Lyon 1's sports service, based at La Doua, offering over 30 sports from beginner classes to independent practice."
+  },
+  "open": false,
+  "reserved": {
+   "fr": "étudiants et personnels de Lyon 1",
+   "en": "Lyon 1 students and staff"
+  },
+  "link": "https://suaps.univ-lyon1.fr/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "suaps-de-l-universite-lumiere-lyon-2",
+  "name": "SUAPS de l'Université Lumière Lyon 2",
+  "theme": "sport",
+  "text": {
+   "fr": "Service des sports de Lyon 2, ouvert à tous les niveaux ; les cours du second semestre 2026-2027 commencent le 18 janvier 2027.",
+   "en": "Lyon 2's sports service, open to all levels; second-semester classes for 2026-2027 start on 18 January 2027."
+  },
+  "open": false,
+  "reserved": {
+   "fr": "étudiants et personnels de Lyon 2",
+   "en": "Lyon 2 students and staff"
+  },
+  "link": "https://www.univ-lyon2.fr/vie-des-campus/vie-sportive",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "sport-a-l-universite-jean-moulin-lyon-3",
+  "name": "Sport à l'Université Jean Moulin Lyon 3",
+  "theme": "sport",
+  "text": {
+   "fr": "Offre sportive de Lyon 3, du loisir à la compétition universitaire FFSU ; la page de l'université, mise à jour en 2019, annonce 45 activités.",
+   "en": "Lyon 3's sports programme, from leisure to FFSU university competitions; the university page, last updated in 2019, lists 45 activities."
+  },
+  "open": false,
+  "reserved": {
+   "fr": "étudiants de Lyon 3",
+   "en": "Lyon 3 students"
+  },
+  "link": "https://www.univ-lyon3.fr/sport",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "sport-a-l-ens-de-lyon",
+  "name": "Sport à l'ENS de Lyon",
+  "theme": "sport",
+  "text": {
+   "fr": "Cours encadrés, pratique libre, sorties et stages sportifs proposés toute l'année à l'ENS de Lyon.",
+   "en": "Coached classes, free practice, outings and sports courses offered all year at ENS de Lyon."
+  },
+  "open": false,
+  "reserved": {
+   "fr": "élèves et personnels de l'ENS de Lyon",
+   "en": "ENS de Lyon students and staff"
+  },
+  "link": "https://www.ens-lyon.fr/campus/sport",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "association-sportive-de-lyon-1",
+  "name": "Association sportive de Lyon 1",
+  "theme": "sport",
+  "text": {
+   "fr": "Association sportive de Lyon 1, qui engage les étudiants dans les compétitions universitaires.",
+   "en": "Lyon 1's sports association, which enters students in university competitions."
+  },
+  "open": false,
+  "reserved": {
+   "fr": "étudiants de Lyon 1",
+   "en": "Lyon 1 students"
+  },
+  "link": "https://www.lyoncampus.com/s-impliquer/annuaire-des-associations-etudiantes/detail/as-lyon1",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "association-sportive-de-lyon-2",
+  "name": "Association sportive de Lyon 2",
+  "theme": "sport",
+  "text": {
+   "fr": "Association qui organise la compétition sportive amateur des étudiants de Lyon 2.",
+   "en": "Association that runs amateur sports competition for Lyon 2 students."
+  },
+  "open": false,
+  "reserved": {
+   "fr": "étudiants de Lyon 2",
+   "en": "Lyon 2 students"
+  },
+  "link": "https://www.lyoncampus.com/s-impliquer/annuaire-des-associations-etudiantes/detail/association-sportive-de-lyon-2",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "association-sportive-de-lyon-3",
+  "name": "Association sportive de Lyon 3",
+  "theme": "sport",
+  "text": {
+   "fr": "Association qui gère les compétitions universitaires de Lyon 3 et organise des sorties sportives.",
+   "en": "Association that manages Lyon 3's university competitions and organises sports outings."
+  },
+  "open": false,
+  "reserved": {
+   "fr": "étudiants de Lyon 3",
+   "en": "Lyon 3 students"
+  },
+  "link": "https://www.lyoncampus.com/s-impliquer/annuaire-des-associations-etudiantes/detail/association-sportive-de-lyon-3",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "bds-sciences-po-lyon-la-meute",
+  "name": "BDS Sciences Po Lyon – La Meute",
+  "theme": "sport",
+  "text": {
+   "fr": "Bureau des sports de Sciences Po Lyon : athlétisme, badminton, basket, danse, tennis et tournois inter-IEP.",
+   "en": "Sciences Po Lyon's sports office: athletics, badminton, basketball, dance, tennis and inter-IEP tournaments."
+  },
+  "open": false,
+  "reserved": {
+   "fr": "étudiants de Sciences Po Lyon",
+   "en": "Sciences Po Lyon students"
+  },
+  "link": "https://www.instagram.com/bdsscpolyon/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "club-insa-athletisme",
+  "name": "Club INSA Athlétisme",
+  "theme": "sport",
+  "text": {
+   "fr": "Club de course et d'athlétisme du campus de la Doua, avec un footing de groupe chaque lundi soir.",
+   "en": "Running and athletics club on the La Doua campus, with a group run every Monday evening."
+  },
+  "open": null,
+  "link": "https://www.instagram.com/clubinsathle/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Footing du lundi",
+     "en": "Monday run"
+    },
+    "days": [
+     1
+    ],
+    "from": "18:20",
+    "place": "Station Vélo'v de la piscine universitaire, la Doua"
+   }
+  ]
+ },
+ {
+  "id": "courir-a-lyon",
+  "name": "Courir à Lyon",
+  "theme": "sport",
+  "text": {
+   "fr": "Association qui propose chaque semaine quatre séances de course gratuites et ouvertes à tous.",
+   "en": "Association offering four free running sessions a week, open to everyone."
+  },
+  "open": true,
+  "free": true,
+  "feeEur": 2,
+  "link": "https://www.couriralyon.fr/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Trail urbain",
+     "en": "Urban trail run"
+    },
+    "days": [
+     2
+    ],
+    "from": "19:00",
+    "place": "Boutique Distance",
+    "address": "1 rue de la Platière, 69001 Lyon",
+    "note": {
+     "fr": "pas pour les débutants",
+     "en": "not for beginners"
+    }
+   },
+   {
+    "what": {
+     "fr": "Course et fitness",
+     "en": "Run and fitness"
+    },
+    "days": [
+     4
+    ],
+    "from": "19:00",
+    "place": "Parc de la Tête d'Or",
+    "address": "69006 Lyon"
+   },
+   {
+    "what": {
+     "fr": "Fractionné",
+     "en": "Interval training"
+    },
+    "days": [
+     6
+    ],
+    "from": "10:00",
+    "place": "UFR STAPS, campus de la Doua",
+    "address": "69100 Villeurbanne",
+    "note": {
+     "fr": "horaire d'hiver",
+     "en": "winter time"
+    }
+   },
+   {
+    "what": {
+     "fr": "Course et fitness",
+     "en": "Run and fitness"
+    },
+    "days": [
+     7
+    ],
+    "from": "10:00",
+    "place": "Parc de la Tête d'Or",
+    "address": "69006 Lyon",
+    "note": {
+     "fr": "horaire d'hiver",
+     "en": "winter time"
+    }
+   }
+  ]
+ },
+ {
+  "id": "aaa-lyon",
+  "name": "AAA Lyon",
+  "theme": "sport",
+  "text": {
+   "fr": "Club de course à pied créé en 1949 ; licence loisir à 96 € et licence compétition à 110 €.",
+   "en": "Running club founded in 1949; leisure licence €96, competition licence €110."
+  },
+  "open": true,
+  "feeEur": 96,
+  "link": "https://www.aaalyon.fr/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Vitesse, côtes et renforcement",
+     "en": "Speed, hills and strength"
+    },
+    "days": [
+     2
+    ],
+    "from": "19:00",
+    "place": "Parc de la Tête d'Or, allée des Ébats",
+    "address": "69006 Lyon"
+   },
+   {
+    "what": {
+     "fr": "Piste",
+     "en": "Track session"
+    },
+    "days": [
+     3
+    ],
+    "from": "18:30",
+    "place": "Parc de Gerland",
+    "address": "69007 Lyon"
+   },
+   {
+    "what": {
+     "fr": "Vitesse",
+     "en": "Speed session"
+    },
+    "days": [
+     4
+    ],
+    "from": "19:00",
+    "place": "Parc de Parilly, parking sud"
+   },
+   {
+    "what": {
+     "fr": "Entraînement du samedi",
+     "en": "Saturday training"
+    },
+    "days": [
+     6
+    ],
+    "from": "09:00",
+    "place": "Parc de Parilly"
+   }
+  ]
+ },
+ {
+  "id": "lyon-running-crew",
+  "name": "Lyon Running Crew",
+  "theme": "sport",
+  "text": {
+   "fr": "Groupe de course sur route créé en 2015, avec une séance de travail le lundi et une sortie conviviale le mercredi.",
+   "en": "Road-running crew created in 2015, with a training session on Mondays and a social run on Wednesdays."
+  },
+  "open": true,
+  "link": "https://www.lyoncapitale.fr/actualite/les-principaux-clubs-et-communautes-de-running-a-lyon",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Dénivelé ou fractionné",
+     "en": "Hills or intervals"
+    },
+    "days": [
+     1
+    ],
+    "from": "19:30",
+    "place": "Place des Célestins ou Guillotière"
+   },
+   {
+    "what": {
+     "fr": "Run social",
+     "en": "Social run"
+    },
+    "days": [
+     3
+    ],
+    "from": "19:30"
+   }
+  ]
+ },
+ {
+  "id": "muule-outdoor-club-lyon",
+  "name": "Muule Outdoor Club Lyon",
+  "theme": "sport",
+  "text": {
+   "fr": "Club de course sur route et de trail créé en 2024 autour de la boutique Muule.",
+   "en": "Road and trail running club created in 2024 around the Muule shop."
+  },
+  "open": true,
+  "feeEur": 60,
+  "link": "https://www.lyoncapitale.fr/actualite/les-principaux-clubs-et-communautes-de-running-a-lyon",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Sortie du jeudi",
+     "en": "Thursday run"
+    },
+    "days": [
+     4
+    ],
+    "from": "19:00",
+    "place": "Boutique Muule",
+    "address": "23 quai Saint-Antoine, 69002 Lyon"
+   }
+  ]
+ },
+ {
+  "id": "food-runners-club-lyon",
+  "name": "Food Runners Club Lyon",
+  "theme": "sport",
+  "text": {
+   "fr": "Groupe de course gratuit créé en 2025, tourné vers les rencontres et les entrepreneurs.",
+   "en": "Free running group created in 2025, focused on meeting people and entrepreneurs."
+  },
+  "open": true,
+  "free": true,
+  "link": "https://www.lyoncapitale.fr/actualite/les-principaux-clubs-et-communautes-de-running-a-lyon",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Course du samedi",
+     "en": "Saturday run"
+    },
+    "days": [
+     6
+    ],
+    "place": "Parc de la Tête d'Or, porte des Enfants du Rhône",
+    "address": "69006 Lyon",
+    "note": {
+     "fr": "le matin",
+     "en": "in the morning"
+    }
+   }
+  ]
+ },
+ {
+  "id": "pimento-running-club-lyon",
+  "name": "Pimento Running Club Lyon",
+  "theme": "sport",
+  "text": {
+   "fr": "Club de course sur route attentif à la sécurité des femmes ; cotisation de 15 € par mois.",
+   "en": "Road-running club that pays particular attention to women's safety; the fee is €15 a month."
+  },
+  "open": true,
+  "link": "https://www.lyoncapitale.fr/actualite/les-principaux-clubs-et-communautes-de-running-a-lyon",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Séances du soir",
+     "en": "Evening sessions"
+    },
+    "days": [
+     1,
+     3,
+     4
+    ],
+    "from": "19:15"
+   }
+  ]
+ },
+ {
+  "id": "allez-allez-running-club",
+  "name": "Allez ! Allez ! Running Club",
+  "theme": "sport",
+  "text": {
+   "fr": "Petit club de route et de trail créé en 2024, orienté vers la performance.",
+   "en": "Small road and trail club created in 2024, geared towards performance."
+  },
+  "open": null,
+  "feeEur": 150,
+  "link": "https://www.lyoncapitale.fr/actualite/les-principaux-clubs-et-communautes-de-running-a-lyon",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "contresens",
+  "name": "contresens.",
+  "theme": "sport",
+  "text": {
+   "fr": "Association de course à pied aux valeurs écologiques et solidaires, avec une sortie nature par mois.",
+   "en": "Running association with ecological and solidarity values, including one nature outing a month."
+  },
+  "open": true,
+  "feeEur": 80,
+  "link": "https://www.lyoncapitale.fr/actualite/les-principaux-clubs-et-communautes-de-running-a-lyon",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Entraînement",
+     "en": "Training"
+    },
+    "days": [
+     2
+    ],
+    "note": {
+     "fr": "lieu variable",
+     "en": "place varies"
+    }
+   }
+  ]
+ },
+ {
+  "id": "lyon-ultra-run",
+  "name": "Lyon Ultra Run",
+  "theme": "sport",
+  "text": {
+   "fr": "Structure de trail liée aux courses Lyon Urban Trail et LyonSaintéLyon, avec un entraînement coaché le mardi.",
+   "en": "Trail group linked to the Lyon Urban Trail and LyonSaintéLyon races, with a coached session on Tuesdays."
+  },
+  "open": true,
+  "feeEur": 180,
+  "link": "https://www.lyoncapitale.fr/actualite/les-principaux-clubs-et-communautes-de-running-a-lyon",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Entraînement encadré",
+     "en": "Coached training"
+    },
+    "days": [
+     2
+    ],
+    "from": "19:00",
+    "place": "Chalet de la Sarra"
+   }
+  ]
+ },
+ {
+  "id": "lyon-mountain-trail",
+  "name": "Lyon Mountain Trail",
+  "theme": "sport",
+  "text": {
+   "fr": "Association de trail d'une cinquantaine de membres qui s'entraîne le mardi et le jeudi soir.",
+   "en": "Trail-running association of about fifty members that trains on Tuesday and Thursday evenings."
+  },
+  "open": true,
+  "feeEur": 40,
+  "link": "https://www.lyoncapitale.fr/actualite/les-principaux-clubs-et-communautes-de-running-a-lyon",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Entraînement",
+     "en": "Training"
+    },
+    "days": [
+     2,
+     4
+    ],
+    "place": "Parc de la Tête d'Or ou pentes de Lyon",
+    "note": {
+     "fr": "le soir",
+     "en": "in the evening"
+    }
+   }
+  ]
+ },
+ {
+  "id": "club-alpin-francais-de-lyon-villeurbanne",
+  "name": "Club Alpin Français de Lyon-Villeurbanne",
+  "theme": "sport",
+  "text": {
+   "fr": "Club de montagne qui propose escalade en salle et en extérieur, trail et sorties ; adhésion adulte 2026-2027 à 108,33 € sans assurance de personne ou 133,33 € avec, carte découverte à 5 € par jour.",
+   "en": "Mountain club offering indoor and outdoor climbing, trail running and outings; adult membership for 2026-2027 is €108.33 without personal insurance or €133.33 with it, and a trial card costs €5 a day."
+  },
+  "open": true,
+  "feeEur": 108.33,
+  "link": "https://www.clubalpinlyon.fr/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Escalade encadrée, débutants compris",
+     "en": "Supervised climbing, beginners welcome"
+    },
+    "from": "20:00",
+    "to": "22:00",
+    "place": "Gymnase Régine Cavagnoud",
+    "address": "9 rue Genton, 69008 Lyon",
+    "note": {
+     "fr": "environ 30 séances par saison, jour à vérifier",
+     "en": "about 30 sessions a season, check the day"
+    }
+   }
+  ]
+ },
+ {
+  "id": "moustix-frisbee",
+  "name": "Moustix Frisbee",
+  "theme": "sport",
+  "text": {
+   "fr": "Club lyonnais d'ultimate frisbee inscrit à l'annuaire des associations de la Ville ; le site indiqué par l'annuaire ne répondait pas lors de la vérification.",
+   "en": "Lyon ultimate frisbee club listed in the City's association directory; the website given there was not responding when checked."
+  },
+  "open": null,
+  "link": "https://www.lyon.fr/association/animation-sportive/moustix-frisbee",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "univoyage",
+  "name": "Univoyage",
+  "theme": "sport",
+  "text": {
+   "fr": "Association qui organise des séjours à vélo ou à pied autour de l'écologie et des solidarités.",
+   "en": "Association running cycling and hiking trips built around ecology and solidarity."
+  },
+  "open": true,
+  "link": "https://univoyage.co",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "cargo",
+  "name": "CARGO",
+  "theme": "lgbt",
+  "text": {
+   "fr": "Club multisport LGBT+ affilié à la FSGT : badminton, volley, natation, football, course, danse, chorale et autres sections, avec 25 % de réduction pour les étudiants.",
+   "en": "LGBT+ multi-sport club affiliated to the FSGT: badminton, volleyball, swimming, football, running, dance, choir and other sections, with 25% off for students."
+  },
+  "open": true,
+  "link": "https://www.cargolyon.org",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "rando-s-rhone-alpes",
+  "name": "Rando's Rhône-Alpes",
+  "theme": "lgbt",
+  "text": {
+   "fr": "Association de randonnée LGBT+ qui organise des sorties en montagne et des accueils conviviaux dans plusieurs villes, dont Lyon.",
+   "en": "LGBT+ hiking association running mountain outings and social evenings in several cities, including Lyon."
+  },
+  "open": null,
+  "link": "https://www.randos-rhone-alpes.org/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Accueil et apéro à Lyon",
+     "en": "Welcome evening and drinks in Lyon"
+    },
+    "dates": [
+     "2027-01-21"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "centre-lgbti-lyon",
+  "name": "Centre LGBTI+ Lyon",
+  "theme": "lgbt",
+  "text": {
+   "fr": "Lieu d'accueil et fédération d'associations LGBTI+, avec bibliothèque, ateliers de danse et théâtre d'impro.",
+   "en": "Drop-in centre and federation of LGBTI+ associations, with a library, dance workshops and improv theatre."
+  },
+  "open": true,
+  "link": "https://www.centrelgbtilyon.org/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Atelier de danse FuZyon",
+     "en": "FuZyon dance workshop"
+    },
+    "days": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a-voix-et-a-vapeur",
+  "name": "À Voix et à Vapeur",
+  "theme": "lgbt",
+  "text": {
+   "fr": "Chœur LGBTQIA+ au répertoire classique, fondé en 2002 et accessible sans audition.",
+   "en": "LGBTQIA+ choir with a classical repertoire, founded in 2002 and open without audition."
+  },
+  "open": true,
+  "link": "https://www.avoixetavapeur.org/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Répétition",
+     "en": "Rehearsal"
+    },
+    "days": [
+     4
+    ],
+    "place": "Jean Macé",
+    "address": "69007 Lyon",
+    "note": {
+     "fr": "le soir",
+     "en": "in the evening"
+    }
+   },
+   {
+    "what": {
+     "fr": "Concert de la chorale À Voix et à Vapeur",
+     "en": "Concert by the À Voix et à Vapeur choir"
+    },
+    "dates": [
+     "2027-01-17"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chrysalide",
+  "name": "Chrysalide",
+  "theme": "lgbt",
+  "text": {
+   "fr": "Association trans militante qui publie des brochures d'information et anime des groupes d'échange ouverts aux proches.",
+   "en": "Trans activist association that publishes information booklets and runs discussion groups open to relatives and friends."
+  },
+  "open": true,
+  "link": "https://chrysalide-asso.fr/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "next-gaymer",
+  "name": "Next Gaymer",
+  "theme": "lgbt",
+  "text": {
+   "fr": "Association francophone de geeks et de joueurs LGBT, membre du Centre LGBTI+ Lyon, avec des événements en ligne et en personne.",
+   "en": "French-speaking association for LGBT geeks and gamers, a member of the Centre LGBTI+ Lyon, with online and in-person events."
+  },
+  "open": true,
+  "link": "https://nextgaymer.com/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "exit",
+  "name": "Exit",
+  "theme": "lgbt",
+  "text": {
+   "fr": "Association LGBT+ du campus de la Doua, ouverte aux étudiants d'ailleurs, avec deux rendez-vous par mois dans son local.",
+   "en": "LGBT+ association on the La Doua campus, open to students from elsewhere, with two meetups a month in its room."
+  },
+  "open": true,
+  "link": "https://www.lyoncampus.com/s-impliquer/annuaire-des-associations-etudiantes/detail/exit",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Rencontre au local",
+     "en": "Meet-up at the clubroom"
+    },
+    "days": [
+     1
+    ],
+    "from": "20:30"
+   },
+   {
+    "what": {
+     "fr": "Rencontre au local",
+     "en": "Meet-up at the clubroom"
+    },
+    "days": [
+     3
+    ],
+    "from": "20:30"
+   }
+  ]
+ },
+ {
+  "id": "arcensiel",
+  "name": "ArcENSiel",
+  "theme": "lgbt",
+  "text": {
+   "fr": "Association LGBTQIAP+ de l'ENS de Lyon, qui soutient les élèves et organise des débats.",
+   "en": "ENS de Lyon's LGBTQIAP+ association, which supports students and organises debates."
+  },
+  "open": null,
+  "link": "https://arcensiel.org",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "association-lgbti-de-lyon-2",
+  "name": "Association LGBTI+ de Lyon 2",
+  "theme": "lgbt",
+  "text": {
+   "fr": "Association agréée de Lyon 2 qui propose écoute, débats et sorties aux étudiants LGBTI+ de la région.",
+   "en": "Lyon 2 association offering a listening ear, debates and outings to LGBTI+ students in the area."
+  },
+  "open": true,
+  "link": "https://www.instagram.com/associationlgbtlyn/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "mouvement-queer-universitaire",
+  "name": "Mouvement Queer Universitaire",
+  "theme": "lgbt",
+  "text": {
+   "fr": "Association LGBTQ+ de Lyon 3 qui organise des événements inclusifs pour les étudiants de toute la ville.",
+   "en": "Lyon 3's LGBTQ+ association, organising inclusive events for students from across the city."
+  },
+  "open": true,
+  "link": "https://www.instagram.com/mqu_lyon3/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "gon-a-swing",
+  "name": "Gon'a Swing",
+  "theme": "culture",
+  "text": {
+   "fr": "Association de danses swing : cours de lindy hop avec la MPT des Rancy et soirées ; adhésion facultative.",
+   "en": "Swing dance association: lindy hop classes with the MPT des Rancy, plus socials; membership is optional."
+  },
+  "open": true,
+  "feeEur": 12,
+  "link": "https://www.gonaswing.fr",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Lindy hop, intermédiaires",
+     "en": "Lindy hop, intermediate"
+    },
+    "days": [
+     2
+    ],
+    "from": "19:00",
+    "to": "20:00",
+    "place": "Espace Rancy Part-Dieu",
+    "address": "1 rue Desaix, 69003 Lyon"
+   },
+   {
+    "what": {
+     "fr": "Lindy hop, débutants",
+     "en": "Lindy hop, beginners"
+    },
+    "days": [
+     2
+    ],
+    "from": "20:00",
+    "to": "21:00",
+    "place": "Espace Rancy Part-Dieu",
+    "address": "1 rue Desaix, 69003 Lyon"
+   }
+  ]
+ },
+ {
+  "id": "mafia-du-swing",
+  "name": "Mafia du Swing",
+  "theme": "culture",
+  "text": {
+   "fr": "École associative de West Coast Swing, avec cours d'essai gratuit et abonnement annuel à partir de 295 €.",
+   "en": "Non-profit West Coast Swing school, with a free trial class and annual passes from €295."
+  },
+  "open": true,
+  "link": "https://www.mafiaduswing.fr/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Cours de West Coast Swing",
+     "en": "West Coast Swing class"
+    },
+    "days": [
+     4
+    ],
+    "from": "19:30",
+    "to": "20:30",
+    "address": "184 rue Marcel Mérieux, 69007 Lyon"
+   }
+  ]
+ },
+ {
+  "id": "moi-j-m-en-fous-je-triche",
+  "name": "Moi j'm'en fous je triche",
+  "theme": "games",
+  "text": {
+   "fr": "Café ludique associatif des pentes de la Croix-Rousse, avec près de 2 000 jeux de société ; adhésion annuelle à 10 €.",
+   "en": "Volunteer-run board game café on the Croix-Rousse slopes, with nearly 2,000 games; annual membership is €10."
+  },
+  "open": true,
+  "feeEur": 10,
+  "link": "https://www.debitdejeux.fr/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Soirée jeux de société",
+     "en": "Board game night"
+    },
+    "days": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "from": "19:00",
+    "address": "8 rue René Leynaud, 69001 Lyon"
+   },
+   {
+    "what": {
+     "fr": "Jeux de société",
+     "en": "Board games"
+    },
+    "days": [
+     6,
+     7
+    ],
+    "from": "15:00",
+    "address": "8 rue René Leynaud, 69001 Lyon"
+   }
+  ]
+ },
+ {
+  "id": "cluji-club-jeux-imaginaire",
+  "name": "CLUJI – Club Jeux & Imaginaire",
+  "theme": "games",
+  "text": {
+   "fr": "Club de jeux de plateau, de cartes et de rôle, d'échecs et de go, avec des permanences gratuites en soirée.",
+   "en": "Club for board, card and role-playing games, chess and go, with free evening sessions."
+  },
+  "open": true,
+  "free": true,
+  "link": "https://cluji.fr/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Permanence jeux",
+     "en": "Open games evening"
+    },
+    "days": [
+     1,
+     5
+    ],
+    "note": {
+     "fr": "le soir",
+     "en": "in the evening"
+    }
+   }
+  ]
+ },
+ {
+  "id": "jeux-moulin-lyon-3",
+  "name": "Jeux Moulin Lyon 3",
+  "theme": "games",
+  "text": {
+   "fr": "Association étudiante qui organise des soirées jeux de société, wargames et jeux de rôle.",
+   "en": "Student association running board game, wargame and role-playing evenings."
+  },
+  "open": null,
+  "link": "https://www.instagram.com/jeuxmoulinlyon3/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "lyon-2-esport",
+  "name": "Lyon 2 Esport",
+  "theme": "games",
+  "text": {
+   "fr": "Association de jeux vidéo de Lyon 2, pour joueurs occasionnels comme pour équipes de tournoi.",
+   "en": "Lyon 2 video game association for casual players and tournament teams alike."
+  },
+  "open": false,
+  "reserved": {
+   "fr": "étudiants de Lyon 2",
+   "en": "Lyon 2 students"
+  },
+  "link": "https://www.lyoncampus.com/s-impliquer/annuaire-des-associations-etudiantes/detail/lyon-2-e-sport",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "club-bd-manga-insa",
+  "name": "Club BD Manga INSA",
+  "theme": "culture",
+  "text": {
+   "fr": "Bibliothèque associative de plus de 3 700 BD et 1 400 mangas, avec une salle de lecture ouverte à tous pendant les permanences.",
+   "en": "Student-run library of over 3,700 comics and 1,400 manga, with a reading room open to all during opening sessions."
+  },
+  "open": true,
+  "link": "https://www.lyoncampus.com/s-impliquer/annuaire-des-associations-etudiantes/detail/club-bd-manga-insa",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "mjc-jean-mace-le-rhizome",
+  "name": "MJC Jean Macé – Le Rhizome",
+  "theme": "culture",
+  "text": {
+   "fr": "Maison des jeunes et de la culture dont le bar, le Rhizome, accueille scènes ouvertes, jeux de société et initiations au go.",
+   "en": "Community arts centre whose bar, Le Rhizome, hosts jam sessions, board games and introductions to go."
+  },
+  "open": true,
+  "link": "https://www.mjcjeanmace.com/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Jam session",
+     "en": "Jam session"
+    },
+    "days": [
+     2
+    ],
+    "from": "19:00",
+    "place": "Le Rhizome",
+    "address": "69007 Lyon"
+   },
+   {
+    "what": {
+     "fr": "Jeux de société avec Entourage",
+     "en": "Board games with Entourage"
+    },
+    "days": [
+     3
+    ],
+    "from": "19:00",
+    "place": "Le Rhizome",
+    "address": "69007 Lyon"
+   }
+  ]
+ },
+ {
+  "id": "improvidence",
+  "name": "Improvidence",
+  "theme": "culture",
+  "text": {
+   "fr": "Théâtre consacré à l'improvisation, avec une école qui propose un cours de découverte gratuit d'une heure et demie.",
+   "en": "Theatre devoted to improv, with a school offering a free 90-minute taster class."
+  },
+  "open": true,
+  "link": "https://improvidence.fr/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Baptême d'impro",
+     "en": "First improv class"
+    },
+    "place": "Improvidence",
+    "address": "6 rue Chaponnay, 69003 Lyon",
+    "note": {
+     "fr": "1 h 30, dates sur le site",
+     "en": "1.5 hours, dates on the website"
+    }
+   }
+  ]
+ },
+ {
+  "id": "troupe-theatrale-de-l-insa",
+  "name": "Troupe Théâtrale de l'INSA",
+  "theme": "culture",
+  "text": {
+   "fr": "Troupe de la Doua ouverte aux personnes extérieures à l'INSA : pièces, improvisation et ateliers.",
+   "en": "Theatre group at La Doua, open to people from outside INSA: plays, improv and workshops."
+  },
+  "open": true,
+  "link": "https://tti.insa-lyon.org/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Mise en scène de pièces",
+     "en": "Play rehearsals"
+    },
+    "days": [
+     1,
+     4
+    ],
+    "note": {
+     "fr": "le soir",
+     "en": "in the evening"
+    }
+   },
+   {
+    "what": {
+     "fr": "Entraînement d'improvisation",
+     "en": "Improv practice"
+    },
+    "days": [
+     2
+    ],
+    "note": {
+     "fr": "le soir",
+     "en": "in the evening"
+    }
+   }
+  ]
+ },
+ {
+  "id": "imp-r-ose-toi",
+  "name": "Imp(r)ose-toi !",
+  "theme": "culture",
+  "text": {
+   "fr": "Association étudiante d'improvisation, de théâtre, de débat et d'éloquence.",
+   "en": "Student association for improv, theatre, debating and public speaking."
+  },
+  "open": null,
+  "link": "https://linktr.ee/improsetoi",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "tul-theatre-universitaire-de-lyon",
+  "name": "TUL – Théâtre universitaire de Lyon",
+  "theme": "culture",
+  "text": {
+   "fr": "Association qui aide les projets de théâtre étudiants et propose des ateliers ainsi qu'un festival.",
+   "en": "Association that supports student theatre projects and offers workshops and a festival."
+  },
+  "open": true,
+  "link": "https://www.instagram.com/theatre_universitaire_lyon/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "la-troupe-lyon-iii",
+  "name": "La Troupe Lyon III",
+  "theme": "culture",
+  "text": {
+   "fr": "Troupe de Lyon 3 qui monte une pièce par an, jouée en fin d'année universitaire.",
+   "en": "Lyon 3 theatre group that stages one play a year, performed at the end of the academic year."
+  },
+  "open": false,
+  "reserved": {
+   "fr": "étudiants et personnels de Lyon 3",
+   "en": "Lyon 3 students and staff"
+  },
+  "link": "https://www.instagram.com/troupelyon3/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "kinoks",
+  "name": "Kinoks",
+  "theme": "culture",
+  "text": {
+   "fr": "Association de cinéma et de photographie de Lyon 2, avec un ciné-club, une revue et des concours.",
+   "en": "Lyon 2 film and photography association with a film club, a magazine and competitions."
+  },
+  "open": null,
+  "link": "https://www.kinoks-association.fr",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "uniart",
+  "name": "UniArt",
+  "theme": "culture",
+  "text": {
+   "fr": "Association des étudiants en histoire de l'art de Lyon 2, ouverte à tous les étudiants, qui organise conférences et débats.",
+   "en": "Lyon 2 art history students' association, open to all students, running talks and debates."
+  },
+  "open": true,
+  "link": "https://www.instagram.com/uniart.lyon2/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "la-patte",
+  "name": "La Patte",
+  "theme": "culture",
+  "text": {
+   "fr": "Association qui propose des séances d'activités artistiques à la Maison des étudiants.",
+   "en": "Association running art sessions at the Maison des étudiants."
+  },
+  "open": true,
+  "link": "https://www.instagram.com/la_patte_spl/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Séance artistique",
+     "en": "Art session"
+    },
+    "days": [
+     4
+    ],
+    "place": "Maison des étudiants"
+   }
+  ]
+ },
+ {
+  "id": "festival-du-film-jeune-de-lyon",
+  "name": "Festival du film jeune de Lyon",
+  "theme": "culture",
+  "text": {
+   "fr": "Association créée en 2016 qui soutient le cinéma des jeunes et organise un festival chaque année en septembre.",
+   "en": "Association created in 2016 that supports films by young people and runs a festival every September."
+  },
+  "open": true,
+  "link": "https://lyonyoungfilmfest.fr",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "24-heures-de-l-insa",
+  "name": "24 heures de l'INSA",
+  "theme": "culture",
+  "text": {
+   "fr": "Association étudiante qui organise un festival annuel de trois jours mêlant concerts, sport et culture.",
+   "en": "Student association behind an annual three-day festival of concerts, sport and culture."
+  },
+  "open": true,
+  "link": "https://24heures.org",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "aecor-chorale-et-orchestre-de-rockefeller",
+  "name": "AECOR – chorale et orchestre de Rockefeller",
+  "theme": "culture",
+  "text": {
+   "fr": "Chorale et orchestre étudiants du site Rockefeller, au répertoire allant du classique à la pop, avec une répétition par semaine.",
+   "en": "Student choir and orchestra at the Rockefeller site, playing anything from classical to pop, with weekly rehearsals."
+  },
+  "open": null,
+  "link": "https://www.instagram.com/aecor.lyon/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "choeur-mixte-universitaire-de-lyon-cmul",
+  "name": "Chœur mixte universitaire de Lyon (CMUL)",
+  "theme": "culture",
+  "text": {
+   "fr": "Chœur universitaire fondé en 1937, accessible sans solfège aux étudiants, Erasmus compris, et aux jeunes actifs.",
+   "en": "University choir founded in 1937, open to students, including Erasmus students, and young workers, with no music theory required."
+  },
+  "open": true,
+  "link": "https://assocmul.zic.fr/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "choeurs-de-l-ens-de-lyon-et-de-l-ecole-centrale-de-lyon",
+  "name": "Chœurs de l'ENS de Lyon et de l'École Centrale de Lyon",
+  "theme": "culture",
+  "text": {
+   "fr": "Deux chœurs universitaires réunis pour des concerts communs, ouverts aux extérieurs, avec deux répétitions d'essai offertes.",
+   "en": "Two university choirs that join up for shared concerts, open to outsiders, with two free trial rehearsals."
+  },
+  "open": true,
+  "link": "http://www.ens-lyon.fr/asso/chorale/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Répétition à Centrale",
+     "en": "Rehearsal at Centrale"
+    },
+    "days": [
+     1
+    ],
+    "from": "18:30",
+    "to": "20:30",
+    "place": "École Centrale de Lyon, salle ciné",
+    "address": "69130 Écully"
+   },
+   {
+    "what": {
+     "fr": "Répétition à l'ENS",
+     "en": "Rehearsal at the ENS"
+    },
+    "days": [
+     3
+    ],
+    "from": "20:00",
+    "to": "22:00",
+    "place": "ENS de Lyon, site Monod, salle des thèses",
+    "address": "69007 Lyon"
+   }
+  ]
+ },
+ {
+  "id": "conferens",
+  "name": "ConférENS",
+  "theme": "culture",
+  "text": {
+   "fr": "Chœur de l'ENS de Lyon qui se réunit chaque semaine et accueille des extérieurs dans la limite des places.",
+   "en": "ENS de Lyon choir that meets weekly and takes in outsiders as space allows."
+  },
+  "open": true,
+  "link": "https://conferenslyon.wordpress.com",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "choeur-de-lyon-3",
+  "name": "Chœur de Lyon 3",
+  "theme": "culture",
+  "text": {
+   "fr": "Chœur étudiant créé en 2025, qui donne des concerts devant le public universitaire.",
+   "en": "Student choir created in 2025 that gives concerts for a university audience."
+  },
+  "open": null,
+  "link": "https://www.instagram.com/choeurdelyon3/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "octo-gones",
+  "name": "Octo'gônes",
+  "theme": "culture",
+  "text": {
+   "fr": "Ensemble vocal étudiant qui se produit ponctuellement en public.",
+   "en": "Student vocal ensemble that performs in public from time to time."
+  },
+  "open": null,
+  "link": "https://www.instagram.com/octogones_/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "choeur-lucette",
+  "name": "Chœur Lucette",
+  "theme": "culture",
+  "text": {
+   "fr": "Chœur de jeunes Lyonnais qui répète chaque semaine.",
+   "en": "Choir of young Lyon singers that rehearses every week."
+  },
+  "open": null,
+  "link": "https://www.instagram.com/choeurlucette/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "bis-repeetita",
+  "name": "Bís Repeetita",
+  "theme": "culture",
+  "text": {
+   "fr": "Chœur inclusif de 250 choristes, au répertoire pop, rock et variétés, sans prérequis musical.",
+   "en": "Inclusive choir of 250 singers performing pop, rock and French hits, with no musical background required."
+  },
+  "open": true,
+  "link": "https://bisrepeetita.fr/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "orchestre-symphonique-des-grandes-ecoles-de-lyon-osgel",
+  "name": "Orchestre symphonique des grandes écoles de Lyon (OSGEL)",
+  "theme": "culture",
+  "text": {
+   "fr": "Orchestre symphonique ouvert aux étudiants de tous les établissements lyonnais.",
+   "en": "Symphony orchestra open to students from any Lyon institution."
+  },
+  "open": true,
+  "link": "https://www.lyoncampus.com/s-impliquer/annuaire-des-associations-etudiantes/detail/lorchestre-symphonique-des-grandes-ecoles-de-lyon-osgel",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Répétition",
+     "en": "Rehearsal"
+    },
+    "days": [
+     1
+    ],
+    "from": "20:00",
+    "to": "22:15",
+    "place": "ENS de Lyon, site Monod",
+    "address": "46 allée d'Italie, 69007 Lyon"
+   }
+  ]
+ },
+ {
+  "id": "jazz-club-lyon-3",
+  "name": "Jazz Club Lyon 3",
+  "theme": "culture",
+  "text": {
+   "fr": "Association d'étudiants lyonnais qui veulent jouer du jazz ensemble.",
+   "en": "Association of Lyon students who want to play jazz together."
+  },
+  "open": null,
+  "link": "https://jazzclub-lyon.fr",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "un-doua-de-jazz",
+  "name": "Un Doua de Jazz",
+  "theme": "culture",
+  "text": {
+   "fr": "Association étudiante qui organise un festival de jazz annuel sur le campus de la Doua, des jam sessions et des concerts gratuits.",
+   "en": "Student association that runs a yearly jazz festival on the La Doua campus, jam sessions and free concerts."
+  },
+  "open": true,
+  "link": "https://undouadejazz.com",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "la-fanfaraon",
+  "name": "La Fanfaraon",
+  "theme": "culture",
+  "text": {
+   "fr": "Fanfare de Sciences Po Lyon, active depuis 2002 dans les rues et aux matchs de l'école.",
+   "en": "Sciences Po Lyon's brass band, playing in the streets and at the school's matches since 2002."
+  },
+  "open": null,
+  "link": "https://www.instagram.com/la_fanfaraon/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "trensistor",
+  "name": "Trensistor",
+  "theme": "culture",
+  "text": {
+   "fr": "Webradio étudiante de l'ENS de Lyon, fondée en 2009.",
+   "en": "ENS de Lyon's student web radio, founded in 2009."
+  },
+  "open": null,
+  "link": "https://www.trensistor.fr",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Réunion de l'équipe",
+     "en": "Team meeting"
+    },
+    "days": [
+     3
+    ],
+    "note": {
+     "fr": "un mercredi sur deux",
+     "en": "every other Wednesday"
+    }
+   }
+  ]
+ },
+ {
+  "id": "le-troisieme-lieu",
+  "name": "Le Troisième Lieu",
+  "theme": "culture",
+  "text": {
+   "fr": "Webradio étudiante de Lyon 2, qui forme à la radio et publie une émission chaque lundi.",
+   "en": "Lyon 2's student web radio, which teaches radio skills and releases a show every Monday."
+  },
+  "open": true,
+  "link": "https://www.instagram.com/le_3eme_lieu/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "unisphere",
+  "name": "Unisphère",
+  "theme": "culture",
+  "text": {
+   "fr": "Webradio des étudiants de l'UCLy, née en 2015 en partenariat avec RCF Lyon.",
+   "en": "UCLy students' web radio, launched in 2015 in partnership with RCF Lyon."
+  },
+  "open": null,
+  "link": "https://unisphere.ucly.fr/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "le-lumiere-medias",
+  "name": "Le Lumière Médias",
+  "theme": "culture",
+  "text": {
+   "fr": "Média étudiant de Lyon 2 qui offre une première expérience du journalisme.",
+   "en": "Lyon 2 student media outlet offering a first taste of journalism."
+  },
+  "open": null,
+  "link": "https://www.instagram.com/lelumieremedias/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "cqfd",
+  "name": "CQFD",
+  "theme": "culture",
+  "text": {
+   "fr": "Journal étudiant, scientifique et culturel, publié sur papier et en ligne.",
+   "en": "Student science and culture paper, published in print and online."
+  },
+  "open": null,
+  "link": "https://cqfd.univ-lyon1.fr",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "anciela",
+  "name": "Anciela",
+  "theme": "volunteering",
+  "text": {
+   "fr": "Association qui aide à trouver où s'engager pour l'écologie et la solidarité, avec les guides Agir à Lyon et Campustopie.",
+   "en": "Association that helps people find where to volunteer for ecology and solidarity, through its Agir à Lyon and Campustopie guides."
+  },
+  "open": true,
+  "link": "https://www.anciela.info/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "afev-grand-lyon",
+  "name": "AFEV Grand Lyon",
+  "theme": "volunteering",
+  "text": {
+   "fr": "Association dont les étudiants bénévoles accompagnent des jeunes de quartiers populaires ; elle propose aussi des colocations solidaires.",
+   "en": "Association whose student volunteers mentor young people in working-class neighbourhoods; it also offers solidarity flatshares."
+  },
+  "open": true,
+  "link": "https://afev.org/auvergne-rhone-alpes/grand-lyon",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "cop1-lyon",
+  "name": "Cop1 Lyon",
+  "theme": "volunteering",
+  "text": {
+   "fr": "Association étudiante qui distribue nourriture et vêtements et facilite l'accès à la culture et au sport.",
+   "en": "Student association that hands out food and clothes and helps students access culture and sport."
+  },
+  "open": true,
+  "free": true,
+  "link": "https://linktr.ee/cop1lyon",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "linkee-lyon",
+  "name": "Linkee Lyon",
+  "theme": "volunteering",
+  "text": {
+   "fr": "Association qui récupère des invendus et les distribue gratuitement aux étudiants, avec l'aide de bénévoles.",
+   "en": "Association that rescues unsold food and gives it to students for free, with the help of volunteers."
+  },
+  "open": true,
+  "free": true,
+  "link": "https://linkee.co/distribution-lyon/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Distribution alimentaire",
+     "en": "Free food for students"
+    },
+    "days": [
+     1
+    ],
+    "place": "Heat"
+   },
+   {
+    "what": {
+     "fr": "Distribution alimentaire",
+     "en": "Free food for students"
+    },
+    "days": [
+     2
+    ],
+    "place": "Maison des étudiants"
+   }
+  ]
+ },
+ {
+  "id": "vrac-universites-lyon",
+  "name": "VRAC Universités Lyon",
+  "theme": "volunteering",
+  "text": {
+   "fr": "Association qui organise l'achat groupé d'une alimentation durable sur plusieurs campus lyonnais.",
+   "en": "Association that organises bulk buying of sustainable food on several Lyon campuses."
+  },
+  "open": null,
+  "link": "https://lyon.vrac-asso.org/vrac-universites/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "concordia",
+  "name": "Concordia",
+  "theme": "volunteering",
+  "text": {
+   "fr": "Association de volontariat international, des chantiers de courte durée aux missions longues.",
+   "en": "International volunteering association, from short workcamps to long-term placements."
+  },
+  "open": null,
+  "link": "https://www.concordia.fr/rhone-alpes",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "unis-cite-auvergne-rhone-alpes",
+  "name": "Unis-Cité Auvergne-Rhône-Alpes",
+  "theme": "volunteering",
+  "text": {
+   "fr": "Association qui propose aux 16-25 ans des missions de service civique.",
+   "en": "Association offering civic service placements to people aged 16 to 25."
+  },
+  "open": true,
+  "link": "http://www.uniscite-auvergnerhonealpes.org/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "res-refugies-enseignement-superieur",
+  "name": "RES – Réfugiés Enseignement Supérieur",
+  "theme": "volunteering",
+  "text": {
+   "fr": "Association qui facilite l'accès à l'enseignement supérieur des personnes réfugiées ou demandeuses d'asile.",
+   "en": "Association helping refugees and asylum seekers get into higher education."
+  },
+  "open": null,
+  "link": "https://res-asso.org",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "nightline-lyon",
+  "name": "Nightline Lyon",
+  "theme": "volunteering",
+  "text": {
+   "fr": "Service d'écoute gratuit et confidentiel, tenu par des étudiants pour les étudiants.",
+   "en": "Free, confidential listening service run by students for students."
+  },
+  "open": true,
+  "free": true,
+  "link": "https://www.nightline.fr/lyon",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "lamicale-des-benevoles",
+  "name": "L’Amicale des bénévoles",
+  "theme": "volunteering",
+  "text": {
+   "fr": "Association qui met en avant le bénévolat dans les manifestations sportives et culturelles.",
+   "en": "Association promoting volunteering at sports and cultural events."
+  },
+  "open": null,
+  "link": "https://amicaledesbenevoles.org",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "le-doua-vert",
+  "name": "Le Doua Vert",
+  "theme": "volunteering",
+  "text": {
+   "fr": "Jardin partagé du campus de la Doua, consacré à la production locale et écologique.",
+   "en": "Shared garden on the La Doua campus, focused on local, ecological growing."
+  },
+  "open": null,
+  "link": "https://ledouavert.wordpress.com",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "gaelis",
+  "name": "GAELIS",
+  "theme": "volunteering",
+  "text": {
+   "fr": "Fédération d'associations et d'élus étudiants de Lyon, fondée en 1993, qui défend les droits des étudiants.",
+   "en": "Federation of Lyon student associations and elected representatives, founded in 1993, that defends students' rights."
+  },
+  "open": null,
+  "link": "https://gaelis.fr",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "les-salopettes",
+  "name": "Les Salopettes",
+  "theme": "volunteering",
+  "text": {
+   "fr": "Association féministe de l'ENS de Lyon, à la fois lieu d'écoute et d'information.",
+   "en": "ENS de Lyon's feminist association, offering both support and information."
+  },
+  "open": null,
+  "link": "https://lessalopettes.wordpress.com",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "coexister-lyon",
+  "name": "Coexister Lyon",
+  "theme": "volunteering",
+  "text": {
+   "fr": "Association de jeunes de convictions différentes qui agit pour la cohésion sociale.",
+   "en": "Association of young people of different beliefs working for social cohesion."
+  },
+  "open": null,
+  "link": "https://www.instagram.com/coexister_lyon/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "lyon-tech-hub",
+  "name": "Lyon Tech Hub",
+  "theme": "tech",
+  "text": {
+   "fr": "Site qui recense 34 communautés tech lyonnaises et publie leur calendrier commun de meetups.",
+   "en": "Website listing 34 Lyon tech communities and publishing their shared meetup calendar."
+  },
+  "open": true,
+  "link": "https://www.lyontechhub.org",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "aldil",
+  "name": "ALDIL",
+  "theme": "tech",
+  "text": {
+   "fr": "Association lyonnaise du logiciel libre, avec ateliers d'entraide, de graphisme et d'autodéfense numérique.",
+   "en": "Lyon free software association running help sessions, graphics workshops and digital self-defence evenings."
+  },
+  "open": true,
+  "link": "https://aldil.org",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "laboratoire-ouvert-lyonnais-lol",
+  "name": "Laboratoire Ouvert Lyonnais (LOL)",
+  "theme": "tech",
+  "text": {
+   "fr": "Hackerspace associatif consacré à l'informatique, à l'électronique et au détournement d'objets ; adhésion conseillée, à prix libre.",
+   "en": "Volunteer-run hackerspace for computing, electronics and repurposing objects; membership is recommended, pay what you want."
+  },
+  "open": true,
+  "link": "https://labolyon.fr/",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "Permanence ouverte",
+     "en": "Open evening"
+    },
+    "days": [
+     2
+    ],
+    "from": "19:00",
+    "place": "Local du LOL",
+    "address": "7 place Louis Chazette, 69001 Lyon"
+   }
+  ]
+ },
+ {
+  "id": "lyonjs",
+  "name": "LyonJS",
+  "theme": "tech",
+  "text": {
+   "fr": "Communauté JavaScript lyonnaise qui organise des meetups.",
+   "en": "Lyon's JavaScript community, which runs meetups."
+  },
+  "open": true,
+  "link": "https://www.lyonjs.org",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "lyon-jug",
+  "name": "Lyon JUG",
+  "theme": "tech",
+  "text": {
+   "fr": "Groupe d'utilisateurs Java dont les conférences sont gratuites et ouvertes à tous.",
+   "en": "Java user group whose talks are free and open to all."
+  },
+  "open": true,
+  "free": true,
+  "link": "https://lyonjug.org",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "python-lyon-afpy",
+  "name": "Python Lyon (AFPy)",
+  "theme": "tech",
+  "text": {
+   "fr": "Groupe lyonnais d'utilisateurs de Python qui annonce ses rencontres sur Meetup.",
+   "en": "Lyon Python user group that announces its meetups on Meetup."
+  },
+  "open": true,
+  "link": "https://www.meetup.com/python-afpy-lyon/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "mixit",
+  "name": "MiXiT",
+  "theme": "tech",
+  "text": {
+   "fr": "Conférence lyonnaise sur la technique et l'éthique, prévue les 22 et 23 avril 2027 à CPE Lyon.",
+   "en": "Lyon conference on technology and ethics, scheduled for 22 and 23 April 2027 at CPE Lyon."
+  },
+  "open": true,
+  "link": "https://mixitconf.org",
+  "checked": "2026-12-24",
+  "meetups": [
+   {
+    "what": {
+     "fr": "MiXiT 2027",
+     "en": "MiXiT 2027"
+    },
+    "dates": [
+     "2027-04-22",
+     "2027-04-23"
+    ],
+    "place": "CPE Lyon",
+    "address": "69100 Villeurbanne"
+   }
+  ]
+ },
+ {
+  "id": "clubelek",
+  "name": "Clubelek",
+  "theme": "tech",
+  "text": {
+   "fr": "Club de mécatronique de l'INSA Lyon qui accueille aussi des membres extérieurs à l'école.",
+   "en": "INSA Lyon's mechatronics club, which also welcomes members from outside the school."
+  },
+  "open": true,
+  "link": "https://clubelek.fr/",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "cles-facil",
+  "name": "CLES-FACIL",
+  "theme": "tech",
+  "text": {
+   "fr": "Club qui conçoit et lance des fusées expérimentales et des ballons-sondes.",
+   "en": "Club that designs and launches experimental rockets and weather balloons."
+  },
+  "open": true,
+  "link": "https://www.lyoncampus.com/s-impliquer/annuaire-des-associations-etudiantes/detail/club-lyonnais-dexperimentations-spatiales-fusee-astronautique-club-insa-de-lyon-cles-facil",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "proto-insa-club",
+  "name": "Proto INSA Club",
+  "theme": "tech",
+  "text": {
+   "fr": "Club qui construit des véhicules à très faible consommation pour le Shell Eco-marathon.",
+   "en": "Club that builds ultra-low-consumption vehicles for the Shell Eco-marathon."
+  },
+  "open": false,
+  "reserved": {
+   "fr": "étudiants de l'INSA Lyon",
+   "en": "INSA Lyon students"
+  },
+  "link": "https://proto-insa-club.fr",
+  "checked": "2026-12-24",
+  "meetups": []
+ },
+ {
+  "id": "tedxinsa",
+  "name": "TEDxINSA",
+  "theme": "culture",
+  "text": {
+   "fr": "Association étudiante qui organise un après-midi de conférences sous licence TED.",
+   "en": "Student association that organises an afternoon of talks under a TED licence."
+  },
+  "open": true,
+  "link": "https://tedxinsa.com",
+  "checked": "2026-12-24",
+  "meetups": []
+ }
+]
