@@ -17,7 +17,9 @@
     "collect:weekly": "systemctl --user start --no-block welcome-to-lyon-collect.service",
     "collect:status": "node scripts/collect-weekly.mjs --status",
     "test:e2e": "playwright test",
-    "test:editorial": "npm run build && node scripts/test-editorial.mjs"
+    "test:editorial": "npm run build && node scripts/test-editorial.mjs",
+    "snapshot": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/export-snapshot.mjs",
+    "build:public": "vite build --config vite.public.config.ts"
   },
   "dependencies": {
     "@base-ui/react": "1.7.0",
@@ -53,6 +55,7 @@
     "@vitejs/plugin-react": "6.0.2",
     "@vitejs/plugin-rsc": "0.5.26",
     "drizzle-kit": "0.31.10",
+    "nitro": "3.0.260610-beta",
     "oxfmt": "0.61.0",
     "oxlint": "1.76.0",
     "oxlint-tsgolint": "7.0.2001",

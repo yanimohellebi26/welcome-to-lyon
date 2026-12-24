@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: 'Welcome to Lyon — Your semester starts here',
   description:
     'An independent bilingual starting point for international student life in Lyon.',
+  icons: { icon: '/favicon.svg' },
 };
 export default async function RootLayout({
   children,

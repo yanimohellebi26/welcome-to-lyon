@@ -18,10 +18,10 @@ Les images proviennent des champs Event.image, des calendriers officiels ou des 
 
 - Fichier actif : `public/student-life-editorial-v2.png`, 1536 × 1024, PNG.
 - Création : outil OpenAI image_gen, à partir du brief original de cette session ; scène fictive, explicitement étiquetée comme générée par IA dans les pages FR/EN. Aucune licence Creative Commons ni auteur externe attribué.
-- Original de génération : `/home/yani/.codex/generated_images/01a09eb2-2f0a-7072-8d6d-55c2ab714418/exec-9f35b543-02cc-410f-bf89-e78bf041f82f.png`. Copie intégrale dans le projet, aucun recadrage enregistré.
+- Copie intégrale dans le projet, aucun recadrage enregistré.
 - Usage : rubrique Vie étudiante ; illustration éditoriale, pas une photographie de personnes, d’événement ou une carte exacte. Brief et contraintes : DESIGN-SYSTEM.md.
 - Revue de l’actif : image inspectée ; quatre adultes, vélo, carnet, paysage lyonnais stylisé, pas de texte incorporé. Adaptation dans la page non encore validée visuellement.
-- Ancien `student-life-illustration.png` conservé mais retiré de la page : provenance toujours inconnue, aucune attribution inventée.
+- Ancien `student-life-illustration.png` retiré du dépôt : provenance inconnue.
 
 ## Polices locales
 
