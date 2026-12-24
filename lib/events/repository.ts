@@ -5,7 +5,7 @@ import {
   eventByIdQuery,
   esnOccurrenceQuery,
 } from './retrieval';
-import { matchesPeriod } from './period';
+import { matchesPeriod, startingFirst } from './period';
 import { eventUpsert } from './upsert';
 import {
   reconcileOccurrences,
@@ -45,7 +45,7 @@ export async function listEvents(
     cursorStart = last.start;
     cursorId = last.id;
   }
-  return matching;
+  return startingFirst(matching, now);
 }
 export async function resolveEvent(id: string) {
   const row = await env.DB.prepare(eventByIdQuery)

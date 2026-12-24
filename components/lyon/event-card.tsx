@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ArrowUpRight, Clock3, MapPin } from 'lucide-react';
 import type { EventRecord } from '@/lib/events/domain';
 import { categoryLabel, eventTime } from '@/lib/design/labels';
+import { underWay } from '@/lib/events/period';
 import { sources } from '@/lib/events/sources';
 export function EventCard({
   event: e,
@@ -24,7 +25,9 @@ export function EventCard({
       : e.categories.includes('social')
         ? 'social'
         : (e.categories[0] ?? 'activities');
-  const date = new Date(e.start);
+  const started = underWay(e);
+  // The start of a run under way has passed: its last day is the useful one.
+  const date = new Date(started ? e.end! : e.start);
   return (
     <Link
       className={`event-card tone-${category}`}
@@ -34,10 +37,14 @@ export function EventCard({
         <EventImage image={e.image} title={e.title} locale={locale} />
         <div className="event-date">
           <span>
-            {new Intl.DateTimeFormat(fr ? 'fr-FR' : 'en-GB', {
-              weekday: 'short',
-              timeZone: 'Europe/Paris',
-            }).format(date)}
+            {started
+              ? fr
+                ? 'jusqu’au'
+                : 'until'
+              : new Intl.DateTimeFormat(fr ? 'fr-FR' : 'en-GB', {
+                  weekday: 'short',
+                  timeZone: 'Europe/Paris',
+                }).format(date)}
           </span>
           <strong>
             {new Intl.DateTimeFormat(fr ? 'fr-FR' : 'en-GB', {

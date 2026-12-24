@@ -1,7 +1,7 @@
 // Read-only stand-in for lib/events/repository.ts in the public site.
 import snapshot from '../data/snapshot.json';
 import { matches, upcoming, type EventRecord } from '../lib/events/domain.ts';
-import { matchesPeriod } from '../lib/events/period.ts';
+import { matchesPeriod, startingFirst } from '../lib/events/period.ts';
 
 const events = snapshot.events as EventRecord[];
 
@@ -13,12 +13,15 @@ export async function listEvents(
   period = '',
 ) {
   const now = new Date();
-  return events.filter(
-    (e) =>
-      (!source || e.sourceId === source) &&
-      upcoming(e, now) &&
-      matches(e, q, category, free) &&
-      matchesPeriod(e, period),
+  return startingFirst(
+    events.filter(
+      (e) =>
+        (!source || e.sourceId === source) &&
+        upcoming(e, now) &&
+        matches(e, q, category, free) &&
+        matchesPeriod(e, period),
+    ),
+    now,
   );
 }
 export async function resolveEvent(id: string) {

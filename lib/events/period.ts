@@ -10,6 +10,24 @@ export function parisDay(value: string | Date) {
     day: '2-digit',
   }).format(new Date(value));
 }
+/** A run of several days that began before today, such as an exhibition. */
+export function underWay(
+  event: Pick<EventRecord, 'start' | 'end'>,
+  now = new Date(),
+) {
+  return (
+    !!event.end &&
+    parisDay(event.start) < parisDay(now) &&
+    Date.parse(event.end) - Date.parse(event.start) > 86400000
+  );
+}
+/** Events still to start keep their date order; runs already under way follow. */
+export function startingFirst(events: EventRecord[], now = new Date()) {
+  return [
+    ...events.filter((e) => !underWay(e, now)),
+    ...events.filter((e) => underWay(e, now)),
+  ];
+}
 function addDays(day: string, n: number) {
   return new Date(Date.parse(day) + n * 86400000).toISOString().slice(0, 10);
 }

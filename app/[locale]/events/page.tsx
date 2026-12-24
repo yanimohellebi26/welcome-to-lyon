@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 import { sources } from '@/lib/events/sources';
 import { listEvents } from '@/lib/events/repository';
-import { parisDay, periods, type Period } from '@/lib/events/period';
+import { parisDay, periods, underWay, type Period } from '@/lib/events/period';
 import { categoryLabel, categoryLabels } from '@/lib/design/labels';
 import { SiteHeader, SiteFooter } from '@/components/navigation/site-header';
 import { EventCard } from '@/components/lyon/event-card';
@@ -87,7 +87,7 @@ export default async function Agenda({
     : events.slice((page - 1) * 12, page * 12);
   const groups = new Map<string, typeof visible>();
   for (const event of visible) {
-    const day = parisDay(event.start);
+    const day = underWay(event) ? 'under-way' : parisDay(event.start);
     groups.set(day, [...(groups.get(day) ?? []), event]);
   }
   const periodLabel =
@@ -393,17 +393,29 @@ export default async function Agenda({
           ) : (
             <div className="event-days">
               {[...groups].map(([day, dayEvents]) => (
-                <section className="event-day" key={day} aria-label={day}>
+                <section
+                  className="event-day"
+                  key={day}
+                  aria-label={
+                    day === 'under-way'
+                      ? t('Already under way', 'Déjà commencé')
+                      : day
+                  }
+                >
                   <h3 className="event-day-heading">
-                    <time dateTime={day}>
-                      {new Intl.DateTimeFormat(fr ? 'fr-FR' : 'en-GB', {
-                        weekday: 'long',
-                        day: 'numeric',
-                        month: 'long',
-                        year: 'numeric',
-                        timeZone: 'Europe/Paris',
-                      }).format(new Date(`${day}T12:00:00Z`))}
-                    </time>
+                    {day === 'under-way' ? (
+                      t('Already under way', 'Déjà commencé')
+                    ) : (
+                      <time dateTime={day}>
+                        {new Intl.DateTimeFormat(fr ? 'fr-FR' : 'en-GB', {
+                          weekday: 'long',
+                          day: 'numeric',
+                          month: 'long',
+                          year: 'numeric',
+                          timeZone: 'Europe/Paris',
+                        }).format(new Date(`${day}T12:00:00Z`))}
+                      </time>
+                    )}
                   </h3>
                   <div className="event-grid">
                     {dayEvents.map((e) => (
