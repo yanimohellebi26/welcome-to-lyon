@@ -28,6 +28,8 @@
     "out/**",
     "build/**",
     "dist/**",
+    ".output/**",
+    ".vercel/**",
     "coverage/**",
     "next-env.d.ts"
   ],

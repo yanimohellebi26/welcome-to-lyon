@@ -4,9 +4,9 @@ After=network-online.target
 
 [Service]
 Type=simple
-WorkingDirectory=/home/yani/Projets/welcome-to-lyon
-Environment=PATH=/home/yani/.nvm/versions/node/v22.19.0/bin:/usr/local/bin:/usr/bin:/bin
-ExecStart=/home/yani/.nvm/versions/node/v22.19.0/bin/npm run dev -- --host 127.0.0.1
+WorkingDirectory=%h/Projets/welcome-to-lyon
+Environment=PATH=%h/.nvm/versions/node/v22.19.0/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=%h/.nvm/versions/node/v22.19.0/bin/npm run dev -- --host 127.0.0.1
 Restart=on-failure
 RestartSec=10
 

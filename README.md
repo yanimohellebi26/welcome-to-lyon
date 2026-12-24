@@ -4,7 +4,7 @@
 
 A bilingual (French/English) event agenda and arrival guide for international students in Lyon. It collects events from local venues, universities and student associations, stores them in one searchable catalogue, and keeps a link to the official source on every event page.
 
-Status: in active development, runs locally. There is no public demo yet.
+Live site: https://welcome-to-lyon.vercel.app (read-only, see [Public site](#public-site)).
 
 ![Home page in English: search form, quick filters and a panorama of Lyon](docs/screenshots/home.png)
 
@@ -20,6 +20,17 @@ Panorama photo: Gregd1957, [CC BY-SA 3.0](https://creativecommons.org/licenses/b
 - **Arrival checklist** for the first week, stored on the device.
 - **Editorial desk**, restricted to an allowlist: create, correct, hide or restore events, compare an event with its source, merge duplicates across sources and undo it, with revision checks and an audit log.
 - **Collection** from ten enabled sources, with per-source cadence, bounded retries and a record of every run.
+
+## Public site
+
+The public version runs on Vercel from `data/snapshot.json`, a dated copy of the upcoming events. The editor, collection and report routes answer 404, nothing is stored on a server, and saved events stay on the device. The snapshot keeps the facts and the organiser's link. It leaves out publisher artwork and Shotgun listings, whose reuse is not authorised.
+
+```bash
+npm run snapshot        # rebuild data/snapshot.json from the local database
+npm run build:public    # build the read-only site
+```
+
+Commit the new snapshot and push `main` to update the site.
 
 ## Architecture
 

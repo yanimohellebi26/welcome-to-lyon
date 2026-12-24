@@ -36,3 +36,26 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run test:editorial
+  public-site:
+    name: Read-only public site
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build:public
+      - name: Browser journeys and closed routes
+        env:
+          E2E_ORIGIN: http://127.0.0.1:3100
+          PORT: 3100
+        run: |
+          node .output/server/index.mjs &
+          curl -s --retry 20 --retry-connrefused --retry-delay 1 -o /dev/null $E2E_ORIGIN/en
+          for path in editor api/collect api/reports api/editor/events; do
+            test "$(curl -s -o /dev/null -w '%{http_code}' $E2E_ORIGIN/$path)" = 404
+          done
+          npx playwright test tests/e2e/journey.spec.ts
