@@ -1,7 +1,12 @@
-@import 'tailwindcss';
+@import 'tailwindcss' source(none);
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
 @import './lyon.css';
+
+/* Only the files behind the pages, not components/ui or the docs. Keep after the imports. */
+@source './**/*.tsx';
+@source '../components/{lyon,editor,navigation}/*.tsx';
+@source '../demo/*.tsx';
 
 @custom-variant dark (&:is(.dark *));
 
