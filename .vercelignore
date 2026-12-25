@@ -1,0 +1,11 @@
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.git
+.output
+.wrangler
+dist
+node_modules
+outputs
+work

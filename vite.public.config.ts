@@ -48,5 +48,10 @@ export default defineConfig({
     },
   },
   css: { postcss: { plugins: [tailwindcss()] } },
-  plugins: [readOnly(), vinext(), nitro()],
+  plugins: [
+    readOnly(),
+    vinext(),
+    // Paris: the readers are in Lyon, the default region is in the United States.
+    nitro({ vercel: { functions: { regions: ['cdg1'] } } }),
+  ],
 });

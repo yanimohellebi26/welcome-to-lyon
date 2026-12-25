@@ -3,6 +3,7 @@ import test from 'node:test';
 import type { EventRecord } from '../lib/events/domain.ts';
 import {
   nextSession,
+  sharedCache,
   startingFirst,
   underWay,
   validPeriod,
@@ -14,6 +15,18 @@ const event = (id: string, start: string, end: string | null) =>
 const contest = event('contest', '2026-09-28', '2027-04-13');
 const tonight = event('tonight', '2026-12-24', null);
 const saturday = event('saturday', '2026-12-26T09:30:00.000Z', null);
+
+void test('a shared copy of a page never outlives the day in Lyon', () => {
+  // 23:00 UTC is midnight in Lyon in winter, 22:00 UTC in summer.
+  assert.equal(
+    sharedCache(new Date('2026-12-24T22:00:00Z')),
+    's-maxage=900, stale-while-revalidate=2700',
+  );
+  assert.equal(
+    sharedCache(new Date('2026-07-14T21:55:00Z')),
+    's-maxage=300, stale-while-revalidate=0',
+  );
+});
 
 void test('a run that began months ago never opens the agenda', () => {
   assert.deepEqual(

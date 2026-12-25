@@ -65,6 +65,11 @@ for (const locale of ['fr', 'en']) {
     page,
   }, testInfo) => {
     await page.goto(`/${locale}/events?q=zzzz-no-match-qa-782671`);
+    // A stylesheet that fails to load leaves the browser's own font.
+    await expect(page.locator('body')).toHaveCSS(
+      'font-family',
+      /Schibsted Grotesk/,
+    );
     await expect(page.locator('.empty-agenda')).toBeVisible();
     await page.locator('.clear-filters').click();
     await expect(page.locator('.event-card').first()).toBeVisible();

@@ -39,6 +39,15 @@ export function startingFirst(events: EventRecord[], now = new Date()) {
 export function addDays(day: string, n: number) {
   return new Date(Date.parse(day) + n * 86400000).toISOString().slice(0, 10);
 }
+/** Fresh for 15 minutes, then served while it is rebuilt, never past midnight in Lyon. */
+export function sharedCache(now = new Date()) {
+  const midnight = Date.parse(
+    parisInstant(addDays(parisDay(now), 1), '00:00')!,
+  );
+  const left = Math.max(0, Math.floor((midnight - now.valueOf()) / 1000));
+  const fresh = Math.min(900, left);
+  return `s-maxage=${fresh}, stale-while-revalidate=${left - fresh}`;
+}
 export function matchesPeriod(
   event: EventRecord,
   period: string,
