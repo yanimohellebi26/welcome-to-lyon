@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-28T14:14:40.568Z",
+ "collectedAt": "2026-12-31T13:04:57.666Z",
  "sources": [
   {
    "id": "visiter_lyon",
@@ -17,24 +17,9 @@
    "homepage": "https://www.crous-lyon.fr/evenements/"
   },
   {
-   "id": "ldlc_asvel",
-   "name": "LDLC ASVEL",
-   "homepage": "https://ldlcasvel.com/calendrier/"
-  },
-  {
    "id": "clef_de_voute",
    "name": "La Clef de Voûte",
    "homepage": "https://www.laclefdevoute.fr/concerts-de-jazz-a-lyon/"
-  },
-  {
-   "id": "villeurbanne",
-   "name": "Ville de Villeurbanne",
-   "homepage": "https://openagenda.com/villeurbanne"
-  },
-  {
-   "id": "la_rayonne",
-   "name": "La Rayonne",
-   "homepage": "https://larayonne.org/agenda/"
   },
   {
    "id": "petit_salon",
@@ -47,6 +32,11 @@
    "homepage": "https://lyon-inky.vercel.app/fr/vie-etudiante"
   },
   {
+   "id": "villeurbanne",
+   "name": "Ville de Villeurbanne",
+   "homepage": "https://openagenda.com/villeurbanne"
+  },
+  {
    "id": "paddys_corner",
    "name": "Paddy's Corner",
    "homepage": "https://paddyscorner.com/fr/events"
@@ -55,6 +45,16 @@
    "id": "aldil",
    "name": "Aldil, logiciels libres",
    "homepage": "https://aldil.org/events/"
+  },
+  {
+   "id": "la_rayonne",
+   "name": "La Rayonne",
+   "homepage": "https://larayonne.org/agenda/"
+  },
+  {
+   "id": "ldlc_asvel",
+   "name": "LDLC ASVEL",
+   "homepage": "https://ldlcasvel.com/calendrier/"
   },
   {
    "id": "lyon_tech_hub",
@@ -151,7 +151,7 @@
    "currency": null,
    "priceText": "8 à 14 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "235057ae1d2b3dc58ba96766",
@@ -170,7 +170,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "16463ae2e98a03e109565824",
@@ -210,7 +210,7 @@
    "currency": null,
    "priceText": "6 à 30 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "624adeaf1ec4cb86c4f558b3",
@@ -229,7 +229,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "9554d7fcc2f779dc26a97332",
@@ -247,7 +247,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "22aecb5a5ef3b0bf7e4440d5",
@@ -267,7 +267,7 @@
    "currency": null,
    "priceText": "8 à 19 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ec4d2171618e6354f49c155f",
@@ -287,7 +287,7 @@
    "currency": null,
    "priceText": "1 à 6 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "6a000dc2913adefef424f398",
@@ -307,7 +307,7 @@
    "currency": null,
    "priceText": "6 à 8 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "065c2d748690a40299c3749a",
@@ -327,7 +327,7 @@
    "currency": null,
    "priceText": "12 à 17 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "2b847561a1d18551bd260fe1",
@@ -346,7 +346,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "aefc59955ef9f715cde134fb",
@@ -366,7 +366,7 @@
    "currency": null,
    "priceText": "13 à 26 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "547173127ff6608a8dda6e6a",
@@ -385,7 +385,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "3874ba9246d41a543a9b1d49",
@@ -404,7 +404,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "db2b87f39a682fb6bb029be5",
@@ -424,7 +424,7 @@
    "currency": null,
    "priceText": "1 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "0b7f4e6f2736bf1f044b5f39",
@@ -443,7 +443,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "3d8f1834063d6fbaf30e2d4e",
@@ -483,7 +483,7 @@
    "currency": null,
    "priceText": "3 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "4fcab77cf82642cd8f05cd96",
@@ -522,7 +522,7 @@
    "currency": null,
    "priceText": "1 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "03b3571546501f7b2c5b316d",
@@ -541,7 +541,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "10f4ad7f1c8a07c85481f61d",
@@ -561,7 +561,7 @@
    "currency": null,
    "priceText": "9 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "bd5aa65f4185e675ba5d2755",
@@ -579,7 +579,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f607c86218fffb8afcc3c931",
@@ -599,7 +599,7 @@
    "currency": null,
    "priceText": "10 à 66 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "cb9e4001899e7f52d1d9e5fc",
@@ -618,7 +618,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "a1cb0a7ef4e258cfe8caf23b",
@@ -637,25 +637,6 @@
    "priceCents": null,
    "currency": null,
    "priceText": "6 à 9 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "10666d9524e2932aa9044b64",
-   "title": "Faut qu’ça Brille !",
-   "start": "2026-12-01",
-   "end": "2026-12-31",
-   "precision": "date",
-   "venue": "Quartier des pentes de la Croix-Rousse",
-   "city": "Lyon",
-   "address": "Quartier des pentes de la Croix-Rousse, 69004 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/fetes/faut-qu-ca-brille",
-   "categories": [
-    "activities"
-   ],
-   "priceCents": null,
-   "currency": null,
    "status": "scheduled",
    "fetchedAt": "2026-12-25T12:00:00.000Z"
   },
@@ -794,7 +775,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e30d0c7a60c0a5e7605e9d50",
@@ -812,7 +793,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "fc79e666c638557383aef5bb",
@@ -870,7 +851,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "95da5f2d8c46f23e9ce871c3",
@@ -891,7 +872,7 @@
    "currency": null,
    "priceText": "10 à 125 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "2cf7d0a474108fe056b6f65b",
@@ -930,7 +911,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e0cae4ecd930778ca246b7cb",
@@ -973,303 +954,6 @@
    "fetchedAt": "2026-12-25T12:00:00.000Z"
   },
   {
-   "id": "1bfb760e1fa4b6f56859d9e6",
-   "title": "Coup Fatal",
-   "start": "2026-12-22",
-   "end": "2026-12-31",
-   "precision": "date",
-   "venue": "Les Célestins - Théâtre de Lyon",
-   "city": "Lyon",
-   "address": "Place des Célestins, 69002 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/coup-fatal",
-   "categories": [
-    "culture"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "8 à 42 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "f0c46821e39536362ba0ccfa",
-   "title": "Les fêtes aux Célestins",
-   "start": "2026-12-22",
-   "end": "2026-12-31",
-   "precision": "date",
-   "venue": "Les Célestins - Théâtre de Lyon",
-   "city": "Lyon",
-   "address": "4 rue Charles Dullin, 69002 Lyon",
-   "sourceId": "lyon_fr",
-   "sourceUrl": "https://www.lyon.fr/evenement/spectacle/les-fetes-aux-celestins",
-   "categories": [
-    "culture"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "8 à 42 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "a724c52d20e21602e6c2080a",
-   "title": "Le Bal des Lutins, La Sorcière et le Magicien",
-   "start": "2026-12-26",
-   "end": "2026-12-30",
-   "precision": "date",
-   "venue": "Acte 2 Théâtre",
-   "city": "Lyon",
-   "address": "32 quai Arloing, 69009 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/le-bal-des-lutins-la-sorciere-et-le-magicien",
-   "categories": [
-    "nightlife",
-    "culture"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "12 à 13 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "22e0dc9b156b5078846638a2",
-   "title": "Antichambre",
-   "start": "2026-12-29T13:30:00.000Z",
-   "end": "2026-12-29T14:20:00.000Z",
-   "precision": "datetime",
-   "sessions": [
-    {
-     "start": "2026-12-29T13:30:00.000Z",
-     "end": "2026-12-29T14:20:00.000Z"
-    },
-    {
-     "start": "2026-12-30T13:30:00.000Z",
-     "end": "2026-12-30T14:20:00.000Z"
-    },
-    {
-     "start": "2026-12-31T13:30:00.000Z",
-     "end": "2026-12-31T14:20:00.000Z"
-    }
-   ],
-   "venue": "Les Célestins - Théâtre de Lyon",
-   "city": "Lyon",
-   "address": "Place des Célestins, 69002 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/antichambre",
-   "categories": [
-    "culture"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "8 à 34 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "592e7cbdb2f806bf4eddffb2",
-   "title": "La Vie en vrai (avec Anne Sylvestre)",
-   "start": "2026-12-29T18:30:00.000Z",
-   "end": "2026-12-29T19:35:00.000Z",
-   "precision": "datetime",
-   "sessions": [
-    {
-     "start": "2026-12-29T18:30:00.000Z",
-     "end": "2026-12-29T19:35:00.000Z"
-    },
-    {
-     "start": "2026-12-30T18:30:00.000Z",
-     "end": "2026-12-30T19:35:00.000Z"
-    },
-    {
-     "start": "2026-12-31T15:30:00.000Z",
-     "end": "2026-12-31T16:35:00.000Z"
-    },
-    {
-     "start": "2026-12-31T18:30:00.000Z",
-     "end": "2026-12-31T19:35:00.000Z"
-    }
-   ],
-   "venue": "Les Célestins - Théâtre de Lyon",
-   "city": "Lyon",
-   "address": "Place des Célestins, 69002 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/la-vie-en-vrai-avec-anne-sylvestre",
-   "categories": [
-    "culture"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "9 à 29 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "a90338f395bb7a7cac3076e9",
-   "title": "Freesport Danses urbaines",
-   "start": "2026-12-29T18:30:00.000Z",
-   "end": "2026-12-29T19:30:00.000Z",
-   "precision": "datetime",
-   "sessions": [
-    {
-     "start": "2026-12-29T18:30:00.000Z",
-     "end": "2026-12-29T19:30:00.000Z"
-    },
-    {
-     "start": "2027-01-05T18:30:00.000Z",
-     "end": "2027-01-05T19:30:00.000Z"
-    },
-    {
-     "start": "2027-01-12T18:30:00.000Z",
-     "end": "2027-01-12T19:30:00.000Z"
-    },
-    {
-     "start": "2027-01-19T18:30:00.000Z",
-     "end": "2027-01-19T19:30:00.000Z"
-    },
-    {
-     "start": "2027-01-26T18:30:00.000Z",
-     "end": "2027-01-26T19:30:00.000Z"
-    },
-    {
-     "start": "2027-02-02T18:30:00.000Z",
-     "end": "2027-02-02T19:30:00.000Z"
-    },
-    {
-     "start": "2027-02-09T18:30:00.000Z",
-     "end": "2027-02-09T19:30:00.000Z"
-    },
-    {
-     "start": "2027-02-16T18:30:00.000Z",
-     "end": "2027-02-16T19:30:00.000Z"
-    },
-    {
-     "start": "2027-02-23T18:30:00.000Z",
-     "end": "2027-02-23T19:30:00.000Z"
-    },
-    {
-     "start": "2027-03-02T18:30:00.000Z",
-     "end": "2027-03-02T19:30:00.000Z"
-    },
-    {
-     "start": "2027-03-09T18:30:00.000Z",
-     "end": "2027-03-09T19:30:00.000Z"
-    },
-    {
-     "start": "2027-03-16T18:30:00.000Z",
-     "end": "2027-03-16T19:30:00.000Z"
-    },
-    {
-     "start": "2027-03-23T18:30:00.000Z",
-     "end": "2027-03-23T19:30:00.000Z"
-    }
-   ],
-   "venue": "Résidence Françoise Barré-Sinoussi",
-   "city": "Lyon",
-   "address": "15 rue Guillaume Paradin, 69008 Lyon",
-   "sourceId": "crous",
-   "sourceUrl": "https://www.crous-lyon.fr/evenement/freesport-danses-urbaines/",
-   "categories": [
-    "student",
-    "sport"
-   ],
-   "priceCents": 0,
-   "currency": "EUR",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "2cbcb89308528625dcf0f8c3",
-   "title": "Un ascenseur pour deux",
-   "start": "2026-12-29T19:30:00.000Z",
-   "end": "2026-12-29T20:45:00.000Z",
-   "precision": "datetime",
-   "sessions": [
-    {
-     "start": "2026-12-29T19:30:00.000Z",
-     "end": "2026-12-29T20:45:00.000Z"
-    },
-    {
-     "start": "2026-12-30T19:30:00.000Z",
-     "end": "2026-12-30T20:45:00.000Z"
-    },
-    {
-     "start": "2026-12-31T17:00:00.000Z",
-     "end": "2026-12-31T18:15:00.000Z"
-    },
-    {
-     "start": "2026-12-31T19:15:00.000Z",
-     "end": "2026-12-31T20:30:00.000Z"
-    },
-    {
-     "start": "2026-12-31T21:30:00.000Z",
-     "end": "2026-12-31T22:45:00.000Z"
-    },
-    {
-     "start": "2027-01-09T17:00:00.000Z",
-     "end": "2027-01-09T18:15:00.000Z"
-    },
-    {
-     "start": "2027-01-16T17:00:00.000Z",
-     "end": "2027-01-16T18:15:00.000Z"
-    },
-    {
-     "start": "2027-01-23T17:00:00.000Z",
-     "end": "2027-01-23T18:15:00.000Z"
-    },
-    {
-     "start": "2027-01-30T17:00:00.000Z",
-     "end": "2027-01-30T18:15:00.000Z"
-    },
-    {
-     "start": "2027-02-06T17:00:00.000Z",
-     "end": "2027-02-06T18:15:00.000Z"
-    },
-    {
-     "start": "2027-02-13T17:00:00.000Z",
-     "end": "2027-02-13T18:15:00.000Z"
-    },
-    {
-     "start": "2027-02-20T17:00:00.000Z",
-     "end": "2027-02-20T18:15:00.000Z"
-    },
-    {
-     "start": "2027-02-27T17:00:00.000Z",
-     "end": "2027-02-27T18:15:00.000Z"
-    },
-    {
-     "start": "2027-03-06T17:00:00.000Z",
-     "end": "2027-03-06T18:15:00.000Z"
-    },
-    {
-     "start": "2027-03-13T17:00:00.000Z",
-     "end": "2027-03-13T18:15:00.000Z"
-    },
-    {
-     "start": "2027-03-20T17:00:00.000Z",
-     "end": "2027-03-20T18:15:00.000Z"
-    },
-    {
-     "start": "2027-03-27T17:00:00.000Z",
-     "end": "2027-03-27T18:15:00.000Z"
-    }
-   ],
-   "venue": "Au Rikiki Café-Théâtre",
-   "city": "Lyon",
-   "address": "11 rue de l'Annonciade, 69001 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/un-ascenseur-pour-deux",
-   "categories": [
-    "culture"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "15 à 18 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
    "id": "5fecfc2448295247b159c159",
    "title": "Nouvel An à Prague",
    "start": "2026-12-30",
@@ -1288,150 +972,7 @@
    "currency": null,
    "priceText": "14 à 74 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "efac85e8d110398c95a117fd",
-   "title": "Freesport Boxe",
-   "start": "2026-12-30T18:30:00.000Z",
-   "end": "2026-12-30T19:30:00.000Z",
-   "precision": "datetime",
-   "sessions": [
-    {
-     "start": "2026-12-30T18:30:00.000Z",
-     "end": "2026-12-30T19:30:00.000Z"
-    },
-    {
-     "start": "2027-01-06T18:30:00.000Z",
-     "end": "2027-01-06T19:30:00.000Z"
-    },
-    {
-     "start": "2027-01-13T18:30:00.000Z",
-     "end": "2027-01-13T19:30:00.000Z"
-    },
-    {
-     "start": "2027-01-20T18:30:00.000Z",
-     "end": "2027-01-20T19:30:00.000Z"
-    },
-    {
-     "start": "2027-01-27T18:30:00.000Z",
-     "end": "2027-01-27T19:30:00.000Z"
-    },
-    {
-     "start": "2027-02-03T18:30:00.000Z",
-     "end": "2027-02-03T19:30:00.000Z"
-    },
-    {
-     "start": "2027-02-10T18:30:00.000Z",
-     "end": "2027-02-10T19:30:00.000Z"
-    },
-    {
-     "start": "2027-02-17T18:30:00.000Z",
-     "end": "2027-02-17T19:30:00.000Z"
-    },
-    {
-     "start": "2027-02-24T18:30:00.000Z",
-     "end": "2027-02-24T19:30:00.000Z"
-    },
-    {
-     "start": "2027-03-03T18:30:00.000Z",
-     "end": "2027-03-03T19:30:00.000Z"
-    },
-    {
-     "start": "2027-03-10T18:30:00.000Z",
-     "end": "2027-03-10T19:30:00.000Z"
-    },
-    {
-     "start": "2027-03-17T18:30:00.000Z",
-     "end": "2027-03-17T19:30:00.000Z"
-    },
-    {
-     "start": "2027-03-24T18:30:00.000Z",
-     "end": "2027-03-24T19:30:00.000Z"
-    }
-   ],
-   "venue": "Salle Sister’s Gym",
-   "city": "Lyon",
-   "address": "101 rue Garibaldi, 69006 Lyon",
-   "sourceId": "crous",
-   "sourceUrl": "https://www.crous-lyon.fr/evenement/freesport-boxe/",
-   "categories": [
-    "student",
-    "sport"
-   ],
-   "priceCents": 0,
-   "currency": "EUR",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "dc86d7fc6b9084e8ece2b580",
-   "title": "LDLC ASVEL – Olympiacos Piraeus (EuroLeague)",
-   "start": "2026-12-30T19:00:00.000Z",
-   "end": "2026-12-30T21:00:00.000Z",
-   "precision": "datetime",
-   "venue": "LDLC Arena",
-   "city": "Décines-Charpieu",
-   "address": "5 avenue Simone Veil, 69150 Décines-Charpieu",
-   "sourceId": "ldlc_asvel",
-   "sourceUrl": "https://ldlcasvel.com/calendrier/",
-   "categories": [
-    "sport"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "a8a21e7f180c1e07bac4a9cd",
-   "title": "JAM du MERCREDI",
-   "start": "2026-12-30T19:30:00.000Z",
-   "end": "2026-12-30T22:30:00.000Z",
-   "precision": "datetime",
-   "sessions": [
-    {
-     "start": "2026-12-30T19:30:00.000Z",
-     "end": "2026-12-30T22:30:00.000Z"
-    },
-    {
-     "start": "2027-01-06T19:30:00.000Z",
-     "end": "2027-01-06T22:30:00.000Z"
-    }
-   ],
-   "venue": "La Clef de Voûte",
-   "city": "Lyon",
-   "address": "1 place Chardonnet, 69001 Lyon",
-   "sourceId": "clef_de_voute",
-   "sourceUrl": "https://www.laclefdevoute.fr/concert-de-jazz-a-lyon/jam-du-mercredi-18/",
-   "categories": [
-    "music",
-    "nightlife"
-   ],
-   "priceCents": 0,
-   "currency": "EUR",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "6c8d66c2fd86c97269cd8a3b",
-   "title": "NEW ORLEANS STOMP",
-   "start": "2026-12-30T19:30:00.000Z",
-   "end": "2026-12-30T22:30:00.000Z",
-   "precision": "datetime",
-   "venue": "Les Grandes Voûtes",
-   "city": "Lyon",
-   "address": "27 rue burdeau, 69001 LYON",
-   "sourceId": "clef_de_voute",
-   "sourceUrl": "https://www.laclefdevoute.fr/concert-de-jazz-a-lyon/new-orleans-stomp/",
-   "categories": [
-    "music",
-    "nightlife"
-   ],
-   "priceCents": 0,
-   "currency": "EUR",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b91cfadc34e2bd039cd15321",
@@ -1450,430 +991,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "ee031e77d0572c29ec150ab2",
-   "title": "Comment rater sa vie amoureuse ?",
-   "start": "2026-12-31",
-   "end": null,
-   "precision": "date",
-   "venue": "Théâtre la Maison de Guignol",
-   "city": "Lyon",
-   "address": "2 montée du Gourguillon Place de la Trinité, 69005 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/comment-rater-sa-vie-amoureuse",
-   "categories": [
-    "culture"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "16,80 à 29 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "b2435db51cb9f1d3db1678de",
-   "title": "Mariés au premier ringard",
-   "start": "2026-12-31",
-   "end": null,
-   "precision": "date",
-   "venue": "Théâtre la Maison de Guignol",
-   "city": "Lyon",
-   "address": "2 montée du Gourguillon Place de la Trinité, 69005 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/maries-au-premier-ringard",
-   "categories": [
-    "culture"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "29 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "1daa23e46770e080c2f76207",
-   "title": "Réveillon de la Saint-Sylvestre au Cirque Imagine",
-   "start": "2026-12-31",
-   "end": null,
-   "precision": "date",
-   "venue": "Cirque Imagine",
-   "city": "Vaulx-en-Velin",
-   "address": "5 avenue des Canuts Carré de Soie, 69120 Vaulx-en-Velin",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/reveillon-de-la-saint-sylvestre-au-cirque-imagine",
-   "categories": [
-    "culture",
-    "nightlife"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "97 à 228 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "8a298455be4f6ee371fc1f70",
-   "title": "Les cabarets utopiques et fantasques du theatrum mundi",
-   "start": "2026-12-31T16:00:00.000Z",
-   "end": "2026-12-31T17:30:00.000Z",
-   "precision": "datetime",
-   "sessions": [
-    {
-     "start": "2026-12-31T16:00:00.000Z",
-     "end": "2026-12-31T17:30:00.000Z"
-    },
-    {
-     "start": "2026-12-31T20:00:00.000Z",
-     "end": "2026-12-31T21:30:00.000Z"
-    }
-   ],
-   "venue": "Théâtre de l'Iris",
-   "city": "Villeurbanne",
-   "address": "331 rue Francis de Pressensé, 69100 Villeurbanne",
-   "sourceId": "villeurbanne",
-   "sourceUrl": "https://openagenda.com/villeurbanne/events/1479090_les-cabarets-utopiques-et-fantasques-du-theatrum-mundi-3641971",
-   "categories": [
-    "culture",
-    "nightlife"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "5aa9f61c060c6c60b3a7b585",
-   "title": "THE SUNSET SESSION",
-   "start": "2026-12-31T16:30:00.000Z",
-   "end": "2026-12-31T18:00:00.000Z",
-   "precision": "datetime",
-   "venue": "La Clef de Voûte",
-   "city": "Lyon",
-   "address": "1 place Chardonnet, 69001 Lyon",
-   "sourceId": "clef_de_voute",
-   "sourceUrl": "https://www.laclefdevoute.fr/concert-de-jazz-a-lyon/17h30-the-sunset-session/",
-   "categories": [
-    "music",
-    "nightlife"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "3dac6a689760399236fd7348",
-   "title": "Jérémie Reners",
-   "start": "2026-12-31T17:00:00.000Z",
-   "end": "2026-12-31T18:15:00.000Z",
-   "precision": "datetime",
-   "sessions": [
-    {
-     "start": "2026-12-31T17:00:00.000Z",
-     "end": "2026-12-31T18:15:00.000Z"
-    },
-    {
-     "start": "2026-12-31T19:00:00.000Z",
-     "end": "2026-12-31T20:15:00.000Z"
-    },
-    {
-     "start": "2026-12-31T21:00:00.000Z",
-     "end": "2026-12-31T22:15:00.000Z"
-    }
-   ],
-   "venue": "L'Espace Gerson Café Théâtre",
-   "city": "Lyon",
-   "address": "1 place Gerson, 69005 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/jeremie-reners",
-   "categories": [
-    "culture"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "30 à 32 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "41fceebe5216b661caa1cddb",
-   "title": "Cabaret du nouvel an - Les Boudoirs",
-   "start": "2026-12-31T18:00:00.000Z",
-   "end": null,
-   "precision": "datetime",
-   "sessions": [
-    {
-     "start": "2026-12-31T18:00:00.000Z",
-     "end": null
-    },
-    {
-     "start": "2026-12-31T20:00:00.000Z",
-     "end": null
-    }
-   ],
-   "venue": "Les Boudoirs",
-   "city": "Lyon",
-   "address": "15 rue de Condé, 69002 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/cabaret-du-nouvel-an-les-boudoirs",
-   "categories": [
-    "culture",
-    "nightlife"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "135 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "bd249e3434d593db5ea058c1",
-   "title": "Nouvel an 2027 à la Baguette Magique",
-   "start": "2026-12-31T18:00:00.000Z",
-   "end": "2027-01-01T00:00:00.000Z",
-   "precision": "datetime",
-   "venue": "La Baguette Magique",
-   "city": "Lyon",
-   "address": "108 Rue Saint Georges, 69005 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/nouvel-an-2027-a-la-baguette-magique",
-   "categories": [
-    "nightlife",
-    "culture"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "115 à 135 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "1e8342a5559934fe25239e97",
-   "title": "Putain de réveillon",
-   "start": "2026-12-31T18:00:00.000Z",
-   "end": "2026-12-31T19:15:00.000Z",
-   "precision": "datetime",
-   "venue": "Salle Paul Garcin",
-   "city": "Lyon",
-   "address": "7 impasse Flesselles, 69001 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/putain-de-reveillon",
-   "categories": [
-    "nightlife",
-    "culture"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "25 à 27 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "99d87e06c683f40676ea7564",
-   "title": "Réveillon Flamenco",
-   "start": "2026-12-31T18:00:00.000Z",
-   "end": "2026-12-31T19:30:00.000Z",
-   "precision": "datetime",
-   "sessions": [
-    {
-     "start": "2026-12-31T18:00:00.000Z",
-     "end": "2026-12-31T19:30:00.000Z"
-    },
-    {
-     "start": "2026-12-31T20:30:00.000Z",
-     "end": "2026-12-31T22:00:00.000Z"
-    }
-   ],
-   "venue": "1 place Antonin Jutard",
-   "city": "Lyon",
-   "address": "1 place Antonin Jutard, 69003 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/musique-concerts/reveillon-flamenco",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "d9acc4b430104015ae652593",
-   "title": "Réveillon spécial flamenco au Sacré Coeur des Pentes",
-   "start": "2026-12-31T18:00:00.000Z",
-   "end": "2026-12-31T19:00:00.000Z",
-   "precision": "datetime",
-   "sessions": [
-    {
-     "start": "2026-12-31T18:00:00.000Z",
-     "end": "2026-12-31T19:00:00.000Z"
-    },
-    {
-     "start": "2026-12-31T19:00:00.000Z",
-     "end": "2026-12-31T20:00:00.000Z"
-    },
-    {
-     "start": "2026-12-31T20:00:00.000Z",
-     "end": "2026-12-31T21:00:00.000Z"
-    }
-   ],
-   "venue": "Le Sacré Cœur des Pentes",
-   "city": "Lyon",
-   "address": "22 rue Pouteau, 69001 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/reveillon-special-flamenco-au-sacre-coeur-des-pentes",
-   "categories": [
-    "nightlife",
-    "culture"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "32 à 45 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "96240d45df4e6f05967fa20e",
-   "title": "THE TWILIGHT SESSION",
-   "start": "2026-12-31T18:00:00.000Z",
-   "end": "2026-12-31T19:30:00.000Z",
-   "precision": "datetime",
-   "venue": "La Clef de Voûte",
-   "city": "Lyon",
-   "address": "1 place Chardonnet, 69001 Lyon",
-   "sourceId": "clef_de_voute",
-   "sourceUrl": "https://www.laclefdevoute.fr/concert-de-jazz-a-lyon/19h00-the-twilight-session/",
-   "categories": [
-    "music",
-    "nightlife"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "33d972cd29f7a16be6c317d3",
-   "title": "Le Grand Soir de l'Année",
-   "start": "2026-12-31T19:00:00.000Z",
-   "end": "2026-12-31T20:15:00.000Z",
-   "precision": "datetime",
-   "venue": "Bourse du Travail",
-   "city": "Lyon",
-   "address": "Place Guichard Salle Albert Thomas, 69003 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/le-grand-soir-de-l-annee",
-   "categories": [
-    "culture"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "36 à 45 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "9174a44942a1fe338bbe59ba",
-   "title": "Réveillon de la Saint Sylvestre au Hot Club",
-   "start": "2026-12-31T19:00:00.000Z",
-   "end": null,
-   "precision": "datetime",
-   "venue": "Hot Club de Lyon",
-   "city": "Lyon",
-   "address": "26 rue Lanterne, 69001 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/musique-concerts/reveillon-de-la-saint-sylvestre-au-hot-club",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "80 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
-  },
-  {
-   "id": "8df40e1754452f5bfbebc46a",
-   "title": "THE BEFORE DINNER SESSION",
-   "start": "2026-12-31T19:30:00.000Z",
-   "end": "2026-12-31T21:00:00.000Z",
-   "precision": "datetime",
-   "venue": "La Clef de Voûte",
-   "city": "Lyon",
-   "address": "1 place Chardonnet, 69001 Lyon",
-   "sourceId": "clef_de_voute",
-   "sourceUrl": "https://www.laclefdevoute.fr/concert-de-jazz-a-lyon/20h30-the-before-dinner-session/",
-   "categories": [
-    "music",
-    "nightlife"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "816f58b3ac4f99281870e9b2",
-   "title": "23:59 – NYE – 12H MARATHON w/ UEBERREST, KICHTA, REKKT & MORE",
-   "start": "2026-12-31T21:00:00.000Z",
-   "end": "2027-01-01T09:00:00.000Z",
-   "precision": "datetime",
-   "venue": "La Rayonne",
-   "city": "Villeurbanne",
-   "address": "7 rue Henri Legay, 69100 Villeurbanne",
-   "sourceId": "la_rayonne",
-   "sourceUrl": "https://larayonne.org/evenement/2359-nye-12h-marathon-w-ueberrest-kichta-rekkt-more/",
-   "categories": [
-    "nightlife"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "bf425834f0ebb1e1e8493c94",
-   "title": "BAL SWING – JAZZ LIVE – THE MIDNIGHT SESSION",
-   "start": "2026-12-31T21:00:00.000Z",
-   "end": "2026-12-31T22:30:00.000Z",
-   "precision": "datetime",
-   "venue": "Les Grandes Voûtes",
-   "city": "Lyon",
-   "address": "27 rue burdeau, 69001 LYON",
-   "sourceId": "clef_de_voute",
-   "sourceUrl": "https://www.laclefdevoute.fr/concert-de-jazz-a-lyon/22h00-the-midnight-session/",
-   "categories": [
-    "music",
-    "nightlife"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "3c5af6fec8dc2ee85ae135fa",
-   "title": "THIS IS 2027 : OWENRUGA, NO2T & MORE",
-   "start": "2026-12-31T22:59:00.000Z",
-   "end": "2027-01-01T05:30:00.000Z",
-   "precision": "datetime",
-   "venue": "Le Petit Salon",
-   "city": "Lyon",
-   "address": "3 rue de Cronstadt, 69007 Lyon",
-   "sourceId": "petit_salon",
-   "sourceUrl": "https://www.lpslyon.fr/programmation/this-is-2027-owenruga-no2t-more/",
-   "categories": [
-    "nightlife"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "priceText": "11,39 €",
-   "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b8fc91a7aa255df842a59537",
@@ -1967,7 +1085,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b0c9025e475015b6a08d5327",
@@ -2007,7 +1125,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e179ab601501a7842a7080fe",
@@ -2027,7 +1145,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "1461629c65fd69c27536c5b5",
@@ -2087,7 +1205,7 @@
    "currency": null,
    "priceText": "11,39 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "19c76d83ad26eeb68a502dd5",
@@ -2107,7 +1225,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "5ecaf1e5208c054675d61e7a",
@@ -2127,7 +1245,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ad8c73b86c37ce0b0c81ea9b",
@@ -2171,7 +1289,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "00818718b751d535ef002123",
@@ -2189,7 +1307,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f36d5de39f6bb9eea6d6a381",
@@ -2258,7 +1376,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "dacdec0d5e3b7f82c0563037",
@@ -2326,7 +1444,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "2ca6ac63b405866ddbec5f28",
@@ -2345,7 +1463,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "1661519fd5e464ec7d0021a8",
@@ -2390,7 +1508,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "0563e1d4fb1f8c1f56ff9a86",
@@ -2484,7 +1602,52 @@
    "currency": null,
    "priceText": "15 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "id": "f10caf1f69c9db48e44e583f",
+   "title": "Dénivelé ou fractionné, Lyon Running Crew",
+   "start": "2027-01-04T18:30:00.000Z",
+   "end": null,
+   "precision": "datetime",
+   "sessions": [
+    {
+     "start": "2027-01-04T18:30:00.000Z",
+     "end": null
+    },
+    {
+     "start": "2027-01-11T18:30:00.000Z",
+     "end": null
+    },
+    {
+     "start": "2027-01-18T18:30:00.000Z",
+     "end": null
+    },
+    {
+     "start": "2027-01-25T18:30:00.000Z",
+     "end": null
+    },
+    {
+     "start": "2027-02-01T18:30:00.000Z",
+     "end": null
+    },
+    {
+     "start": "2027-02-08T18:30:00.000Z",
+     "end": null
+    }
+   ],
+   "venue": "Place des Célestins ou Guillotière",
+   "city": "Lyon",
+   "sourceId": "associations",
+   "sourceUrl": "https://www.lyoncapitale.fr/actualite/les-principaux-clubs-et-communautes-de-running-a-lyon",
+   "categories": [
+    "sport",
+    "social"
+   ],
+   "priceCents": null,
+   "currency": null,
+   "status": "scheduled",
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "affd9985c5aae6ff01ba42c6",
@@ -2540,6 +1703,10 @@
     {
      "start": "2027-03-22T18:30:00.000Z",
      "end": "2027-03-22T19:30:00.000Z"
+    },
+    {
+     "start": "2027-03-29T17:30:00.000Z",
+     "end": "2027-03-29T18:30:00.000Z"
     }
    ],
    "venue": "Entrée principale Parc Blandan",
@@ -2554,52 +1721,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
-  },
-  {
-   "id": "f10caf1f69c9db48e44e583f",
-   "title": "Dénivelé ou fractionné, Lyon Running Crew",
-   "start": "2027-01-04T18:30:00.000Z",
-   "end": null,
-   "precision": "datetime",
-   "sessions": [
-    {
-     "start": "2027-01-04T18:30:00.000Z",
-     "end": null
-    },
-    {
-     "start": "2027-01-11T18:30:00.000Z",
-     "end": null
-    },
-    {
-     "start": "2027-01-18T18:30:00.000Z",
-     "end": null
-    },
-    {
-     "start": "2027-01-25T18:30:00.000Z",
-     "end": null
-    },
-    {
-     "start": "2027-02-01T18:30:00.000Z",
-     "end": null
-    },
-    {
-     "start": "2027-02-08T18:30:00.000Z",
-     "end": null
-    }
-   ],
-   "venue": "Place des Célestins ou Guillotière",
-   "city": "Lyon",
-   "sourceId": "associations",
-   "sourceUrl": "https://www.lyoncapitale.fr/actualite/les-principaux-clubs-et-communautes-de-running-a-lyon",
-   "categories": [
-    "sport",
-    "social"
-   ],
-   "priceCents": null,
-   "currency": null,
-   "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f0a570044f8d09769acee9a6",
@@ -2646,7 +1768,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "9ec7d24320e904e1020fd0b9",
@@ -2675,7 +1797,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "adfae655063b76bfba9ff0a3",
@@ -2719,7 +1841,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "9875448f4615b761018b6ef0",
@@ -2764,7 +1886,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "86581999666aa5e0c4300b59",
@@ -2809,7 +1931,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "bcdc4b8e67885a750b8c50c7",
@@ -2878,7 +2000,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f4492f14258312ca419db48f",
@@ -2995,7 +2117,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "3d59d79ba76f5e6eb0dc66c6",
@@ -3034,7 +2156,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "3c7c3f05a7b67674b6587f05",
@@ -3053,7 +2175,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "1aadb5a3d28ee638cfcfc54a",
@@ -3072,7 +2194,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ddf04dd5a3c993026e19c8a2",
@@ -3118,7 +2240,7 @@
    "currency": null,
    "priceText": "60 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d64fdc4fac255be9fc7c96d8",
@@ -3164,7 +2286,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "100a3665f3b11245a70d6d5f",
@@ -3210,7 +2332,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "0956e6b089ddb42ec24f6d15",
@@ -3329,7 +2451,7 @@
    "currency": null,
    "priceText": "10 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "1e21c8845e89322cf9d3de62",
@@ -3375,7 +2497,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "3aa280edf974750af27bfc38",
@@ -3421,7 +2543,81 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "id": "a90338f395bb7a7cac3076e9",
+   "title": "Freesport Danses urbaines",
+   "start": "2027-01-05T18:30:00.000Z",
+   "end": "2027-01-05T19:30:00.000Z",
+   "precision": "datetime",
+   "sessions": [
+    {
+     "start": "2027-01-05T18:30:00.000Z",
+     "end": "2027-01-05T19:30:00.000Z"
+    },
+    {
+     "start": "2027-01-12T18:30:00.000Z",
+     "end": "2027-01-12T19:30:00.000Z"
+    },
+    {
+     "start": "2027-01-19T18:30:00.000Z",
+     "end": "2027-01-19T19:30:00.000Z"
+    },
+    {
+     "start": "2027-01-26T18:30:00.000Z",
+     "end": "2027-01-26T19:30:00.000Z"
+    },
+    {
+     "start": "2027-02-02T18:30:00.000Z",
+     "end": "2027-02-02T19:30:00.000Z"
+    },
+    {
+     "start": "2027-02-09T18:30:00.000Z",
+     "end": "2027-02-09T19:30:00.000Z"
+    },
+    {
+     "start": "2027-02-16T18:30:00.000Z",
+     "end": "2027-02-16T19:30:00.000Z"
+    },
+    {
+     "start": "2027-02-23T18:30:00.000Z",
+     "end": "2027-02-23T19:30:00.000Z"
+    },
+    {
+     "start": "2027-03-02T18:30:00.000Z",
+     "end": "2027-03-02T19:30:00.000Z"
+    },
+    {
+     "start": "2027-03-09T18:30:00.000Z",
+     "end": "2027-03-09T19:30:00.000Z"
+    },
+    {
+     "start": "2027-03-16T18:30:00.000Z",
+     "end": "2027-03-16T19:30:00.000Z"
+    },
+    {
+     "start": "2027-03-23T18:30:00.000Z",
+     "end": "2027-03-23T19:30:00.000Z"
+    },
+    {
+     "start": "2027-03-30T17:30:00.000Z",
+     "end": "2027-03-30T18:30:00.000Z"
+    }
+   ],
+   "venue": "Résidence Françoise Barré-Sinoussi",
+   "city": "Lyon",
+   "address": "15 rue Guillaume Paradin, 69008 Lyon",
+   "sourceId": "crous",
+   "sourceUrl": "https://www.crous-lyon.fr/evenement/freesport-danses-urbaines/",
+   "categories": [
+    "student",
+    "sport"
+   ],
+   "priceCents": 0,
+   "currency": "EUR",
+   "status": "scheduled",
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "a5c3ccb66eb06b03d59c1a2d",
@@ -3467,7 +2663,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d7115c3526a3cecab67b4f95",
@@ -3496,7 +2692,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d6141a7d51856db869d83773",
@@ -3516,7 +2712,7 @@
    "currency": null,
    "priceText": "8 à 42 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e6b98189f1aa3e4509c44359",
@@ -3575,7 +2771,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "02ab57b7d8f720f849e1f840",
@@ -3651,7 +2847,81 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "id": "efac85e8d110398c95a117fd",
+   "title": "Freesport Boxe",
+   "start": "2027-01-06T18:30:00.000Z",
+   "end": "2027-01-06T19:30:00.000Z",
+   "precision": "datetime",
+   "sessions": [
+    {
+     "start": "2027-01-06T18:30:00.000Z",
+     "end": "2027-01-06T19:30:00.000Z"
+    },
+    {
+     "start": "2027-01-13T18:30:00.000Z",
+     "end": "2027-01-13T19:30:00.000Z"
+    },
+    {
+     "start": "2027-01-20T18:30:00.000Z",
+     "end": "2027-01-20T19:30:00.000Z"
+    },
+    {
+     "start": "2027-01-27T18:30:00.000Z",
+     "end": "2027-01-27T19:30:00.000Z"
+    },
+    {
+     "start": "2027-02-03T18:30:00.000Z",
+     "end": "2027-02-03T19:30:00.000Z"
+    },
+    {
+     "start": "2027-02-10T18:30:00.000Z",
+     "end": "2027-02-10T19:30:00.000Z"
+    },
+    {
+     "start": "2027-02-17T18:30:00.000Z",
+     "end": "2027-02-17T19:30:00.000Z"
+    },
+    {
+     "start": "2027-02-24T18:30:00.000Z",
+     "end": "2027-02-24T19:30:00.000Z"
+    },
+    {
+     "start": "2027-03-03T18:30:00.000Z",
+     "end": "2027-03-03T19:30:00.000Z"
+    },
+    {
+     "start": "2027-03-10T18:30:00.000Z",
+     "end": "2027-03-10T19:30:00.000Z"
+    },
+    {
+     "start": "2027-03-17T18:30:00.000Z",
+     "end": "2027-03-17T19:30:00.000Z"
+    },
+    {
+     "start": "2027-03-24T18:30:00.000Z",
+     "end": "2027-03-24T19:30:00.000Z"
+    },
+    {
+     "start": "2027-03-31T17:30:00.000Z",
+     "end": "2027-03-31T18:30:00.000Z"
+    }
+   ],
+   "venue": "Salle Sister’s Gym",
+   "city": "Lyon",
+   "address": "101 rue Garibaldi, 69006 Lyon",
+   "sourceId": "crous",
+   "sourceUrl": "https://www.crous-lyon.fr/evenement/freesport-boxe/",
+   "categories": [
+    "student",
+    "sport"
+   ],
+   "priceCents": 0,
+   "currency": "EUR",
+   "status": "scheduled",
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "5a86c858f80fce3be82b05f7",
@@ -3696,7 +2966,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "8ae2229dc032aa114a4d477d",
@@ -3715,7 +2985,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b07ade56221ba7a9f74b83c8",
@@ -3752,6 +3022,26 @@
    "fetchedAt": "2026-12-25T12:00:00.000Z"
   },
   {
+   "id": "a8a21e7f180c1e07bac4a9cd",
+   "title": "JAM du MERCREDI",
+   "start": "2027-01-06T19:30:00.000Z",
+   "end": "2027-01-06T22:30:00.000Z",
+   "precision": "datetime",
+   "venue": "La Clef de Voûte",
+   "city": "Lyon",
+   "address": "1 place Chardonnet, 69001 Lyon",
+   "sourceId": "clef_de_voute",
+   "sourceUrl": "https://www.laclefdevoute.fr/concert-de-jazz-a-lyon/jam-du-mercredi-19/",
+   "categories": [
+    "music",
+    "nightlife"
+   ],
+   "priceCents": 0,
+   "currency": "EUR",
+   "status": "scheduled",
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
+  },
+  {
    "id": "9bdc330fdf785e7f06f34c7e",
    "title": "MARC CABRERA",
    "start": "2027-01-06T19:30:00.000Z",
@@ -3769,7 +3059,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "fcf76ff812790950880eaf1e",
@@ -3868,7 +3158,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b140b9998bb6e2f964d63b9b",
@@ -3888,7 +3178,7 @@
    "currency": null,
    "priceText": "13 à 17 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "7205c7d280201145f47f5a43",
@@ -3952,7 +3242,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "935578b6e12938743cbbe061",
@@ -3997,7 +3287,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "6ad2cbcf9f6d640c0d33f987",
@@ -4016,7 +3306,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e8efa201a0694880c19ac3fe",
@@ -4062,7 +3352,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d3fd7fff1c83b58aeb7f899e",
@@ -4081,7 +3371,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "04369508ef8118ad866fce1b",
@@ -4127,7 +3417,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "0582c368753eeda63dabf684",
@@ -4172,7 +3462,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b55bef35e97b54bdadcafaf8",
@@ -4219,7 +3509,7 @@
    "currency": null,
    "priceText": "295 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "5088a6108704cc13a9846430",
@@ -4239,7 +3529,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "7a59ba2909b252bf6a960c2d",
@@ -4269,7 +3559,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "42bacd00bd98e709dd6c0543",
@@ -4289,7 +3579,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "7363731e6e0a3497b7545322",
@@ -4349,7 +3639,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "8ea3d722deed697403f6e3a8",
@@ -4425,7 +3715,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "7c8de450635f82136f80240e",
@@ -4475,7 +3765,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f2d4dd1430751a77809d8714",
@@ -4495,7 +3785,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "39d8e3b858eb9b597f4a3f11",
@@ -4515,7 +3805,7 @@
    "currency": null,
    "priceText": "22,39 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "569e5d95d1e7b977dfa46b82",
@@ -4534,7 +3824,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "5f6919c518eb844cc44e6ab5",
@@ -4596,7 +3886,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "8f5ca8c46b3b5123f8231e47",
@@ -4615,7 +3905,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ba0e81f10675d5953ee7bb7e",
@@ -4655,7 +3945,7 @@
    "currency": null,
    "priceText": "12 à 14 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "47fd0865bc2954a034baa2b3",
@@ -4704,7 +3994,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "c101eb5889bb16ecadb6ef23",
@@ -4745,7 +4035,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b84565fa3d0c5fb8ea07d58f",
@@ -4787,7 +4077,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "6919c92101db6f91de92a44e",
@@ -4860,7 +4150,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "88701192d016b90bc177170e",
@@ -4905,7 +4195,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e725cd6a6ad6c775c713058a",
@@ -4967,7 +4257,77 @@
    "currency": null,
    "priceText": "10 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
+  },
+  {
+   "id": "2cbcb89308528625dcf0f8c3",
+   "title": "Un ascenseur pour deux",
+   "start": "2027-01-09T17:00:00.000Z",
+   "end": "2027-01-09T18:15:00.000Z",
+   "precision": "datetime",
+   "sessions": [
+    {
+     "start": "2027-01-09T17:00:00.000Z",
+     "end": "2027-01-09T18:15:00.000Z"
+    },
+    {
+     "start": "2027-01-16T17:00:00.000Z",
+     "end": "2027-01-16T18:15:00.000Z"
+    },
+    {
+     "start": "2027-01-23T17:00:00.000Z",
+     "end": "2027-01-23T18:15:00.000Z"
+    },
+    {
+     "start": "2027-01-30T17:00:00.000Z",
+     "end": "2027-01-30T18:15:00.000Z"
+    },
+    {
+     "start": "2027-02-06T17:00:00.000Z",
+     "end": "2027-02-06T18:15:00.000Z"
+    },
+    {
+     "start": "2027-02-13T17:00:00.000Z",
+     "end": "2027-02-13T18:15:00.000Z"
+    },
+    {
+     "start": "2027-02-20T17:00:00.000Z",
+     "end": "2027-02-20T18:15:00.000Z"
+    },
+    {
+     "start": "2027-02-27T17:00:00.000Z",
+     "end": "2027-02-27T18:15:00.000Z"
+    },
+    {
+     "start": "2027-03-06T17:00:00.000Z",
+     "end": "2027-03-06T18:15:00.000Z"
+    },
+    {
+     "start": "2027-03-13T17:00:00.000Z",
+     "end": "2027-03-13T18:15:00.000Z"
+    },
+    {
+     "start": "2027-03-20T17:00:00.000Z",
+     "end": "2027-03-20T18:15:00.000Z"
+    },
+    {
+     "start": "2027-03-27T17:00:00.000Z",
+     "end": "2027-03-27T18:15:00.000Z"
+    }
+   ],
+   "venue": "Au Rikiki Café-Théâtre",
+   "city": "Lyon",
+   "address": "11 rue de l'Annonciade, 69001 Lyon",
+   "sourceId": "visiter_lyon",
+   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/un-ascenseur-pour-deux",
+   "categories": [
+    "culture"
+   ],
+   "priceCents": null,
+   "currency": null,
+   "priceText": "15 à 18 €",
+   "status": "scheduled",
+   "fetchedAt": "2026-12-25T12:00:00.000Z"
   },
   {
    "id": "7d1bc068a7cd2d774b66588c",
@@ -5048,7 +4408,7 @@
    "currency": null,
    "priceText": "11,39 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "df09b9bb644aef8e23a4b08d",
@@ -5090,7 +4450,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "9305abd2fbad72641813cbef",
@@ -5150,7 +4510,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "355e9b8848e5659d706d8185",
@@ -5209,7 +4569,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "7ca32c28ddbd8b2a58aea4f3",
@@ -5229,7 +4589,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "3849d9db6e8400a7dbf34be9",
@@ -5249,7 +4609,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "99d9bca24c56bf1649fd6d5c",
@@ -5269,7 +4629,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "164a7a4c54928ea5aa6e9c3c",
@@ -5327,7 +4687,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "46e1637e220a7f53c26ec0a4",
@@ -5346,7 +4706,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "c468b83ea1f2239dc06be221",
@@ -5377,7 +4737,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ef102f9a0a07cf69f36d91f8",
@@ -5482,7 +4842,7 @@
    "currency": null,
    "priceText": "8 à 15 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "7cb8864bbc481343bc93d118",
@@ -5540,7 +4900,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "8983a610f36265fb56af0f17",
@@ -5641,7 +5001,7 @@
    "priceText": "5 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "0c425d0c32a862fc0c8bb82f",
@@ -5719,7 +5079,7 @@
    "currency": null,
    "priceText": "25 à 35 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "26ce7ffba41a158a9d6e6132",
@@ -5738,7 +5098,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "35901eded373f5130fa177f8",
@@ -5757,7 +5117,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "cb3e3d6b4ed7d7f81771cfda",
@@ -5776,7 +5136,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f5b0b40f97f37e556d7dd229",
@@ -5796,7 +5156,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "112db76a152d979611ee74c2",
@@ -5855,7 +5215,7 @@
    "currency": null,
    "priceText": "10 à 44 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "76d5f5b7f0045bbf2db9e2de",
@@ -5904,7 +5264,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "dc1cd03d013aeec12ff19c77",
@@ -5922,7 +5282,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "9512db3bec3bf68381875516",
@@ -5986,7 +5346,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "a5a246ae8380cd4d62f21b23",
@@ -6005,7 +5365,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "330ab4bb05ebf01a786821c0",
@@ -6038,7 +5398,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "4e9c4b4f6161d62871980742",
@@ -6240,7 +5600,7 @@
    "currency": null,
    "priceText": "7 à 30 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "2cae7e5e07e9a02e44f2fb67",
@@ -6361,7 +5721,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "97e62e9af8d6ec7cbef1cf25",
@@ -6511,7 +5871,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "3c31ff225f543ff3a2361060",
@@ -6530,7 +5890,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ff2539efdf3db1d189eb7fa4",
@@ -6560,7 +5920,7 @@
    "currency": null,
    "priceText": "5 à 22 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "8b313dbe3390c54097fe5e28",
@@ -6732,7 +6092,7 @@
    "currency": null,
    "priceText": "5 à 15 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "926cce5ae58a3dfe7b174d34",
@@ -6806,7 +6166,7 @@
    "currency": null,
    "priceText": "17,39 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e01f2554256142cf22502047",
@@ -6855,7 +6215,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "09bee09d13e800e013f56b33",
@@ -6874,7 +6234,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "1ea5ac176c3f411853e3d59b",
@@ -6893,7 +6253,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "16e679e52b272ec5834dcf25",
@@ -6961,7 +6321,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "c3c6da8bb5dedfd4778369c4",
@@ -6980,7 +6340,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "57a15a4b756ca0670145978e",
@@ -7000,7 +6360,7 @@
    "currency": null,
    "priceText": "15 à 30 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e412e9b95b8937db1b2630ce",
@@ -7069,7 +6429,7 @@
    "currency": null,
    "priceText": "6 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "36dae5a1c1e1c8a1c9ce99fd",
@@ -7129,7 +6489,7 @@
    "currency": null,
    "priceText": "11,39 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "1da884997f2d2e1e67f9bf4e",
@@ -7147,7 +6507,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "6fe9199ceed11ecb6263db97",
@@ -7165,7 +6525,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "7527e0964fbcbb12362d7215",
@@ -7223,7 +6583,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e7debc8743471d251d2c792d",
@@ -7348,7 +6708,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "717768a727554f8310ed3ba2",
@@ -7367,7 +6727,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "094c1760fd0b7973a18503b9",
@@ -7389,7 +6749,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "258aadb5625874710201e845",
@@ -7418,7 +6778,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "136ab23f79b01546517bd41f",
@@ -7479,7 +6839,7 @@
    "currency": null,
    "priceText": "12 à 85 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "0e03990207fdc07c4620dd80",
@@ -7537,7 +6897,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "dfbea25eb2be5fa0508a8c48",
@@ -7576,7 +6936,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "13f383df722c6f1e134ebaa3",
@@ -7595,7 +6955,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "bdef2b94f18f6a3c6e24f800",
@@ -7630,7 +6990,7 @@
    "currency": null,
    "priceText": "5 à 15 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "3959f88de2bbc85e8a38cc1d",
@@ -7649,7 +7009,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "4bd75afa0d3cd7fa707a6d57",
@@ -7717,7 +7077,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "9675a7c8d36134d9046a49b2",
@@ -7854,7 +7214,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "c73495821afbca7a23f10180",
@@ -7872,7 +7232,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b753680a63b52fc1ae150c1e",
@@ -7891,7 +7251,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "baa39a27b3411b3dc5042c11",
@@ -7910,7 +7270,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "bfd97d13b21373b119cf3392",
@@ -7929,7 +7289,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d8469fb2c7abe00d6feb5ad9",
@@ -7947,7 +7307,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d966abedd60de12e50856c2a",
@@ -7986,7 +7346,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "65c54dbd3228e73553142b28",
@@ -8006,7 +7366,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "47f433da06234264a2863aa6",
@@ -8118,7 +7478,7 @@
    "currency": null,
    "priceText": "6 à 12 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "257293043a2563fa08455645",
@@ -8177,7 +7537,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "eee91b5e589e56dc50c0071f",
@@ -8217,7 +7577,7 @@
    "currency": null,
    "priceText": "4 à 10 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "984ad390954a9fd5e9ecf669",
@@ -8235,7 +7595,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "c9835ebb8ab7254b60e83692",
@@ -8254,7 +7614,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "95bd91756ca62850d692b40c",
@@ -8274,7 +7634,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f865c7f25c1f401642ec174f",
@@ -8354,7 +7714,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "5e4fc47377c69ffe8e462ed1",
@@ -8404,7 +7764,7 @@
    "currency": null,
    "priceText": "15,39 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "40c75f5bfa90eb8224e10a06",
@@ -8462,7 +7822,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f8deda90abebad46de9d6433",
@@ -8481,7 +7841,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "85c4fa61bea9faffe06595f5",
@@ -8500,7 +7860,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "11a358ab9fa032bb2524b633",
@@ -8519,7 +7879,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "7cf8bec37b2b803c1ebde985",
@@ -8539,7 +7899,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e67c027c1e5bedcb93ada0e2",
@@ -8558,7 +7918,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "fc5487d3ce3545df5ffdac49",
@@ -8577,7 +7937,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f5fc9f90beb598df9cb41dac",
@@ -8626,7 +7986,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "af7ba56a2cbbbaed474934ef",
@@ -8706,7 +8066,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "bab97a5212d1fd6545e4a4e2",
@@ -8784,7 +8144,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "30adce523f0e930677117e8a",
@@ -8804,7 +8164,7 @@
    "currency": null,
    "priceText": "7 à 13 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "2c70af614ed51d721166cb0b",
@@ -8843,7 +8203,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f70bcdf93e4732df679eb0a0",
@@ -8863,7 +8223,7 @@
    "currency": null,
    "priceText": "11,39 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "5292d40b1dd0c989e87233b3",
@@ -8972,7 +8332,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "49d650d0834a4c28b9033f41",
@@ -8991,7 +8351,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "a1b8b8435ead68d379d1181b",
@@ -9010,7 +8370,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "35f1a3540cad4b8f0ad7982b",
@@ -9029,7 +8389,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "471a2e7b6757c640134c745d",
@@ -9070,7 +8430,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d00fe410d77f488f70652c32",
@@ -9124,7 +8484,7 @@
    "currency": null,
    "priceText": "14 à 45 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "968ac6124c512315458bee30",
@@ -9193,7 +8553,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "2139a839e9447b5c699b5a5f",
@@ -9252,7 +8612,7 @@
    "currency": null,
    "priceText": "5 à 12 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d3d771a7687dd6f740b82785",
@@ -9271,7 +8631,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d1d17038d95ba5abe4f926a1",
@@ -9289,7 +8649,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "7344d1443094b486c5aadc3c",
@@ -9370,7 +8730,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "cb87d0ef3a29301680b488a6",
@@ -9446,7 +8806,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d3e2c1d380574c4392294df8",
@@ -9485,7 +8845,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "165419e3d09134e1ff7a58a6",
@@ -9505,7 +8865,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "a90805ab0e6ca0cc68c0307b",
@@ -9545,7 +8905,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "22dfb1b2f6f1094c3c96e2ee",
@@ -9564,7 +8924,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "3e389dd9d56ff4c12f52e310",
@@ -9597,7 +8957,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e44f8c2f9b754c7410ba3aef",
@@ -9627,7 +8987,7 @@
    "currency": null,
    "priceText": "10 à 54 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "40d122ee46e064f18f730516",
@@ -9666,7 +9026,7 @@
    "currency": null,
    "priceText": "28 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "8f8b8e64591faaac7b687805",
@@ -9686,7 +9046,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "953c70e4593ebd0b28b70ebc",
@@ -9705,7 +9065,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "eba4a7c337eab461d4027a64",
@@ -9848,7 +9208,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "2f37093eb97c5601142ee452",
@@ -9867,7 +9227,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "26488fa2c5050f76a47f543f",
@@ -9887,7 +9247,7 @@
    "currency": null,
    "priceText": "14,39 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e5492af9c307228cc71d1f42",
@@ -9916,7 +9276,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "0aadef20215e693083f7118d",
@@ -9935,7 +9295,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "460ecca2f36c2455df9b23dd",
@@ -10023,7 +9383,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b0255cd92bb039459120785d",
@@ -10103,7 +9463,7 @@
    "currency": null,
    "priceText": "15,39 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d809ce3c6851b9fb41d70943",
@@ -10122,7 +9482,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "4f4f4d2dc306113d37a1199b",
@@ -10160,7 +9520,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "304482e1c6d7ac2a9790fb75",
@@ -10181,7 +9541,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "242c6596a42413756c5adb6e",
@@ -10241,7 +9601,7 @@
    "currency": null,
    "priceText": "17 à 25 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "dfbecd47e5edb04ff0f318f5",
@@ -10306,7 +9666,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "7db790df22515c4f43c7670d",
@@ -10325,7 +9685,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "c18b3d9a0e5070090ee27543",
@@ -10366,7 +9726,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "bcc23d093d73f3ea92d32b22",
@@ -10408,7 +9768,7 @@
    "currency": null,
    "priceText": "5 à 22 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "2e459b1da7011a4d0c973217",
@@ -10512,7 +9872,7 @@
    "currency": null,
    "priceText": "6 à 29 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "1b302b67693a402e1510a35b",
@@ -10551,7 +9911,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b7b80791952c19db904e8aff",
@@ -10591,7 +9951,7 @@
    "currency": null,
    "priceText": "8 à 20 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "bcd683d027cf47b633359cef",
@@ -10610,7 +9970,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b0e6e317b0573f2c8c3d0c32",
@@ -10639,7 +9999,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ba791634b4abb2929f8e4da5",
@@ -10658,7 +10018,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ee6ce69711d2d05aacac7f82",
@@ -10874,7 +10234,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "bcc3ea1b3e710454623ca6c5",
@@ -10895,7 +10255,7 @@
    "priceText": "5 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "8e26dd8ab34d7eaf5c244167",
@@ -11003,7 +10363,7 @@
    "currency": null,
    "priceText": "10 à 30 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "a1b47726b8cb68261fc762d0",
@@ -11042,7 +10402,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d07158f06116a8b47607f105",
@@ -11061,7 +10421,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ebda6276b9e0e957cdb2a52e",
@@ -11080,7 +10440,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d09e7ff00f0adba96abd6704",
@@ -11099,7 +10459,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "6e9f51c984f1b67f7802ff7a",
@@ -11138,7 +10498,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "4a0985bb67a259748ed20637",
@@ -11177,7 +10537,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "15e8303006dc3e930f1b1191",
@@ -11198,7 +10558,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "cfdd0a0f374c062ad2980582",
@@ -11356,7 +10716,7 @@
    "currency": null,
    "priceText": "19 à 74 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "dc56184cf8a6b20b34ca7eb4",
@@ -11414,7 +10774,7 @@
    "currency": null,
    "priceText": "7 à 30 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "dd192de01954e3cc8a96d18f",
@@ -11454,7 +10814,7 @@
    "currency": null,
    "priceText": "11,39 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "283726d1222b877bbd207d80",
@@ -11473,7 +10833,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "1fec2fe23c6dc45162999ac5",
@@ -11512,7 +10872,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "20c243977deaa7ea1faaf395",
@@ -11531,7 +10891,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "75e4cda413a1a2b0d0bc873c",
@@ -11559,6 +10919,20 @@
    "start": "2027-02-06T14:00:00.000Z",
    "end": "2027-02-06T16:00:00.000Z",
    "precision": "datetime",
+   "sessions": [
+    {
+     "start": "2027-02-06T14:00:00.000Z",
+     "end": "2027-02-06T16:00:00.000Z"
+    },
+    {
+     "start": "2027-05-15T13:00:00.000Z",
+     "end": "2027-05-15T15:00:00.000Z"
+    },
+    {
+     "start": "2027-09-25T13:00:00.000Z",
+     "end": "2027-09-25T15:00:00.000Z"
+    }
+   ],
    "venue": "Médiathèque du Tonkin",
    "city": "Villeurbanne",
    "address": "2 bis promenade du lys orangé, 69100 Villeurbanne",
@@ -11571,7 +10945,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ba50680c4973007cf8c8c4ba",
@@ -11660,7 +11034,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "3417dd2192eb5683d6ecde29",
@@ -11679,7 +11053,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "55192aab7a2cedf22e5a6149",
@@ -11729,7 +11103,7 @@
    "currency": null,
    "priceText": "17,39 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "55650b4f753d777eb9a188c6",
@@ -11807,7 +11181,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e85a7ff1b711dc34b9133edd",
@@ -11826,7 +11200,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "12869a0f0e454f5811efa4ac",
@@ -11846,7 +11220,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "90b4aae178ba4637e1c23d3b",
@@ -11885,7 +11259,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "95101c36b38f8f485b3d36b3",
@@ -11922,7 +11296,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "63ede9d29e2c0f72566b8726",
@@ -11944,7 +11318,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ae438144e8bd1004b953ceb7",
@@ -12016,7 +11390,7 @@
    "currency": null,
    "priceText": "8 à 42 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "bca4bf36293b9f4bd2e36af4",
@@ -12075,7 +11449,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "2c87eb8279bf47eb41432955",
@@ -12198,7 +11572,7 @@
    "currency": null,
    "priceText": "10 à 54 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "45af6d18012ab502cc594b0f",
@@ -12372,7 +11746,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "da204685f428bed74e3f30c1",
@@ -12390,7 +11764,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "62b838bc7f0e22f2cd5007b8",
@@ -12419,7 +11793,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ea25eb8991fbf902c5562227",
@@ -12437,7 +11811,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "aa2f274ce98f21b90321fb10",
@@ -12456,7 +11830,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "da3218f9280310e831d61784",
@@ -12475,7 +11849,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "1e01e5053444a38cbc6380da",
@@ -12496,7 +11870,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "79d47187b5493753fd6a3fed",
@@ -12529,7 +11903,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "fd6e92fd9a2cc4bf85c2b5fd",
@@ -12548,7 +11922,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "2ad7f63f5d26e7f2e0648a95",
@@ -12567,7 +11941,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "0fe4d6bdcc1adc743eb1a3b4",
@@ -12606,7 +11980,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "6683b83e608349876f2eafde",
@@ -12625,7 +11999,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e81fc847d3953c21430bf683",
@@ -12644,7 +12018,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e8b7b6c3980dc00748e3d301",
@@ -12733,7 +12107,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "1cb46688e3ed2b5db506c5eb",
@@ -12831,7 +12205,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "169e976a90a9d7db44679fc0",
@@ -12850,7 +12224,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "2b4099f9d5516ef5d442cb6b",
@@ -12988,7 +12362,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "c9948ca475d377a05a9a28b0",
@@ -13008,7 +12382,7 @@
    "currency": null,
    "priceText": "11,39 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "fc28abc350e1ffa678446fbd",
@@ -13159,7 +12533,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "97fe8e5072518e86e70a9c96",
@@ -13178,7 +12552,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b8844caa240b5f8c1cedcb29",
@@ -13197,7 +12571,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "c3822a61443b112c375fee38",
@@ -13216,7 +12590,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "0fda3e495acb2a3a4474f71c",
@@ -13247,7 +12621,7 @@
    "currency": null,
    "priceText": "10 à 54 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "df018aab932cd0156a06daf8",
@@ -13348,7 +12722,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "a9894040640ff9ac883340fd",
@@ -13367,7 +12741,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "1b990dc21e0d1f1a11952b27",
@@ -13405,7 +12779,7 @@
    "currency": null,
    "priceText": "20 à 110 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b24b74a3ef84674deae40f42",
@@ -13424,7 +12798,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "4c24605e033d19416270a494",
@@ -13443,7 +12817,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "9a8ebf25bd125d209cfa3342",
@@ -13463,7 +12837,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "311563aa9d37acc0541174ce",
@@ -13648,7 +13022,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "c4dfbb89bf33258c33239fb9",
@@ -13704,7 +13078,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "5822cd727f8defec4cab431c",
@@ -13723,7 +13097,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "4355d24e43c2ec9d874757e1",
@@ -13951,7 +13325,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "25528d24e98bc42bda34a882",
@@ -13980,7 +13354,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "68b1bcd1f8e1e1c4da84c04f",
@@ -14019,7 +13393,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "6233752b62f477ddbec65b6f",
@@ -14040,7 +13414,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b22b30ad4b9e09544ec85aba",
@@ -14241,7 +13615,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "176be800f58a21c4ea8cdddb",
@@ -14303,7 +13677,7 @@
    "currency": null,
    "priceText": "7 à 30 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "8425064dc667fb510b3e7205",
@@ -14384,7 +13758,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "2a8ac563298b8cc151abbe94",
@@ -14403,7 +13777,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "7be937a385d42d7488ee3c64",
@@ -14442,7 +13816,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "0410e38acab22ff23a9bbcfe",
@@ -14533,7 +13907,7 @@
    "currency": null,
    "priceText": "8 à 16 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "9891b103ae470f06d5baf3e8",
@@ -14571,7 +13945,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ce864d10bed8f14b0c0201d7",
@@ -14590,7 +13964,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "45c3f0b1f848824b5cb03845",
@@ -14629,7 +14003,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "60499585227a9d999ec4baeb",
@@ -14648,7 +14022,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "9847ac61ca16b0bd6a72571e",
@@ -14747,7 +14121,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "4b28c638a587be6ed8b0c9ca",
@@ -14787,11 +14161,11 @@
    "currency": null,
    "priceText": "5 à 22 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
-   "id": "4632997783cbef895ffc5caf",
-   "title": "Atelier zootrope [Fête du livre jeunesse]",
+   "id": "bfeaf179cc3a2e4e990869e1",
+   "title": "Zootrope : atelier [Fête du livre jeunesse]",
    "start": "2027-03-06T09:00:00.000Z",
    "end": "2027-03-06T11:00:00.000Z",
    "precision": "datetime",
@@ -14806,7 +14180,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b7d5ac1fa8932f29bdc73f8a",
@@ -15011,7 +14385,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "48899643ef3b9e8ab9817fda",
@@ -15030,7 +14404,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "4e59dac32efafdf160264349",
@@ -15088,7 +14462,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e1bcd91df554b4f0c510b86e",
@@ -15107,7 +14481,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "912ce25d2d36f0aa44af0b62",
@@ -15128,7 +14502,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f8189c0d25eac77a5d98e910",
@@ -15254,7 +14628,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "89de6d2e5ced5c50d9057c92",
@@ -15378,7 +14752,7 @@
    "currency": null,
    "priceText": "7 à 30 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "628e18933608a9961fc47c64",
@@ -15452,7 +14826,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "2cccb469ff565b135b90d59a",
@@ -15474,7 +14848,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "45d1f072f55978cff048c190",
@@ -15553,7 +14927,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "af606a10ea6a9576e39803e6",
@@ -15572,7 +14946,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "43348cf90fde66fe5e77321d",
@@ -15591,7 +14965,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "5653e2108463ea9d176ce3bc",
@@ -15670,7 +15044,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "3e39be6b67450425c8887a67",
@@ -15719,7 +15093,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "13e59b09c0137069becc839c",
@@ -15738,7 +15112,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "3629a4294ccbfb9dfa01f9eb",
@@ -15856,7 +15230,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "401073ddfbc30175b754b1f9",
@@ -15875,7 +15249,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "2e8e4c9b976a1453d1ec2465",
@@ -15894,7 +15268,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d0c2c805a49c4c254998583c",
@@ -15934,7 +15308,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d4a519a5a712106bd77b5489",
@@ -15955,7 +15329,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d1ac618242fd57667748de8c",
@@ -16042,8 +15416,8 @@
    "fetchedAt": "2026-12-25T12:00:00.000Z"
   },
   {
-   "id": "69e260fcae7ed6def131f45b",
-   "title": "Atelier linogravure [Fête du livre jeunesse]",
+   "id": "5b3ad5c0003507f82c8994ad",
+   "title": "Linogravure : atelier [Fête du livre jeunesse]",
    "start": "2027-03-17T14:00:00.000Z",
    "end": "2027-03-17T16:00:00.000Z",
    "precision": "datetime",
@@ -16058,7 +15432,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "6ca3eb9e9769887c598e02a9",
@@ -16140,7 +15514,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "108e15716e05b37875516c52",
@@ -16315,7 +15689,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d79e0bcc542ddb7176ff4ee6",
@@ -16334,7 +15708,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "1c1e6c22d7c5054ebd07cb78",
@@ -16353,7 +15727,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "6c260dcce3c5f2c5e4655d4b",
@@ -16387,7 +15761,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "56be8dc434e16b7ed924fb24",
@@ -16407,7 +15781,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "4d423169ac9a1745f6b20e39",
@@ -16428,7 +15802,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "60f9371d843897809f9ff258",
@@ -16566,7 +15940,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "02f4ff75d34565fd2c29bae5",
@@ -16585,7 +15959,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "647a0b3f9f1fb81c5392bbdd",
@@ -16781,7 +16155,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "6dd5246a4872730f2d51d318",
@@ -16801,7 +16175,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f42e7d55ccefe6a10d7422ed",
@@ -16854,7 +16228,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "02466ec528106b62f7746d04",
@@ -16934,7 +16308,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "bb53378defadefc9d847d962",
@@ -16973,7 +16347,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "67c2e1e046effeaf3c160e11",
@@ -17100,7 +16474,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "32ca5e16df086c01a723b6ce",
@@ -17140,7 +16514,7 @@
    "currency": null,
    "priceText": "6 à 29 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e5e14a5c40593dbe3f2c165a",
@@ -17159,7 +16533,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "4640892e8f794dc1f013dc23",
@@ -17178,7 +16552,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "711c4a39f76324f2d474297a",
@@ -17219,7 +16593,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "cdb753226d150e19d0d3f11d",
@@ -17261,7 +16635,7 @@
    "currency": null,
    "priceText": "8 à 42 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "209c1962ae02ad4e2337ecbb",
@@ -17319,7 +16693,7 @@
    "currency": null,
    "priceText": "16 à 40 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f6d335b2ba5057e667021cf4",
@@ -17398,7 +16772,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "20001fbe3c1b56359edb457d",
@@ -17427,7 +16801,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "676eed31c2783a9c446b167b",
@@ -17616,7 +16990,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "307478b55aba7690da014485",
@@ -17635,7 +17009,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f2aefd888f1c443b4bff9355",
@@ -17654,7 +17028,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "075bbc7eabc3a1222fb802ee",
@@ -17788,7 +17162,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "33257025cd00b3e82ea8d010",
@@ -17808,7 +17182,7 @@
    "currency": null,
    "priceText": "19,39 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "41e2c39baf1c625beac6045b",
@@ -17847,7 +17221,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b297ad6fff4bb14982f0cd1b",
@@ -17866,7 +17240,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ff97d22bfef007855310c36f",
@@ -17885,7 +17259,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "a776dc1f713e593aca2dbf0e",
@@ -17962,7 +17336,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "10a8fa5d074bd077513e7b8d",
@@ -17981,7 +17355,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f64bda942dc24736401770ef",
@@ -18122,7 +17496,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d01603f7a59ac731f97ef093",
@@ -18141,7 +17515,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "425d47b34d2b262962bde90c",
@@ -18160,7 +17534,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "3b344dde7c4273a448d429ab",
@@ -18180,11 +17554,11 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
-   "id": "23aed82117fb2123c7174c20",
-   "title": "Romancero Queer - Virginie Despentes",
+   "id": "c59a0ad14bc431f0a8a4c127",
+   "title": "Romancero Queer",
    "start": "2027-03-31T18:00:00.000Z",
    "end": "2027-03-31T19:45:00.000Z",
    "precision": "datetime",
@@ -18209,8 +17583,8 @@
    "venue": "Théâtre de la Croix-Rousse",
    "city": "Lyon",
    "address": "Place Joannès Ambre, 69004 Lyon",
-   "sourceId": "visiter_lyon",
-   "sourceUrl": "https://www.visiterlyon.com/sortir/l-agenda/spectacles/romancero-queer-virginie-despentes",
+   "sourceId": "lyon_fr",
+   "sourceUrl": "https://www.lyon.fr/evenement/theatre/romancero-queer",
    "categories": [
     "culture"
    ],
@@ -18218,7 +17592,7 @@
    "currency": null,
    "priceText": "6 à 29 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-25T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "8fa837ee7ae6daf9eb9cdda5",
@@ -18323,7 +17697,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "5a8f0ec62784d4f60b7b810e",
@@ -18362,7 +17736,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f377ee145eb3605bbb7b244a",
@@ -18494,7 +17868,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e47ef04f4cf527ff47ad4a4d",
@@ -18513,7 +17887,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "64fc5a6e6b766c7bf20901a7",
@@ -18532,7 +17906,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f223168653d50fed5a405a16",
@@ -18629,7 +18003,7 @@
    "currency": null,
    "priceText": "20 à 110 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "b5d799498f0d06cab87ccabc",
@@ -18648,7 +18022,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "600d498a477cfc38224a83da",
@@ -18816,7 +18190,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "e610e0a0fa7cdd6dba246b9b",
@@ -18989,7 +18363,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "4599e9b177a402f107a94a4c",
@@ -19123,7 +18497,7 @@
    "priceText": "6 à 12 €",
    "freeForStudents": true,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "53c109324af4dded84341b42",
@@ -19152,7 +18526,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "cb549ad1b7fe667be9ec0481",
@@ -19270,7 +18644,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "1e9ec7d597cfaa7f79b9349a",
@@ -19457,7 +18831,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "07a65b9c34f80555e7487f13",
@@ -19476,7 +18850,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "9660b24902762739981d59af",
@@ -19495,7 +18869,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "4246c44400988c2ea69e8275",
@@ -19524,7 +18898,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f17093ff106a219063f60420",
@@ -19543,7 +18917,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f0f7f5f63e1b345f5103b7cf",
@@ -19562,7 +18936,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "d397f1e4930ee3cb895872b2",
@@ -19581,7 +18955,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ae30fe0202b2b962371ff771",
@@ -19600,7 +18974,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "7e8b98a6071181ad983a396a",
@@ -19618,7 +18992,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "6496af8ff6280f5d30ed813e",
@@ -19656,7 +19030,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "02d4ffd687272fb7411f7539",
@@ -19737,7 +19111,7 @@
    "currency": null,
    "priceText": "7 à 30 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ab0362fc9408285e04d09670",
@@ -19756,7 +19130,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f2f5b1a8fc106499c4c449c5",
@@ -19774,7 +19148,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "9b6cbb5ad348c93fa0410e8d",
@@ -19793,7 +19167,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "75dbebf3c243e6287e0303fe",
@@ -19847,7 +19221,7 @@
    "currency": null,
    "priceText": "7 à 30 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "975737edde653366ce91c549",
@@ -19867,7 +19241,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "7fc0aaf56f8d84798029a912",
@@ -19886,7 +19260,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "4f93622491cb4a5009d19af4",
@@ -19904,7 +19278,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "80fba84816e996e4544c60fe",
@@ -19923,7 +19297,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "6004a0661c3eb1228b9cf490",
@@ -19944,7 +19318,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "70d888dd6f56544c80cf1acb",
@@ -19963,7 +19337,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "30ce2c6b5a4acd4ab7583777",
@@ -19983,7 +19357,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "aab9e5e14748f0d8407f3655",
@@ -20002,7 +19376,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "a484da8eecd67ac2fecb2271",
@@ -20021,7 +19395,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "351f2b048f07b3593216fd6d",
@@ -20042,7 +19416,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "3b229a59e84f40ed92dbc025",
@@ -20092,7 +19466,7 @@
    "currency": null,
    "priceText": "7 à 30 €",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "033923072b1ea61f6acf8ef4",
@@ -20111,7 +19485,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "9cbf5177d083c0bd7a4ea1f2",
@@ -20130,7 +19504,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "65a689950ff5c8a62fc03726",
@@ -20150,7 +19524,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "4df59f29dde702dcbe38bb6d",
@@ -20169,7 +19543,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "47eaf65f5084128d5dcd4248",
@@ -20188,7 +19562,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "f490f3353ef1a886b7758628",
@@ -20207,7 +19581,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "2f1187e018ca5b0850cb53e6",
@@ -20226,7 +19600,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "df9320192f8910664d338ac4",
@@ -20245,7 +19619,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "acdc95a91366e634c887bbdc",
@@ -20264,7 +19638,7 @@
    "priceCents": null,
    "currency": null,
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "3f1c82247b38a56f52fe4926",
@@ -20283,7 +19657,7 @@
    "priceCents": 0,
    "currency": "EUR",
    "status": "scheduled",
-   "fetchedAt": "2026-12-28T12:00:00.000Z"
+   "fetchedAt": "2026-12-31T12:00:00.000Z"
   }
  ]
 }
